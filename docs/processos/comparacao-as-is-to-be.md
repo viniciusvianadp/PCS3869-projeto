@@ -1,0 +1,15 @@
+# Comparação AS-IS relatado versus TO-BE proposto
+
+| Etapa | AS-IS relatado | TO-BE proposto | Mudança organizacional | Requisito tecnológico | Indicador |
+|---|---|---|---|---|---|
+| Preparação | Não detalhada | Baixar templates/dados autorizados e confirmar antes da visita | Definir responsável e plano para pacote ausente | Cache local seguro | Visitas com pacote pronto; falhas de preparação |
+| Execução | Técnico atua em campo em especialidades relatadas; a planilha com várias abas organiza campos analisados em áreas como elétrica e climatização (E05/E07/E16) | Mantém execução iterativa por ativo/especialidade, com checklists estruturados | Definir atribuição conforme capacidade | Seções configuráveis por especialidade/equipamento, sem cópia automática 1:1 antes do mapeamento | Cobertura dos campos aplicáveis; pendências |
+| Registro | Excel preenchido durante visita; workbook com múltiplas abas e campos de análise por especialidades (E01/E13/E16) | Registro estruturado local, sem rede obrigatória | Mapear abas/campos, regras de aplicabilidade e treinamento | Persistência confiável; formulários/checklists navegáveis por visita, equipamento e especialidade | Tempo de registro; falhas observadas; completude por item aplicável |
+| Qualidade/rastreabilidade | Apresentação aponta possível incompletude, heterogeneidade, anexos dispersos e retrabalho; não corroborado no trecho direto | Formulário padronizado e histórico/versionamento são propostas | Confirmar causas e designar donos da revisão | Campos configuráveis, trilha de alterações e anexos vinculados | Completude, devoluções e retrabalho; estabelecer linha de base (H07–H09) |
+| Desempenho | Planilhas grandes podiam ficar lentas/travar (E02) | Dados separados por atendimento (proposta) | Definir dispositivos e suporte | Baixo uso de memória; teste de volume | Tempo de resposta/travamentos |
+| Offline | Relato interno resumido aponta tentativa de app dependente de internet em subsolos (E04) | Captura termina offline; fila sincroniza depois | Definir preparo e exceções | Persistência local e sync idempotente | Conclusão modo avião; taxa/tempo de sync |
+| Fotos e dados complementares | Fluxo desconhecido; referência de fotos/peças/riscos vem da proposta escrita, não do relato direto | Captura vinculada quando aplicável e autorizada; peças/riscos/status como campos candidatos | Definir evidência exigida, privacidade e confidencialidade | Armazenamento seguro, vínculo e envio em lotes | Anexos íntegros e associados |
+| PDF | Conversão posterior Excel→PDF (E03) | PDF automático dos registros | Padronizar template/versão | Geração automatizada | Tempo e ajustes manuais |
+| Revisão | Não confirmada | Aprovação e retorno propostos | Designar aprovador | Histórico/versionamento | Devolução/retrabalho |
+| Entrega | PDF para cliente; canal/responsável desconhecidos | Envio por canal autorizado com recibo | Designar dono da entrega | Canal seguro e estado rastreável | Tempo até relatório disponível |
+| Encerramento | Arquivo não confirmado | Histórico conforme política | Definir retenção/responsável | Acesso, trilha e retenção | Atendimento com entrega rastreável |
