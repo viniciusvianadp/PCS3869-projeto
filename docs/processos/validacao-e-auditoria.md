@@ -20,7 +20,7 @@ Esta revisão não é auditoria independente por outra LLM nem validação empre
 
 ## Verificações técnicas executadas
 
-Os BPMNs incluem BPMN DI; o AS-IS e seu SVG foram atualizados para mencionar o checklist em Excel e a planilha com várias abas. O XML foi revalidado como bem formado; falta conferir a abertura visual e a conformidade semântica completa no Camunda Modeler/BPMN.io, não acionados nesta execução. Mermaid é auxiliar, não BPMN 2.0.
+Os BPMNs incluem BPMN DI; o AS-IS foi atualizado para mencionar o checklist em Excel e a planilha com várias abas. O XML foi revalidado como bem formado; falta conferir a abertura visual e a conformidade semântica completa no Camunda Modeler/BPMN.io, não acionados nesta execução. Mermaid é auxiliar, não BPMN 2.0.
 
 ## Auditoria independente posterior
 

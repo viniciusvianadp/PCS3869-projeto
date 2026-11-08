@@ -100,4 +100,4 @@ Não se conclui que o workbook produza registros incompletos, que a quantidade d
 
 A validação da análise foi concluída pelo grupo e a descrição das abas foi incorporada. Isso não elimina lacunas que não foram respondidas na informação fornecida: papéis de programação/atribuição/encerramento, revisão dos relatórios, vínculo da OS com sistemas, recorrência de retrabalho/atraso, responsável pelo PDF, conteúdo completo dos checklists e regras internas. As perguntas Q01–Q04 e a rastreabilidade das respostas estão em [evidências e hipóteses](evidencia-e-hipoteses.md) e [validação e auditoria](validacao-e-auditoria.md).
 
-Ver [BPMN editável](diagramas/green4t-manutencao-as-is.bpmn), [SVG](diagramas/green4t-manutencao-as-is.svg), [tarefas](catalogo-tarefas.md) e [atores/papéis](atores-papeis.md).
+Ver [BPMN editável](diagramas/green4t-manutencao-as-is.bpmn), [tarefas](catalogo-tarefas.md) e [atores/papéis](atores-papeis.md).

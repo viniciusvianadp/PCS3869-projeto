@@ -20,13 +20,13 @@ Aplica-se a metodologia de identificação/classificação de tarefas, predecess
 
 ## Diagramas
 
-| Processo | BPMN 2.0 editável | SVG | Mermaid auxiliar |
+| Processo | BPMN 2.0 editável | Mermaid auxiliar |
 |---|---|---|---|
-| Manutenção AS-IS relatado | [BPMN](diagramas/green4t-manutencao-as-is.bpmn) | [SVG](diagramas/green4t-manutencao-as-is.svg) | [MMD](diagramas/green4t-manutencao-as-is.mmd) |
-| Manutenção TO-BE proposto | [BPMN](diagramas/green4t-manutencao-to-be.bpmn) | [SVG](diagramas/green4t-manutencao-to-be.svg) | [MMD](diagramas/green4t-manutencao-to-be.mmd) |
-| Consultoria do grupo | [BPMN](diagramas/consultoria-grupo.bpmn) | [SVG](diagramas/consultoria-grupo.svg) | [MMD](diagramas/consultoria-grupo.mmd) |
+| Manutenção AS-IS relatado | [BPMN](diagramas/green4t-manutencao-as-is.bpmn) | [MMD](diagramas/green4t-manutencao-as-is.mmd) |
+| Manutenção TO-BE proposto | [BPMN](diagramas/green4t-manutencao-to-be.bpmn) | [MMD](diagramas/green4t-manutencao-to-be.mmd) |
+| Consultoria do grupo | [BPMN](diagramas/consultoria-grupo.bpmn) | [MMD](diagramas/consultoria-grupo.mmd) |
 
-Os BPMNs incluem BPMN DI e são as fontes formais. SVGs são prévias vetoriais dos fluxos; a abertura em Camunda Modeler/BPMN.io deve ser conferida pelo grupo. Mermaid é auxiliar, não BPMN 2.0.
+Os BPMNs incluem BPMN DI e são as fontes formais.
 
 ## Convenções e limites
 
