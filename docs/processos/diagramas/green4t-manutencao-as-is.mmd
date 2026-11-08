@@ -1,0 +1,15 @@
+flowchart LR
+  S((Início: visita prevista)) --> A1[Solicitar/programar manutenção]
+  A1 --> A2[Atribuir visita ao técnico]
+  A2 --> B[Executar inspeção/manutenção por especialidade]
+  B --> C[Registrar checklist em Excel durante a visita]
+  N[Planilha com várias abas e campos analisados em diferentes especialidades (E16)] -.-> C
+  C --> D{Planilha travou?}
+  D -->|Sim: exceção| X[Interrupção]
+  X -->|Retomar registro| C
+  D -->|Não| M{Há mais itens da visita?}
+  M -->|Sim: próximo item| B
+  M -->|Não: concluir registros| E[Salvar/consolidar; inferência]
+  E --> F[Converter para PDF]
+  F --> G[Disponibilizar ao cliente]
+  G --> H((Fim))

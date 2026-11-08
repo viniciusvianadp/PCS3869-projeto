@@ -1,0 +1,19 @@
+# Padrões de workflow
+
+Obs.: Neste documento, o agente de IA identifica os padrões de Workflow baseando-se na teoria retirada de slides de uma disciplina de outra universidade (LINFO2382). Os padrões foram criados para servir de informações na construção dos sistemas AS-IS e TO-BE.
+
+| Padrão | Classe | Evidência AS-IS | Aplicação TO-BE | Benefício esperado | Limitação/hipótese |
+|---|---|---|---|---|---|
+| Sequência | Controle de fluxo | Excel convertido posteriormente em PDF (E03) | Preparar → executar/registrar → sincronizar → PDF final → revisar/entregar | Menos quebra e fonte única | Responsáveis atuais desconhecidos |
+| Iteração / múltiplas instâncias | Controle de fluxo | Registro durante visita e workbook com várias abas/campos (E01/E13/E16); atividades por especialidade (E05/E07) | Gateway “há mais itens?” representa repetição de inspeção/registro; mapear a sequência real e o vínculo aba × item antes de especificar mais | Captura junto ao trabalho | Quantidade de ativos e regra de escolha das abas não foram informadas |
+| Estrutura de informação por abas | Organização da informação (não é, por si só, padrão de controle de fluxo) | Planilha tem várias abas com campos relativos a análises de diferentes especialidades, como elétrica e climatização (E16) | Representar checklist/itens por visita, especialidade e equipamento em seções estruturadas; mapear cada campo antes de definir navegação ou obrigatoriedade | Facilitar localizar e registrar dados pertinentes | Não há inventário de abas/campos nem prova de uma aba exclusiva por especialidade |
+| Escolha exclusiva | Controle de fluxo | Lentidão é eventual (E02) | Gateways para pacote, conexão, sync e aprovação | Alternativas explícitas | Regras propostas |
+| Paralelismo e sincronização | Controle de fluxo | Não documentado | Envio em lotes de mídia sem bloquear o preenchimento é requisito candidato; o BPMN simplificado não o desenha como ramo paralelo e sincroniza antes do PDF final | Menos espera quando seguro | Consistência/prioridade a testar; validar se paralelismo é necessário |
+| Espera por evento | Construção BPMN | Conectividade deficiente descrita em síntese de relato (E04) | Fila espera rede restaurada | Técnico termina sem aguardar rede | Origem/atualidade do app anterior a confirmar; entrega depende de canal |
+| Humano/automático | Alocação/execução de recursos | Registro/conversão assistidos, detalhes desconhecidos | Técnico julga/insere; sistema persiste, sincroniza e gera PDF | Separar julgamento de processamento repetitivo | Automação proposta |
+| Alocação por capacidade | Padrão de recurso | Especialidades em E05 | Técnico habilitado conforme especialidade | Adequação de competência | Regra de escala não fornecida |
+| Associação tarefa × papel (job/user) | Modelagem organizacional | Técnico executa e registra durante visita (E01/E13/E16); outros donos não identificados | Matriz tarefa × papel e critérios de capacidade para atribuição futura | Tornar responsabilidade explícita sem confundir especialidade com unidade organizacional | AS-IS não informa oferta, distribuição, seleção ou início de tarefas; não classificar como RBA/push/pull sem evidência |
+| Separação de funções | Padrão de recurso | Revisão atual não documentada | Revisor distinto do autor quando possível | Revisão rastreável | Governança proposta |
+| Recuperação/idempotência | Requisito técnico, não padrão LINFO2382 citado | Não descrita | Manter fila até recibo; reenvio sem duplicar | Integridade em rede intermitente | Requisito a implementar/testar |
+
+Os padrões de sequência, paralelismo/sincronização, escolha e múltiplas instâncias são controle de fluxo. Alocação por capacidade, separação de funções e execução automática são padrões de recurso. Espera por evento é expressa como construção BPMN; idempotência é requisito técnico, não padrão retirado do material. Esta seleção não reproduz a taxonomia completa nem executa análise formal de redes de Petri.

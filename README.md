@@ -1,5 +1,24 @@
 # PCS3869 - Projeto final
 
+## Documentação de processos green4T
+
+Os artefatos abaixo apresentam o processo operacional de documentação de manutenções como **AS-IS relatado** e um **TO-BE proposto**, além do processo acadêmico de desenvolvimento da consultoria pelo grupo. A etapa de validação da análise AS-IS foi concluída pelo grupo e incorporou o relato de 04/11 sobre a planilha com várias abas; isso não equivale à confirmação de um procedimento empresarial oficial vigente. Evidências, hipóteses e propostas permanecem diferenciadas.
+
+- [Índice da documentação de processos](docs/processos/README.md)
+- [Evidências, hipóteses e limites](docs/processos/evidencia-e-hipoteses.md)
+- [Catálogo de tarefas](docs/processos/catalogo-tarefas.md)
+- [Atores, papéis e responsabilidades](docs/processos/atores-papeis.md)
+- [Análise AS-IS relatado](docs/processos/as-is-analise.md)
+- [Análise TO-BE proposto](docs/processos/to-be-analise.md)
+- [Comparação AS-IS versus TO-BE](docs/processos/comparacao-as-is-to-be.md)
+- [Padrões de workflow](docs/processos/padroes-workflow.md)
+- [Rastreabilidade a Laudon & Laudon](docs/processos/laudon-rastreabilidade.md)
+- [Validação, auditoria e pendências](docs/processos/validacao-e-auditoria.md)
+- [Livro diário do projeto — rascunho reconstruído](docs/processos/livro-diario.md)
+- [Índice dos materiais de referência](references/README.md)
+- [Diagramas BPMN 2.0 editáveis e SVG](docs/processos/diagramas/)
+
+
 # Processo preliminar
 ```mermaid
 flowchart TB
