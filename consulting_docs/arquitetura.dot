@@ -1,0 +1,25 @@
+digraph arquitetura {
+ graph [rankdir=LR, bgcolor="transparent", fontname="Helvetica", nodesep=0.3, ranksep=0.5];
+ node [shape=box, style="rounded,filled", fillcolor="#f0f4f8", fontname="Helvetica", fontsize=11];
+ edge [fontname="Helvetica", fontsize=9];
+ subgraph cluster_campo {
+ label="Tablet Android do técnico\n(referência proposta)"; fontname="Helvetica";
+ app [label="Aplicativo móvel de campo"];
+ local [label="Banco local e anexos\nprotegidos",shape=cylinder];
+ app -> local [dir=both,label="sem rede"];
+ }
+ subgraph cluster_nuvem {
+ label="Ambiente central em nuvem\n(fornecedor e capacidade a definir)"; fontname="Helvetica";
+ api [label="VM de aplicação\nAPI, sincronização e PDF"];
+ db [label="Banco relacional\ngerenciado",shape=cylinder];
+ files [label="Armazenamento de objetos\nfotos e PDFs",shape=cylinder];
+ backup [label="Backups e registros\nde operação"];
+ api -> db [dir=both]; api -> files [dir=both];
+ db -> backup; files -> backup;
+ }
+ gestor [label="Computador da coordenação\ninterface web"];
+ externo [label="Sistema de origem\ninterface a confirmar",style="rounded,dashed"];
+ app -> api [dir=both,xlabel="HTTPS quando\nhouver rede"];
+ gestor -> api [dir=both,label="HTTPS"];
+ externo -> api [dir=both,label="importação/exportação\npor usuário autorizado",style=dashed];
+}

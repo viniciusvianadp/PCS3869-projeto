@@ -1,0 +1,132 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[portuguese]{babel}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{titlesec,microtype,xurl,hyperref,graphicx,tabularx,array,booktabs}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=black,pdftitle={green4T — Proposta de consultoria em sistemas de informação}}
+\titlespacing*{\section}{0pt}{1.5ex plus 1ex minus .2ex}{1ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.2ex plus 1ex minus .2ex}{0.8ex plus .2ex}
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\pagina}[1]{\newpage\section{#1}}
+\title{\vspace{-1.5cm}PCS3869 — Sistemas de Informação\\green4T: proposta de consultoria}
+\author{Gustavo Hess \and Igor Pontes Tresolavy \and Mariana Dutra \and Vinicius Viana}
+\date{Novembro de 2026}
+\begin{document}
+\maketitle
+\begin{center}\small Versão para revisão do grupo — simulação acadêmica, sem oferta comercial efetiva.\end{center}
+
+\section{Contexto, desafio e objetivo}
+A proposta oferece serviços de consultoria para melhorar o ciclo de documentação de visitas de manutenção da green4T, desde a preparação dos dados, o registro técnico em campo, até as etapas de consolidação, revisão e disponibilização do relatório (para envio ao cliente). Nesse setnido, a proposta definida neste documento apresenta foco nas manutenções preventivas e corretivas que são efetuadas pela empresa nos \textit{data centers}.
+
+Com relação ao desafio encontrado com base no contexto apresentado, os relatos, descrevem uso de planilhas Excel durante as visitas, episódios de lentidão e travamento e conversão posterior das planilhas em PDF. A lentidão e travamento, segundo os relatos, devem-se à existência de várias abas com campos de análise relativos a especialidades: elétrica, climatização, automação e edificação. Não foram levantados o inventário completo dos campos, a frequência dos problemas ou seus impactos quantitativos. Mas, considerando os relatos, tal contexto é um desafio já conhecido internamente, visto que já se considerou uma migração para outra alternativa, sem sucesso.
+
+Finalmente, ainda com base nos relatos, também são conhecidas dificuldades de conectividade (em uma tentativa anterior de aplicativo online). Essa informação orienta a exigência de funcionamento desconectado, que será um requisito no projeto proposto. Responsáveis por consolidação, revisão, envio e encerramento permanecem parcialmente desconhecidos, de modo que não compõem o núcleo do projeto piloto proposto. Neste documento, o processo futuro e sua governança são propostas, sem nenhuma descrição de procedimentos oficiais, principalmente por desconhecimento da estrutura interna da empresa, além do que foi apresentado nos relatos.
+
+\subsection{Objetivo e resultado da consultoria}
+O objetivo, neste documento, é entregar uma especificação para orientar a futura implantação de uma aplicação específica de registro técnico, com funcionamento offline, sincronização posterior e geração de PDF automatizada. A especificação integra os requisitos especcificados, o processo futuro, além de responsabilidades propostas, uma arquitetura física preliminar, critérios de aceitação, e, finalmente, planos de implantação, visando especialmente reduzir esforço documental.
+
+Os resultados práticos dependerão da implantação e verificação de acordo com métricas selecionadas; nesse sentido, este documento inclui benefícios estimados ao invés de resultados: os benefícios indicados ao final do documento são expectativas a verificar, estimados com base na delimitação do projeto.
+
+\pagina{Serviços oferecidos e escopo}
+
+Esta seção apresenta os quatro serviços propostos: diagnóstico operacional e requisitos, avaliação de alternativas, desenho da solução e finalmente o planejamento de uma implantação piloto.
+Os quatro serviços apresentados nesta seção compõem hipóteses de diagnóstico e especificação, assim, os resultados deverão ser revisados, como citado acima, posteriormente, em uma execução real. 
+
+\subsection{Diagnóstico operacional e requisitos}
+Com base nos relatos, foi possível identificar o desafio, em termos gerais. Entretanto, para um desenvolvimento mais fiel aos processos internos da impresa, uma etapa inicial necessária seria de analisar os artefatos existentes e levantar todos os checklists, regras de aplicabilidade, responsabilidades, dispositivos, conectividade e volumes. Nesse sentido, esta etapa inclui entrevistas e exame de amostras autorizadas.
+
+\textbf{Entrega:} diagnóstico consolidado, possíveis melhorias na especificação do sistema atual (AS-IS), catálogo de requisitos priorizados e lista de pendências. A validação pode servir para conferência se os requisitos refletem situações representativas do trabalho técnico.
+
+\subsection{Avaliação de alternativas}
+Comparar melhoria das planilhas, adoção/configuração de algum sistema tercceiro de gestão de serviço em campo (FSM) e a aplicação específica. A avaliação considera funcionamento offline, integração ao fluxo, facilidade de uso, desempenho, prazo, manutenção e custo total. A comparação preliminar desta proposta serve para orientar o estudo detalhado e a justificativa da escolha da adoção de uma aplicação específica nesta proposta.
+
+\textbf{Entrega:} avaliação e recomendação justificada, com limitações, premissas e verificações necessárias.
+
+\subsection{Desenho da solução e do processo futuro}
+Especificar requisitos funcionais e operacionais, novo processo considerando as modificações propostas (TO-BE), responsabilidades e arquitetura física. Esta etapa também inclui a definição dos estados documentais, a sincronização, o controle de versões, a revisão e a disponibilização do PDF.
+
+\textbf{Entrega:} especificação integrada para orientar implantação, incluindo diagramas, requisitos e critérios de aceitação.
+
+\subsection{Planejamento do piloto e avaliação}
+Planejar adoção gradual em uma área de manutenção, com um checklist parcial representativo, para simplificar os testes iniciais. Definir participantes, preparação, treinamento, cenários de teste, indicadores, contingência e critérios de expansão.
+
+\textbf{Entrega:} plano de piloto e roteiro de avaliação.
+
+\pagina{Alternativas e recomendação}
+O funcionamento offline é o requisito principal considerado nesta proposta: a visita deverá poder prosseguir após preparação prévia, sem chamada obrigatória ao servidor para registrar e concluir localmente o checklist. Integração, usabilidade e desempenho também são critérios prioritários. A integração inclui continuidade do processo e troca controlada de dados, sem exigir uma integração imediata com algum sistema interno (dessa forma, inicialmente, considera-se um modelo simplificado de importação/exportação).
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}p{2.35cm}YYY@{}}
+\toprule
+Critério & Melhorar planilhas & Adotar/configurar FSM & Aplicação específica\\\midrule
+Offline & Edição local possível; controle de versões e consolidação precisam ser resolvidos. & Confirmar quais funções e anexos operam sem rede e como sincronizam. & Projetar persistência e fila locais como requisitos desde o início.\\
+Integração & Pode preservar o fluxo conhecido; mantém dependência de arquivos. & Depende dos conectores, formatos e limites do produto. & Permite desenhar importação/exportação para o projeto inicial; exige implementação e manutenção.\\
+Facilidade de uso & Familiaridade é um ponto positivo; navegação e preenchimento precisam ser avaliados. & Depende da configuração e da adaptação ao técnico. & Pode reduzir a interação aos pontos necessários apenas; exige desenho e validação com usuários.\\
+Desempenho & Requer diagnóstico mais desenvolvido da causa e teste de otimizações. & Precisa ser demonstrado com formulário e dispositivo representativos. & Pode ser projetado para o cenário; mas bom desempenho não é garantido, necessária validação.\\
+Custos e prazo & Pode requerir menor mudança inicial; esforço recorrente deve ser estimado. & Exige implantação e eventuais licenças, adaptação e suporte. & Exige desenvolvimento e sustentação.\\\bottomrule
+\end{tabularx}\end{center}
+
+\subsection{Direção recomendada}
+Recomenda-se, neste documento, especificar uma aplicação própria de escopo limitado ao registro técnico e à documentação. Essa adequação justifica aprofundar a alternativa, mas não demonstra superioridade comercial ou técnica sobre produtos existentes.
+
+\subsection{Condições de aceitação da direção}
+A solução deve preservar registros confirmados localmente após encerramento inesperado, tratar reenvios sem duplicação e gerar relatórios consistentes com a versão aprovada. Usabilidade e desempenho deverão ser avaliados no dispositivo de referência. Limites numéricos de tempo, volume e armazenamento estão fora deste escopo preliminar.
+
+\pagina{Especificação funcional e processo futuro}
+\subsection{Primeira versão}
+A aplicação receberá dados de atendimento já programado; criação, agendamento e atribuição ficam fora do recorte. O pacote offline a ser utilizado como modelo inicial nas visitas reunirá identificação do atendimento, modelo de checklist e dados autorizados necessários à visita. Antes do deslocamento para área sem rede, o técnico deverá confirmar a disponibilidade local deste modelo inicial.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}p{1.1cm}YY@{}}
+\toprule
+ID & Requisito proposto & Verificação prevista\\\midrule
+RF01 & Importar atendimento e preparar pacote offline. & Abrir o atendimento preparado sem conexão e conferir dados e versão.\\
+RF02 & Registrar medições, observações, não aplicável e fotos opcionais por item, salvando localmente. & Preencher sem conexão e reabrir os registros após reinício.\\
+RF03 & Sincronizar com recibo, reenvio idempotente e tratamento explícito de conflitos. & Interromper a transmissão e reenviar sem perder ou duplicar registros.\\
+RF04 & Gerar PDF dos dados sincronizados e permitir revisão, devolução e aprovação humanas. & Corrigir uma versão e conferir que PDF e aprovação referem-se aos dados correspondentes.\\
+RF05 & Permitir download do PDF aprovado e exportação controlada dos dados. & Verificar permissão e correspondência entre arquivo, atendimento e versão.\\
+RF06 & Exibir atendimentos, responsável, estado documental e histórico de relatórios. & Conferir visibilidade por perfil e transições do documento.\\\bottomrule
+\end{tabularx}\end{center}
+
+\subsection{Fluxo e responsabilidades propostas}
+O papel "coordenação" importa os dados e disponibiliza os modelos. Por sua vez, o "técnico" confirma o pacote, executa a visita e registra os itens. E então o sistema salva e valida os campos localmente. Após conclusão local, os dados permanecem pendentes até haver conexão, e a sincronização somente é considerada concluída após confirmação central.
+
+A partir deste momento, após a visita, o sistema produz o PDF para revisão, então um "revisor" aprova ou devolve o conteúdo para correção. Finalmente, a versão aprovada fica disponível para download e envio por canal externo autorizado. O "responsável pelo envio" deve ser definido.
+
+\subsection{Exceções e fronteiras}
+Caso o pacote esteja ausente, será necessária a preparação por um outro canal disponível. Além disso, conflitos preservarão versões para resolução explícita, mudanças no conteúdo após aprovação invalidarão a aprovação daquela nova versão, e a fila local não será removida antes da confirmação de recebimento. Eventuais assinaturas indicativas da visita, o envio automático e o agendamento não integram esta primeira versão proposta.
+
+\pagina{Arquitetura física proposta}
+\begingroup\small
+Para a configuração proposta como referência, propõe-se utilizar tablets Android com aplicativo móvel no campo, computadores com interface web na coordenação e ambiente central em nuvem, sem um fornecedor definido. A partir dessas hipóteses, a definição real deverá avaliar compatibilidade com políticas e recursos existentes.
+
+\begin{center}
+\includegraphics[width=\linewidth,height=6cm,keepaspectratio]{arquitetura.png}
+\end{center}
+
+\subsection{Nós de execução e armazenamento}
+\textbf{Dispositivo de campo.} Adotou-se um tablet genérico, Android, como dispositivo de referência, com possibilidade de uso em smartphone mediante avaliação de interface e compatibilidade. O aplicativo móvel terá banco local e armazenamento protegido para anexos, e os templates e dados mínimos serão baixados antes da visita. Outros fatores como a quantidade de usuários, volume de registros e fotos, e armazenamento dependerão de um levantamento posterior.
+
+\textbf{Ambiente central.} Para o projeto inicial (piloto), propõe-se uma VM de aplicação, sincronização e geração de PDF, um banco relacional gerenciado e armazenamento de objetos para fotos e relatórios. A separação entre dados estruturados e anexos evita tratar arquivos grandes como registros comuns. Além disso, a quantidade de recursos, região e capacidade permanecem a dimensionar, e também não há compromisso de alta disponibilidade nesta configuração inicial.
+
+\textbf{Coordenação.} Acesso pelo navegador à interface de acompanhamento, que possibilita a configuração de modelos, o processo de revisão e downloads. O processo de importação/exportação, por sua vez, será operado por um usuário autorizado. Sistemas externos aparecem apenas em fronteira para troca de arquivos.
+
+\subsection{Comunicação, acesso e recuperação}
+A comunicação com o ambiente central utilizará HTTPS quando houver rede, mas o registro local não dependerá de acesso contínuo. Cada alteração tem um identificador e uma versão, e o servidor confirmará o recebimento e tratará reenvios sem duplicação. Anexos terão transmissão controlada, com verificação de integridade e possibilidade de retomada a especificar.
+
+O técnico deverá autenticar-se e preparar os atendimentos com conexão antes da visita. Durante a desconexão, poderá acessar os dados previamente preparados. Em caso de falha ou perda do tablet, os dados já sincronizados poderão ser recuperados do ambiente central, mas registros ainda apenas locais poderão ser perdidos.
+
+O dispositivo manterá apenas os recursos de atendimentos necessários ao trabalho.
+
+Se o ambiente central estiver indisponível, o técnico continuará registrando atendimentos já preparados, conforme a validade de acesso offline. Sincronização, revisão e geração final de PDF aguardarão o retorno do serviço. Monitoramento deverá acompanhar erros de sincronização, espaço, processamento de PDF e disponibilidade. Replicação, escalabilidade e isolamento do processamento de relatórios poderão ser avaliados na expansão.
+
+\endgroup
+
+\pagina{Cronograma, atividades e preço da consultoria}
+
+\pagina{Benefícios, risco do projeto e decisão}
+
+\end{document}

@@ -14,6 +14,7 @@ Aplica-se a metodologia de identificação/classificação de tarefas, predecess
 - [Comparação](comparacao-as-is-to-be.md)
 - [Padrões de workflow](padroes-workflow.md)
 - [Laudon & Laudon](laudon-rastreabilidade.md)
+- [Benefícios, risco do projeto e decisão de investimento](riscos-e-decisao.md)
 - [Validação e auditoria](validacao-e-auditoria.md)
 - [Livro diário reconstruído](livro-diario.md)
 - [Índice de referências versionadas](../../references/README.md)
@@ -27,6 +28,14 @@ Aplica-se a metodologia de identificação/classificação de tarefas, predecess
 | Consultoria do grupo | [BPMN](diagramas/consultoria-grupo.bpmn) | [MMD](diagramas/consultoria-grupo.mmd) |
 
 Os BPMNs incluem BPMN DI e são as fontes formais.
+
+### Atores e apresentação visual
+
+Os três arquivos BPMN representam os responsáveis por raias nomeadas, com formas gráficas BPMN DI para raias e pools. No processo acadêmico, cada raia identifica integrante e papel; a raia da equipe identifica atividades compartilhadas. No AS-IS, atribuições hipotéticas ou não confirmadas aparecem explicitamente nos nomes das raias. O cliente é um participante externo em pool próprio nos processos operacionais, sem raia vazia dentro da empresa.
+
+Cores suaves reforçam a distinção das raias e de seus elementos, mas são apenas uma convenção visual auxiliar: o nome e a posição na raia identificam o responsável, inclusive em impressão monocromática. Os arquivos registram cores nos namespaces OMG color e bpmn.io; a exibição depende do suporte do editor. O ícone de pessoa mantém o significado de tarefa de usuário; a execução física de manutenção usa tarefa manual. A integração ao editor e a legibilidade final devem ser conferidas na ferramenta de apresentação.
+
+No TO-BE, o atendimento é importado já programado. O download do PDF aprovado e o envio por canal externo estão identificados na tarefa final; o fluxo não representa envio automático ou comprovação de recebimento pela aplicação. A distribuição de papéis é proposta e deverá ser revisada pelo grupo.
 
 ## Convenções e limites
 
