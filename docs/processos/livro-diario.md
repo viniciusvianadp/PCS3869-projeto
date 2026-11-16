@@ -46,7 +46,7 @@ timeline
 | [D08](#d08) | Até 08/11/2026 | 08/11/2026 11:09 (`ef9dbc2`) | Versionamento da análise AS-IS e documentos de apoio | Registro do grupo |
 | [D09](#d09) | Até 08/11/2026 | 08/11/2026 12:12 (`c9c9412`) | Análise TO-BE e comparação AS-IS × TO-BE | Proposta |
 | [D10](#d10) | Até 08/11/2026 | 08/11/2026 13:12 (`645a570`) | Diagramas TO-BE e remoção das prévias SVG | Proposta |
-| [D11](#d11) | 15/11/2026 | Não commitado | Revisão do repositório e livro diário v2 | Assistido por IA; revisão humana pendente |
+| [D11](#d11) | 15/11/2026 | 15/11/2026 (`700b91e`) | Revisão do repositório e livro diário v2 | Assistido por IA; revisão humana pendente |
 
 ## Entradas
 
@@ -181,7 +181,7 @@ timeline
 ### D11 — 15/11/2026 — Revisão do repositório e livro diário v2
 
 - **Data do fato:** 15/11/2026.
-- **Registro no repositório:** ainda não commitado.
+- **Registro no repositório:** `700b91e` (15/11/2026), de Gustavo Hess.
 - **Participantes:** Gustavo Hess, com apoio de IA.
 - **O que foi feito:** leitura de todos os documentos, dos três materiais de referência e do histórico de commits; reestruturação deste diário com separação entre data do fato e registro no repositório, entradas detalhadas, evolução dos papéis, registro de uso de IA, fontes consultadas e pendências encontradas.
 - **Correções em relação à v1:** (a) a v1 listava a Aula 9 tanto como "data não indicada" quanto como "Novembro/2026"; pelo cronograma da disciplina, ela é de 27/10/2026; (b) a intenção de manter o diário no GitHub está nas anotações finais do `Green4t.docx`, não nas apresentações; (c) o cronograma confirma a entrega em 01/12/2026, o nome da disciplina (Sistemas de Informação para Engenharia) e a edição do Laudon & Laudon adotada (17ª, 2022).
