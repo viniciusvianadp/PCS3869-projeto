@@ -4,7 +4,7 @@
 **Disciplina:** PCS3869, Sistemas de Informação para Engenharia (2026)
 **Grupo:** Gustavo Hess, Igor Pontes Tresolavy, Mariana Dutra e Vinicius Viana
 **Prazos:** apresentações do projeto final em 01/12/2026; encerramento com apresentação final em 08/12/2026. O projeto vale 30% da média (texto 0,2; apresentação 0,1).
-**Versão:** v3, de 21/11/2026
+**Versão:** v4, de 30/11/2026
 
 Este diário registra o que o grupo fez, quando fez e o que decidiu. As primeiras entradas foram escritas depois dos fatos, a partir das apresentações, dos documentos e do histórico de commits; por isso algumas datas aparecem como intervalo. A partir de D12 o registro acompanha o trabalho mais de perto.
 
@@ -29,6 +29,8 @@ timeline
     16/11/2026 : Rascunho da proposta e BPMNs refeitos
     17/11/2026 : Cronograma de desenvolvimento
     21/11/2026 : Livro diário v3
+    29/11/2026 : Aviso, seção 7 e diagrama de Laudon
+    30/11/2026 : Seção 6 e proposta por gestão, organização e tecnologia : Livro diário v4
     01/12/2026 : Apresentações do projeto final
     08/12/2026 : Apresentação final
 ```
@@ -48,7 +50,9 @@ timeline
 | [D11](#d11) | 15/11/2026 | 15/11 (`700b91e`, `70b634a`) | Revisão do repositório e livro diário v2 |
 | [D12](#d12) | até 16/11 | 16/11 (`0b561b4`) | Rascunho da proposta, BPMNs refeitos e análise de risco |
 | [D13](#d13) | até 17/11 | 17/11 (`4deb0f5`) | Cronograma de desenvolvimento da solução |
-| [D14](#d14) | 21/11/2026 | ainda não versionado | Conferência do repositório e livro diário v3 |
+| [D14](#d14) | 21/11/2026 | 21/11 (`9a9f407`) | Conferência do repositório e livro diário v3 |
+| [D15](#d15) | 29/11/2026 | 29/11 (`a281851` a `7c6ea9d`) | Aviso, arquitetura, seção 7 e diagrama de Laudon |
+| [D16](#d16) | 29 e 30/11/2026 | 30/11 (`46cf114`, `b83d854`, branch) | Seção 6 e proposta organizada por gestão, organização e tecnologia |
 
 ## Entradas
 
@@ -224,9 +228,43 @@ timeline
 <a id="d14"></a>
 ### D14: 21/11/2026, conferência do repositório e livro diário v3
 
+- **Commit:** 21/11/2026 (`9a9f407`).
 - **Participantes:** Gustavo.
 - **O que foi feito:** conferência de todo o repositório depois dos commits de 16 e 17/11 e atualização deste diário (entradas D12 a D14, decisões, pendências). Também validamos o XML dos três BPMNs: todos são bem formados, e o início e o fim do pool do cliente e o fluxo de mensagem da entrega agora têm informação de diagrama, o que resolve uma das pendências da v2.
 - **Uso de IA:** Claude (Anthropic), via Claude Code, na leitura dos arquivos e na redação.
+
+<a id="d15"></a>
+### D15: 29/11/2026, aviso, arquitetura, seção 7 e diagrama de Laudon
+
+- **Data do fato e commits:** 29/11/2026, todos de Mariana: `a281851` (21:16), `4cd2f31` (21:17, merge com a v3 deste diário), `3316af6` (21:33), `eb9b853` (23:09), `1d7d046` (23:34) e `7c6ea9d` (23:39).
+- **O que entrou:**
+  - aviso no início da proposta de que ela é um exercício didático, baseado em informações públicas e relatos, sem dados internos e sem oferta comercial, junto com a correção dos erros de digitação apontados em D12;
+  - "sistema de origem" passou a "sistema legado" no diagrama de arquitetura;
+  - seção 7 da proposta, com a tabela que liga cada dor relatada à mudança proposta, ao benefício esperado e à forma de medir, e cinco riscos com controle e condição para avançar;
+  - diagrama de Laudon & Laudon feito no draw.io (`docs/processos/diagramas/diagrama_laudon.svg` e `.png`);
+  - o prompt usado para a seção 7 ([`PROMPT_BENEFICIOS_RISCOS_DECISAO.md`](../../PROMPT_BENEFICIOS_RISCOS_DECISAO.md)), que também fixa regras de estilo para o texto da proposta.
+- **Planejamento:** às 23:15, a Mariana listou no grupo o que faltava: diagrama de Laudon, livro diário, seção 6, focar a proposta em gestão, organização e tecnologia, e o documento de processo de 3 páginas.
+- **Decisões:** DEC-17 e DEC-18. A seção 7 separa a contratação da consultoria, decisão atual, da implantação da aplicação, decisão posterior, e deixa o nível de risco para a avaliação de alternativas, coerente com DEC-14.
+- **Uso de IA:** o prompt da seção 7 está versionado, mas o arquivo não identifica a ferramenta usada.
+
+<a id="d16"></a>
+### D16: 29 e 30/11/2026, seção 6 e proposta organizada por gestão, organização e tecnologia
+
+- **Data do fato:** noite de 29/11 para 30/11/2026.
+- **Commits:** `46cf114` e `b83d854`, de Gustavo, no branch `proposta-secao6-dimensoes`, ainda não integrado à `main`. Esta v4 do diário entra no commit seguinte do mesmo branch.
+- **Participantes:** Gustavo.
+- **O que foi feito:**
+  - seção 6 da proposta, com cronograma de oito semanas organizado pelos quatro serviços e pelas entregas da seção 2, e planilha de custo com 484 horas, R$ 53.824,00 em serviços e preço total de R$ 69.654,59, números que saem de [`planilha_custos.csv`](../../consulting_docs/planilha_custos.csv);
+  - proposta organizada pelas dimensões de Laudon, com uma tabela de gestão, organização e tecnologia na seção 1.2, a seção 3 como "Gestão: escolha da solução e escopo" (e a nova 3.3, sobre escopo e adoção gradual), a seção 4 como "Organização do trabalho e requisitos da aplicação" (e a nova 4.4, sobre a preparação das pessoas) e a seção 5 como "Tecnologia: arquitetura física proposta";
+  - correções na proposta: a seção 1 deixou de atribuir a lentidão às várias abas e de falar em "migração sem sucesso", as aspas retas deixaram de grudar na palavra seguinte, "green4t" virou "green4T" no aviso e a primeira coluna da tabela de alternativas deixou de esticar "Facilidade de uso";
+  - [rastreabilidade a Laudon & Laudon](laudon-rastreabilidade.md), que resolve o link quebrado dos dois READMEs e registra três frases do diagrama que vão além das evidências;
+  - a seção 7 ficou exatamente como a Mariana escreveu.
+- **Como o preço foi calculado:** a taxa de venda de cada papel é o salário médio × 1,70 ÷ 182 horas × 1,30 × 1,20, arredondada para reais. Os salários são as médias nacionais do Portal Salário, com dados do Novo CAGED atualizados em novembro de 2026: gerente de projetos de TI (CBO 1425-20, R$ 14.141,78) para coordenação e revisão, analista de sistemas (CBO 2124-05, R$ 8.464,59) para análise de SI, e analista de processos e consultor de organização, que dividem o CBO 2521-05 (R$ 5.085,21), para análise de processos e análise organizacional. O fator 1,70 é a razão entre o "custo para a empresa" e o salário que o próprio Portal Salário publica, as 182 horas vêm da jornada de 42 horas semanais das páginas, e overhead de 30%, margem de 20%, contingência de 10% e tributos de 15% são premissas de exercício. O guia salarial da Robert Half foi consultado e descartado, porque a versão disponível (2027) não traz analista de processos, de sistemas nem de negócios.
+- **Verificação:** a proposta foi compilada com pdflatex (TinyTeX) em 7 páginas, uma seção por página, e as somas da tabela de preço foram refeitas por script a partir das horas e taxas escritas no `.tex`.
+- **Orientações da entrega:** o grupo compartilhou fotos do quadro de uma aula, sem data registrada. Elas confirmam a entrega em 01/12, a proposta de 7 páginas com cronograma, atividades e preço em "planilha de custo", o diário no GitHub e o documento de processo, atores e papéis em "3 págs impressas", o que completa o texto cortado no `Green4t.docx` (D02). Para esse documento, o quadro define processo como, de preferência, um BPMN do trabalho do grupo, atores como os integrantes reais e papéis como o que cada um faz no processo, lembrando que um papel pode ter mais de um ator e um ator pode ter mais de um papel. O quadro também recomenda estruturar prompts por objetivo, domínio, contexto, persona, atividades, definições, formato de saída e descrição da entrada, e auditar com mais de uma LLM usando a persona de auditor.
+- **Decisões:** DEC-19 a DEC-22.
+- **Uso de IA:** Claude (Anthropic), via Claude Code, na pesquisa dos salários, no cálculo da planilha, na redação da seção 6 e dos trechos novos, na compilação, na rastreabilidade de Laudon e nesta entrada.
+- **Próximo passo:** revisão do grupo e merge do branch na `main`; documento de processo de 3 páginas.
 
 <a id="papeis"></a>
 ## Evolução dos papéis do grupo
@@ -262,6 +300,12 @@ Essa é a divisão planejada em cada momento. Pelo histórico, os commits até 0
 | DEC-14 | até 16/11/2026 | Avaliar o investimento pela matriz de portfólio de Laudon & Laudon, sem fixar quadrante | Falta base para classificar benefício e risco como altos ou baixos | D12 |
 | DEC-15 | até 16/11/2026 | Piloto planejado em uma área de manutenção, com checklist representativo, sem execução | Adoção gradual; não haverá piloto nesta entrega | D12 |
 | DEC-16 | até 17/11/2026 | Desenvolvimento da solução estimado em 12 semanas relativas, com piloto em S11 e decisão de expansão em S12 | Sequência dos requisitos RF01 a RF06 | D13 |
+| DEC-17 | 29/11/2026 | Abrir a proposta com aviso de exercício didático, sem dados internos e sem oferta comercial | Deixar claro o caráter acadêmico a quem ler o PDF | D15 |
+| DEC-18 | 29/11/2026 | Na seção 7, separar a contratação da consultoria da implantação da aplicação e não fixar o nível de risco | Coerência com DEC-14 e falta de linha de base | D15 |
+| DEC-19 | 30/11/2026 | Organizar a proposta por gestão (seção 3), organização (seção 4) e tecnologia (seção 5), mantendo as sete seções, uma por página | Pedido do grupo de focar a proposta nas três dimensões sem desmontar a estrutura existente | D16 |
+| DEC-20 | 30/11/2026 | Calcular o preço por horas × taxa de venda, com salários do Portal Salário, fator de encargos de 1,70, overhead de 30%, margem de 20%, contingência de 10% e tributos de 15%, e deslocamento reembolsável | Método explícito e fonte pública, sem inventar valores de mercado | D16 |
+| DEC-21 | 30/11/2026 | Usar na proposta uma tabela das três dimensões em vez da figura de Laudon, que fica no repositório | Na largura da página, o texto do diagrama ficaria com cerca de 5 pt | D16 |
+| DEC-22 | 30/11/2026 | Não incluir o Gantt de 12 semanas como figura e citá-lo na seção 6 como referência para a decisão posterior | Ele cobre o desenvolvimento, não a consultoria, e não cabia na página | D16 |
 
 <a id="uso-ia"></a>
 ## Uso de IA
@@ -273,6 +317,8 @@ Essa é a divisão planejada em cada momento. Pelo histórico, os commits até 0
 | até 08/11/2026 | Codex, guiado pelo prompt mestre | Catálogo de tarefas, padrões de workflow, critérios de aceitação | D08, D09; notas "Obs." nos documentos |
 | até 16/11/2026 | Codex, guiado pelo prompt mestre | Rascunho da proposta, BPMNs refeitos, BPMN do grupo, análise de risco | D12; [`PROMPT_CODEX_GREEN4T_BPMN.md`](../../PROMPT_CODEX_GREEN4T_BPMN.md) |
 | 15/11 e 21/11/2026 | Claude (Anthropic), via Claude Code | Reestruturação e atualização deste diário | D11, D14 |
+| até 29/11/2026 | Não identificada no arquivo | Redação da seção 7 a partir de um prompt estruturado | D15; [`PROMPT_BENEFICIOS_RISCOS_DECISAO.md`](../../PROMPT_BENEFICIOS_RISCOS_DECISAO.md) |
+| 29 e 30/11/2026 | Claude (Anthropic), via Claude Code | Pesquisa dos salários de referência, planilha de custo, seção 6, reorganização da proposta, compilação, rastreabilidade de Laudon e v4 deste diário | D16 |
 
 <details>
 <summary>Prompt #1, como aparece no slide 7 das apresentações</summary>
@@ -295,30 +341,32 @@ O prompt mestre completo, incluindo o prompt de auditoria por uma segunda LLM (s
 | GREEN4T. Política de Privacidade Externa, rev. 03 (2025). <https://www.green4t.com/wp-content/uploads/2026/02/PL.00.32.03-Politica-de-Privacidade-Externa_green4T.pdf> | Pré-projeto | não indicado |
 | Publicação no LinkedIn sobre Ongoing/PGI. <https://www.linkedin.com/posts/ongoing-pgi-ia-ugcPost-7513953288673964032-QLdu/> | Pré-projeto; Aula 9, slide 6 | não indicado |
 | DCD Brasil; IT Forum | Aula 9, slide 2 (números de porte) | citados sem URL |
-| LAUDON, K. C.; LAUDON, J. P. *Sistemas de Informação Gerenciais*. 17. ed. São Paulo: Pearson, 2022 | Referencial do projeto; Figura 14.2 em [riscos e decisão](riscos-e-decisao.md) | bibliografia da disciplina |
+| LAUDON, K. C.; LAUDON, J. P. *Sistemas de Informação Gerenciais*. 17. ed. São Paulo: Pearson, 2022 | Referencial do projeto; Figura 14.2 em [riscos e decisão](riscos-e-decisao.md); seção 1.2 da proposta e [rastreabilidade](laudon-rastreabilidade.md) | bibliografia da disciplina |
+| Portal Salário (salario.com.br), páginas das ocupações CBO 1425-20, 2124-05 e 2521-05, com dados do Novo CAGED atualizados em novembro de 2026 | Seção 6 da proposta; [planilha de custo](../../consulting_docs/planilha_custos.csv), que traz os links de cada página | 29/11/2026 |
+| Robert Half, Guia Salarial 2027, páginas de tecnologia e engenharia | Consultado para a seção 6 e descartado (D16) | 29/11/2026 |
 | Cronograma de PCS3869, 2026 | Datas das aulas e da entrega | não versionado |
 | LINFO2382: slides (2025) e relatório-modelo (2025) | Método de workflow, tarefas e padrões | citados no [índice de referências](../../references/README.md), mas não versionados |
 | Relatos de ex-colaboradores e de funcionário | D01, D07 | material não público |
 
 <a id="pendencias"></a>
-## Pendências em 21/11/2026
+## Pendências em 30/11/2026
 
 **Proposta (entrega em 01/12):**
-- Escrever a seção 6 (cronograma, atividades e preço da consultoria, com planilha de custos) e a seção 7 (benefícios, risco e decisão, a partir de [riscos-e-decisao.md](riscos-e-decisao.md)).
-- Decidir se o Gantt de D13 entra na proposta; ele cobre o desenvolvimento da solução, não o trabalho da consultoria.
-- Corrigir a frase que atribui a lentidão às várias abas e os erros de digitação apontados em D12.
+- Revisar em grupo a seção 6 (horas por atividade, taxas e premissas de encargos, overhead, margem, contingência e tributos) e a organização por gestão, organização e tecnologia, no branch `proposta-secao6-dimensoes`, e fazer o merge na `main`.
+- Ajustar no diagrama de Laudon as três frases apontadas na [rastreabilidade](laudon-rastreabilidade.md#pontos-do-diagrama-que-vão-além-das-evidências) e exportar o PNG em escala maior.
 
 **Outros entregáveis:**
-- Documento "Processo utilizado / Atores / Papéis" (3 páginas), que ainda não foi começado. O BPMN do grupo (D12) e a tabela de [papéis](#papeis) servem de base.
+- Documento "Processo utilizado / Atores / Papéis" (3 páginas impressas), que ainda não foi começado. O BPMN do grupo (D12) e a tabela de [papéis](#papeis) servem de base, e o quadro da aula (D16) pede para mostrar que um papel pode ter mais de um ator e um ator, mais de um papel.
+- Dar ao professor acesso ao repositório, que é privado.
 
 **Repositório:**
-- Links quebrados: `laudon-rastreabilidade.md` (citado nos dois READMEs), `diagramas/consultoria-grupo.mmd` (citado no índice de diagramas) e os arquivos LINFO2382 (citados em `references/README.md`). O `README.md` ainda menciona SVG, que foi removido em D10.
+- Links quebrados: `diagramas/consultoria-grupo.mmd` (citado no índice de diagramas) e os arquivos LINFO2382 (citados em `references/README.md`). O `README.md` ainda menciona SVG, que foi removido em D10.
+- O catálogo de tarefas, a RACI, a análise TO-BE e o Mermaid TO-BE, de 08/11, ainda dizem que a coordenação cria e atribui o atendimento, enquanto a proposta e o BPMN TO-BE, desde 16/11, tratam o atendimento como importado já programado.
 - Abrir os três BPMNs no Camunda Modeler ou no bpmn.io e conferir o layout. O XML já foi validado (D14), mas ninguém conferiu visualmente.
 - Fazer a auditoria independente com o prompt da seção 11 do prompt mestre e registrar o que for aceito ou rejeitado.
 
 **Diário:**
 - Confirmar a data de D03, o dia de D05, quem participou de D07 e quem produziu o conteúdo de D08 a D10 e D12.
-- Confirmar o texto completo do item "Processo utilizado / Atores / Papéis (3 páginas…", que está cortado na fonte.
 
 **Levantamento (seguem sem resposta):**
 - Q01 a Q04: quem programa, atribui e encerra a visita; se e como os relatórios são revisados; se a OS tem vínculo com algum sistema; se retrabalho e atraso são frequentes.
@@ -333,8 +381,8 @@ Uma entrada por atividade ou decisão relevante, em ordem cronológica, escrita 
 <summary>Modelo de entrada</summary>
 
 ```markdown
-<a id="d15"></a>
-### D15: DD/MM/AAAA, título curto
+<a id="d17"></a>
+### D17: DD/MM/AAAA, título curto
 
 - **Data do fato:** DD/MM/AAAA
 - **Commit:** `xxxxxxx` (DD/MM/AAAA)
@@ -355,4 +403,5 @@ Uma entrada por atividade ou decisão relevante, em ordem cronológica, escrita 
 |---|---|---|---|
 | v1 | 08/11/2026 | Vinicius Viana (`ef9dbc2`) | Primeira versão, em tabela, com 7 registros; removida do repositório em `0b561b4`, disponível no histórico |
 | v2 | 15/11/2026 | Gustavo Hess (`700b91e`) | Separação entre data do fato e data do commit, 11 entradas detalhadas, papéis, decisões, uso de IA, fontes e pendências |
-| v3 | 21/11/2026 | Gustavo Hess | Entradas D12 a D14 (proposta, BPMNs refeitos, risco, cronograma), decisões DEC-11 a DEC-16, pendências atualizadas e texto revisado |
+| v3 | 21/11/2026 | Gustavo Hess (`9a9f407`) | Entradas D12 a D14 (proposta, BPMNs refeitos, risco, cronograma), decisões DEC-11 a DEC-16, pendências atualizadas e texto revisado |
+| v4 | 30/11/2026 | Gustavo Hess | Entradas D15 e D16 (seção 7, diagrama de Laudon, seção 6 e proposta por dimensões), decisões DEC-17 a DEC-22, orientações do quadro da aula, fontes de salário e pendências atualizadas |
