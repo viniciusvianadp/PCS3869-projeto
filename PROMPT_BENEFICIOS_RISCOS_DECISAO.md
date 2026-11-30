@@ -1,5 +1,9 @@
 # Prompt: seção 7 da proposta (benefícios, risco do projeto e decisão)
 
+Este prompt foi enviado ao modelo Claude Opus 5.5. Ele segue a estrutura recomendada em aula e tem como objetivo atualizar a seção 7 da proposta de consultoria, adicionando a tabela de benefícios e a análise de risco do projeto.
+
+---
+
 ## Objetivo
 
 Redigir a seção **"Benefícios, risco do projeto e decisão"** de `consulting_docs/proposta.tex`, hoje vazia, em **no máximo uma página** (a página 7). A seção deve levar o cliente a considerar a proposta uma boa decisão porque ela é concreta, honesta sobre o que não se sabe e prudente quanto ao compromisso pedido.
