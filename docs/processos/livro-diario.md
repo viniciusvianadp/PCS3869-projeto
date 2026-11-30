@@ -2,7 +2,7 @@
 
 Projeto final de PCS3869, Sistemas de Informação para Engenharia (2026), do grupo formado por Gustavo Hess, Igor Pontes Tresolavy, Mariana Dutra e Vinicius Viana. O tema é a documentação técnica das manutenções da green4T em data centers, tratada como uma proposta de consultoria em SIG. Os documentos são entregues em 01/12/2026, dia das apresentações do projeto final, e a disciplina termina com a apresentação final em 08/12/2026. O projeto vale 30% da média, com 0,2 para o texto e 0,1 para a apresentação.
 
-Versão v8, de 30/11/2026.
+Versão v9, de 30/11/2026.
 
 O diário registra o que o grupo fez, quando fez e o que decidiu. As primeiras entradas foram escritas depois dos fatos, a partir das apresentações, dos documentos e do histórico de commits, e por isso algumas datas aparecem como intervalo; a partir de D12 o registro acompanha o trabalho mais de perto.
 
@@ -299,6 +299,8 @@ Antes da impressão, Gustavo revisou a proposta inteira e o repositório em busc
 
 No repositório, o catálogo de tarefas, a RACI, a análise TO-BE e o Mermaid TO-BE passaram a dizer, como o BPMN TO-BE e a proposta, que a coordenação importa o atendimento já programado e que o PDF aprovado é baixado e enviado por canal externo, sem envio automático nem comprovação de recebimento pela aplicação. Os BPMNs AS-IS e TO-BE foram renderizados com o bpmn-js e conferidos visualmente pela primeira vez. Os dois abrem sem avisos, mas no TO-BE os rótulos "sim" e "não" do gateway "Sem conflito?" estavam desenhados trocados de lugar, embora o XML estivesse certo, e no AS-IS dois rótulos estavam longe das linhas. As posições foram corrigidas, e um script confirmou que, nos três BPMNs, cada rótulo de saída de gateway fica mais perto do próprio fluxo. Os arquivos do LINFO2382, que não estão no repositório, deixaram de aparecer como links no índice de referências.
 
+Uma última leitura independente, feita por outra instância do Claude sem acesso às correções anteriores, confirmou o preço, as páginas, o cronograma e a lógica dos BPMNs e apontou que o documento de processo afirmava como feito o que este diário ainda lista como pendente. A descrição dos papéis passou a falar em responsabilidade por cada parte da proposta, e não em quem a redigiu, a revisão cruzada passou a incluir a revisão dos achados da auditoria, e não a condução dela, e a coordenação passou a conduzir as decisões que o grupo aprova. A matriz de atores e papéis não mudou. A revisão do grupo, que fecha as pendências de revisão, fica para a entrada seguinte.
+
 Na revisão e nas correções, Gustavo usou o Claude (Anthropic), via Claude Code.
 
 <a id="papeis"></a>
@@ -444,4 +446,5 @@ O que foi feito e com quais artefatos, as decisões (com o código DEC, se houve
 | v5 | 30/11/2026 | Gustavo Hess (`6ab1a4b`) | Entrada D17 (documento de processo, atores e papéis e BPMN do grupo), decisões DEC-23 a DEC-25, coluna do documento de processo na evolução dos papéis e pendências atualizadas |
 | v6 | 30/11/2026 | Gustavo Hess (`e8be147`) | Redação revista no diário inteiro, com as entradas em texto corrido e sem mudança de fatos, datas, commits, decisões ou atribuições; entrada D18, desfecho dos pontos abertos em D12 e D13, nota dos papéis atualizada e pendências reorganizadas |
 | v7 | 30/11/2026 | Gustavo Hess (`b229012`) | Entrada D19 (auditoria externa com o Gemini e correções), decisões DEC-26 a DEC-28, limite da validação do AS-IS em D07 e DEC-06, Gemini na tabela de uso de IA e pendências atualizadas |
-| v8 | 30/11/2026 | Gustavo Hess | Entrada D20 (revisão geral para a impressão) e pendências do repositório resolvidas |
+| v8 | 30/11/2026 | Gustavo Hess (`5b16cb7`) | Entrada D20 (revisão geral para a impressão) e pendências do repositório resolvidas |
+| v9 | 30/11/2026 | Gustavo Hess | Resultado da leitura independente final em D20 e ajuste da descrição dos papéis no documento de processo |
