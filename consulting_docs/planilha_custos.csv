@@ -16,15 +16,15 @@ Papel;Ocupação de referência;Salário médio (R$);Custo-hora (R$);Taxa de ven
 "Análise organizacional";"Consultor de organização (CBO 2521-05)";"5.085,21";"47,50";"74";"https://www.salario.com.br/profissao/consultor-de-organizacao-cbo-252105"
 
 "Atividade";"Semanas";"Horas Coordenação e revisão";"Horas Análise de processos";"Horas Análise de SI";"Horas Análise organizacional";"Total de horas";"Valor (R$)"
-"Abertura, acompanhamento e revisão das entregas";"S1-S8";"24";"4";"4";"4";"36";"6.028,00"
+"Abertura, acompanhamento e revisão das entregas";"S1-S7";"24";"4";"4";"4";"36";"6.028,00"
 "Diagnóstico operacional e requisitos";"S1-S3";"16";"60";"36";"40";"152";"15.124,00"
-"Avaliação de alternativas";"S4-S5";"12";"8";"40";"20";"80";"9.464,00"
-"Desenho da solução e do processo futuro";"S5-S7";"16";"48";"56";"24";"144";"15.512,00"
-"Planejamento do piloto e avaliação";"S7-S8";"12";"20";"16";"24";"72";"7.696,00"
-"Total";"";"80";"140";"152";"112";"484";"53.824,00"
+"Ponto de decisão: avaliação de alternativas";"S3";"8";"4";"20";"8";"40";"4.996,00"
+"Desenho da solução e do processo futuro";"S4-S6";"16";"48";"56";"24";"144";"15.512,00"
+"Planejamento do piloto e avaliação";"S6-S7";"12";"20";"16";"24";"72";"7.696,00"
+"Total";"";"76";"136";"132";"100";"444";"49.356,00"
 
-Total de serviços;53.824,00
-Contingência (10%);5.382,40
-Tributos (15% do preço);10.448,19
-Preço total;69.654,59
+Total de serviços;49.356,00
+Contingência (10%);4.935,60
+Tributos (15% do preço);9.580,87
+Preço total;63.872,47
 Despesas de deslocamento;fora do preço;reembolsadas conforme comprovação

@@ -52,9 +52,9 @@ Os relatos permitem identificar o desafio em termos gerais, mas não descrevem o
 \textbf{Entrega:} diagnóstico consolidado, com o processo atual (AS-IS) mapeado, catálogo de requisitos priorizados e lista de pendências. Os requisitos são conferidos com técnicos, para verificar se refletem situações representativas do trabalho em campo.
 
 \subsection{Avaliação de alternativas}
-O serviço compara a melhoria das planilhas, a adoção ou configuração de um FSM de mercado e a aplicação específica, considerando funcionamento offline, integração ao fluxo, facilidade de uso, desempenho, prazo, manutenção e custo total. A comparação preliminar da seção 3 orienta esse estudo, que pode confirmar ou rever a direção recomendada nesta proposta.
+Após o diagnóstico, um ponto de decisão compara a melhoria das planilhas, a adoção ou configuração de um FSM de mercado e a aplicação específica com base nos requisitos priorizados. A análise se concentra nos fatores que podem mudar a escolha — sobretudo funcionamento offline, integração ao fluxo, facilidade de uso e desempenho — e registra, em nível preliminar, as implicações de prazo, manutenção e custo. A comparação preliminar da seção 3 apresenta a hipótese a verificar, não uma conclusão antecipada. Pesquisa extensa de fornecedores, demonstrações, cotações e prova de conceito não fazem parte deste serviço.
 
-\textbf{Entrega:} avaliação e recomendação justificada, com limitações, premissas e verificações necessárias.
+\textbf{Entrega:} registro comparativo conciso e recomendação justificada, com premissas, limitações, estimativas de ordem de grandeza e verificações necessárias antes da decisão de implantação. Se uma incerteza decisiva não puder ser resolvida com as evidências disponíveis, ela será indicada como condição para uma etapa posterior.
 
 \subsection{Desenho da solução e do processo futuro}
 O desenho especifica os requisitos funcionais e operacionais, o processo futuro (TO-BE), as responsabilidades e a arquitetura física, além dos estados documentais, da sincronização, do controle de versões, da revisão e da disponibilização do PDF.
@@ -67,7 +67,7 @@ O planejamento prevê a adoção gradual em uma área de manutenção, com um ch
 \textbf{Entrega:} plano de piloto e roteiro de avaliação.
 
 \pagina{Gestão: escolha da solução e escopo}
-A principal decisão de gestão nesta etapa é qual alternativa aprofundar. O critério que mais pesa é o funcionamento offline, porque a visita precisa prosseguir depois de uma preparação prévia, sem chamada obrigatória ao servidor para registrar e concluir o checklist localmente. Integração, facilidade de uso e desempenho também são prioritários, e integração aqui significa continuidade do processo e troca controlada de dados, sem exigir ligação imediata com sistemas internos, o que leva a começar por um modelo simples de importação e exportação.
+A principal decisão de gestão é qual alternativa merece avançar para especificação e eventual piloto. O critério que mais pesa é o funcionamento offline, porque a visita precisa prosseguir depois de uma preparação prévia, sem chamada obrigatória ao servidor para registrar e concluir o checklist localmente. Integração, facilidade de uso e desempenho também são prioritários, e integração aqui significa continuidade do processo e troca controlada de dados, sem exigir ligação imediata com sistemas internos, o que leva a começar por um modelo simples de importação e exportação.
 
 \begin{center}\small
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.35cm}YYY@{}}
@@ -81,7 +81,7 @@ Custos e prazo & Pode exigir menos mudança inicial; o esforço recorrente preci
 \end{tabularx}\end{center}
 
 \subsection{Direção recomendada}
-Como direção preliminar, recomenda-se aprofundar a alternativa da aplicação específica, com escopo limitado ao registro técnico e à documentação, porque nela o funcionamento offline e a importação e exportação entram como requisitos desde o início, enquanto nas outras duas alternativas dependem de confirmação ou de ajustes, como mostra a tabela. A comparação se apoia em relatos, e não em testes ou cotações, e por isso não demonstra superioridade técnica ou comercial sobre produtos existentes. A avaliação de alternativas (seção 2.2) confirma ou revê essa direção com os dados do diagnóstico, e o desenho e o plano de piloto se ajustam à alternativa escolhida.
+Como hipótese inicial, recomenda-se avaliar uma aplicação específica, com escopo limitado ao registro técnico e à documentação, porque nela o funcionamento offline e a importação e exportação podem ser tratados como requisitos desde o início. Nas outras alternativas, esses pontos dependem de confirmação ou de ajustes. A comparação se apoia em relatos, e não em testes ou cotações, e por isso não demonstra superioridade técnica ou comercial sobre produtos existentes. O ponto de decisão após o diagnóstico (seção 2.2) confirma ou revê essa hipótese com os requisitos e evidências levantados; o desenho e o plano de piloto seguem a alternativa escolhida.
 
 \subsection{Condições de aceitação da direção}
 A solução deve preservar os registros confirmados localmente após um encerramento inesperado, tratar reenvios sem duplicação e gerar relatórios consistentes com a versão aprovada, e a facilidade de uso e o desempenho serão avaliados no dispositivo de referência. Limites numéricos de tempo, volume e armazenamento ficam fora deste escopo preliminar.
@@ -143,22 +143,22 @@ O técnico se autentica e prepara os atendimentos com conexão, antes da visita,
 Se o ambiente central ficar indisponível, o técnico continua registrando os atendimentos já preparados, dentro da validade do acesso offline, e a sincronização, a revisão e a geração do PDF esperam o serviço voltar. O monitoramento acompanha erros de sincronização, espaço, processamento de PDF e disponibilidade, e replicação, escalabilidade e isolamento do processamento de relatórios ficam para a avaliação da expansão.
 
 \pagina{Cronograma, atividades e preço da consultoria}
-A consultoria está planejada para oito semanas, contadas a partir da definição do interlocutor da green4T e da liberação dos acessos, e suas atividades seguem os quatro serviços da seção 2. O cronograma indica as semanas de cada serviço e a entrega que o encerra.
+A consultoria está planejada para sete semanas, contadas a partir da definição do interlocutor da green4T e da liberação dos acessos, e suas atividades seguem os quatro serviços da seção 2. O cronograma indica as semanas de cada serviço e a entrega que o encerra.
 
 \begin{center}\small
 \setlength{\tabcolsep}{0pt}
-\begin{tabularx}{\linewidth}{@{}Y@{\hspace{3mm}}GGGGGGGG@{\hspace{3mm}}>{\raggedright\arraybackslash}p{5.6cm}@{}}
+\begin{tabularx}{\linewidth}{@{}Y@{\hspace{3mm}}GGGGGGG@{\hspace{3mm}}>{\raggedright\arraybackslash}p{5.6cm}@{}}
 \toprule
-Atividade & S1 & S2 & S3 & S4 & S5 & S6 & S7 & S8 & Entrega\\\midrule
-Abertura: interlocutor e acessos & \barra &&&&&&&& Agenda de entrevistas e visitas\\
-Diagnóstico operacional e requisitos & \barra & \barra & \barra &&&&&& Diagnóstico e requisitos priorizados\\
-Avaliação de alternativas &&&& \barra & \barra &&&& Recomendação justificada\\
-Desenho da solução e do processo futuro &&&&& \barra & \barra & \barra && Especificação integrada\\
-Planejamento do piloto e avaliação &&&&&&& \barra & \barra & Plano de piloto e roteiro de avaliação\\
-Acompanhamento e revisão das entregas & \barra & \barra & \barra & \barra & \barra & \barra & \barra & \barra & Situação semanal ao interlocutor\\\bottomrule
+Atividade & S1 & S2 & S3 & S4 & S5 & S6 & S7 & Entrega\\\midrule
+Abertura: interlocutor e acessos & \barra &&&&&&& Agenda de entrevistas e visitas\\
+Diagnóstico operacional e requisitos & \barra & \barra & \barra &&&&& Diagnóstico e requisitos priorizados\\
+Ponto de decisão: avaliação de alternativas &&& \barra &&&&& Recomendação justificada\\
+Desenho da solução e do processo futuro &&&& \barra & \barra & \barra && Especificação integrada\\
+Planejamento do piloto e avaliação &&&&&& \barra & \barra & Plano de piloto e roteiro de avaliação\\
+Acompanhamento e revisão das entregas & \barra & \barra & \barra & \barra & \barra & \barra & \barra & Situação semanal ao interlocutor\\\bottomrule
 \end{tabularx}\end{center}
 
-No diagnóstico, as entrevistas com técnicos e coordenação levantam quem programa, atribui e encerra as visitas, como os relatórios são revisados e como a ordem de serviço se liga a outros sistemas, enquanto o exame de amostras autorizadas da planilha mapeia abas, campos e regras de preenchimento e o acompanhamento de visitas mede o processo atual antes da definição de metas. A avaliação de alternativas estima custo e prazo de cada alternativa e define o nível de risco do projeto, que a seção 7 deixa para essa etapa. O desenho começa ainda durante a avaliação, pelas partes do processo futuro que valem para qualquer alternativa, como papéis e revisão, e cada entrega passa por revisão interna antes de seguir para o cliente.
+Em S1–S2, entrevistas e análise de amostras levantam o fluxo atual, os campos, as regras e uma linha de base do processo. Em S2–S3, os requisitos são priorizados e validados com técnicos. No fim de S3, o ponto de decisão compara as alternativas e registra estimativas preliminares, riscos e incertezas, sem pesquisa extensa de mercado ou cotações. Em S4–S6, a alternativa escolhida é detalhada em requisitos, processo futuro, responsabilidades, arquitetura e critérios de aceitação; em S6–S7, esses elementos orientam o plano e a avaliação do piloto. Cada entrega passa por revisão interna antes de seguir para o cliente.
 
 \subsection{Planilha de custo}
 O preço resulta das horas de cada papel multiplicadas por uma taxa de venda. A taxa parte do salário médio nacional de uma ocupação de referência, publicado pelo Portal Salário com dados do Novo CAGED atualizados em novembro de 2026\footnote{Portal Salário, \url{https://www.salario.com.br}, páginas das ocupações CBO 1425-20, 2124-05 e 2521-05, consultadas em 29 nov. 2026.}: gerente de projetos de TI para a coordenação e revisão (R\$ 14.141,78), analista de sistemas para a análise de SI (R\$ 8.464,59) e analista de processos e consultor de organização, que dividem a mesma ocupação na Classificação Brasileira de Ocupações, para a análise de processos e a análise organizacional (R\$ 5.085,21). O salário recebe 70\% de encargos, a mesma proporção que a fonte usa para estimar o custo da contratação, é dividido por 182 horas mensais (jornada de 42 horas semanais) e o custo-hora resultante recebe 30\% de overhead, para estrutura e horas não faturáveis, e 20\% de margem.
@@ -170,22 +170,22 @@ Atividade & Coord. & Proc. & SI & Org. & Horas & Valor (R\$)\\\midrule
 Taxa de venda (R\$ por hora) & 206 & 74 & 123 & 74 & & \\\midrule
 Abertura, acompanhamento e revisão das entregas & 24 & 4 & 4 & 4 & 36 & 6.028,00\\
 Diagnóstico operacional e requisitos & 16 & 60 & 36 & 40 & 152 & 15.124,00\\
-Avaliação de alternativas & 12 & 8 & 40 & 20 & 80 & 9.464,00\\
+Ponto de decisão: avaliação de alternativas & 8 & 4 & 20 & 8 & 40 & 4.996,00\\
 Desenho da solução e do processo futuro & 16 & 48 & 56 & 24 & 144 & 15.512,00\\
 Planejamento do piloto e avaliação & 12 & 20 & 16 & 24 & 72 & 7.696,00\\\midrule
-Total de serviços & 80 & 140 & 152 & 112 & 484 & 53.824,00\\
-Contingência de 10\% sobre os serviços & & & & & & 5.382,40\\
-Tributos sobre o faturamento (15\% do preço) & & & & & & 10.448,19\\\midrule
-Preço total & & & & & & 69.654,59\\\bottomrule
+Total de serviços & 76 & 136 & 132 & 100 & 444 & 49.356,00\\
+Contingência de 10\% sobre os serviços & & & & & & 4.935,60\\
+Tributos sobre o faturamento (15\% do preço) & & & & & & 9.580,87\\\midrule
+Preço total & & & & & & 63.872,47\\\bottomrule
 \end{tabularx}\end{center}
 
-As colunas trazem as horas de coordenação e revisão (Coord.), análise de processos (Proc.), análise de SI (SI) e análise organizacional (Org.). A contingência cobre o risco de o diagnóstico exigir mais entrevistas por falta de amostras ou de tempo dos técnicos, os tributos são calculados por dentro, como 15\% do preço final, alíquota adotada como premissa, e as despesas de deslocamento serão reembolsadas conforme comprovação. Desenvolvimento, licenças, infraestrutura e execução do piloto ficam fora do preço porque pertencem à decisão posterior da seção 7, e serão estimados na avaliação de alternativas e no plano de piloto a partir do planejamento preliminar, que prevê cerca de doze semanas para desenvolver a primeira versão, testá-la e conduzir e avaliar o piloto. Todos os valores são de exercício e não constituem cotação.
+As colunas indicam as horas de coordenação e revisão (Coord.), análise de processos (Proc.), análise de SI (SI) e análise organizacional (Org.). A contingência cobre entrevistas adicionais; os tributos, adotados como premissa, são calculados por dentro a 15\% do preço final. Deslocamentos serão reembolsados mediante comprovação. Desenvolvimento, licenças, infraestrutura e piloto não estão incluídos; seus custos serão estimados após a escolha da alternativa. Para a hipótese de aplicação específica, prevê-se preliminarmente um ciclo posterior de cerca de 12 semanas: validar a especificação e preparar a arquitetura (S1–S3), desenvolver (S3–S9), testar (S9–S10), executar o piloto (S11) e avaliar resultados (S12). O prazo depende dos recursos e deverá ser revisto. Os valores são ilustrativos, não uma cotação.
 
 \pagina{Análise de benefícios e riscos do projeto}
 Esta seção distingue a contratação da consultoria, decisão atual, da implantação da aplicação, decisão posterior.
 
 \subsection{Benefícios esperados}
-Os benefícios imediatos da consultoria correspondem às suas entregas. Mesmo que o estudo detalhado não confirme a recomendação pela aplicação específica, o diagnóstico e a avaliação de alternativas poderão orientar a melhoria das planilhas ou a adoção de um sistema pronto. O desenho da solução e o plano de piloto precisariam ser adaptados à alternativa escolhida.
+Os benefícios imediatos da consultoria correspondem às suas entregas. Mesmo que o ponto de decisão não confirme a hipótese da aplicação específica, o diagnóstico e a comparação concisa poderão orientar a melhoria das planilhas ou a adoção de um sistema pronto. O desenho da solução e o plano de piloto precisarão seguir a alternativa escolhida.
 
 Por sua vez, os benefícios da futura solução são expectativas que somente o piloto poderá verificar. Para isso, a consultoria deverá definir indicadores, que precisarão ser medidos no processo atual antes da fixação de metas.
 
@@ -203,7 +203,7 @@ Falha por falta de conexão em uma tentativa anterior de aplicativo online. & Pr
 \end{tabularx}\end{center}
 
 \subsection{Riscos do projeto}
-O risco do projeto depende principalmente de seu tamanho, da clareza dos requisitos e da experiência com a tecnologia. A restrição do piloto a uma área de manutenção e a um checklist parcial tende a reduzir o risco. Por outro lado, o desconhecimento dos campos, das regras e das interfaces tende a elevá-lo. A experiência de quem desenvolveria e sustentaria a solução ainda não foi levantada. Por isso, o nível de risco deverá ser definido na avaliação de alternativas. Os riscos prioritários são apresentados a seguir.
+O risco do projeto depende principalmente de seu tamanho, da clareza dos requisitos e da experiência com a tecnologia. A restrição do piloto a uma área de manutenção e a um checklist parcial tende a reduzir o risco. Por outro lado, o desconhecimento dos campos, das regras e das interfaces tende a elevá-lo. A experiência de quem desenvolveria e sustentaria a solução ainda não foi levantada. O ponto de decisão registrará os riscos conhecidos e as incertezas que precisam ser resolvidas antes do piloto; a avaliação detalhada dos riscos da implantação caberá à etapa posterior, com a alternativa definida. Os riscos prioritários são apresentados a seguir.
 
 \begin{center}\small
 \begin{tabularx}{\linewidth}{@{}YYY@{}}
