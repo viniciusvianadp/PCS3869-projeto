@@ -361,16 +361,15 @@
         <di:waypoint x="3029" y="655" />
         <di:waypoint x="3094" y="655" />
         <bpmndi:BPMNLabel>
-          <dc:Bounds x="2994" y="685" width="38" height="14" />
+          <dc:Bounds x="3040" y="635" width="38" height="14" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_18_di" bpmnElement="Flow_18">
-        <di:waypoint x="3029" y="655" />
-        <di:waypoint x="3049.5" y="655" />
-        <di:waypoint x="3049.5" y="885" />
+        <di:waypoint x="3005" y="679" />
+        <di:waypoint x="3005" y="885" />
         <di:waypoint x="3070" y="885" />
         <bpmndi:BPMNLabel>
-          <dc:Bounds x="3052" y="619" width="38" height="14" />
+          <dc:Bounds x="3011" y="690" width="38" height="14" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_19_di" bpmnElement="Flow_19">

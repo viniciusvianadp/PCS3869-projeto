@@ -20,7 +20,7 @@ Esta revisão não é auditoria independente por outra LLM nem validação empre
 
 ## Verificações técnicas executadas
 
-Os BPMNs incluem BPMN DI; o AS-IS foi atualizado para mencionar o checklist em Excel e a planilha com várias abas. O XML foi revalidado como bem formado; falta conferir a abertura visual e a conformidade semântica completa no Camunda Modeler/BPMN.io, não acionados nesta execução. Mermaid é auxiliar, não BPMN 2.0.
+Os BPMNs incluem BPMN DI; o AS-IS foi atualizado para mencionar o checklist em Excel e a planilha com várias abas. O XML foi revalidado como bem formado. Em 30/11, os três BPMNs foram abertos no bpmn-js (a biblioteca do bpmn.io) sem avisos e conferidos visualmente (livro diário, D20). Mermaid é auxiliar, não BPMN 2.0.
 
 ## Auditoria independente posterior
 
@@ -39,7 +39,7 @@ A auditoria independente foi feita em 30/11/2026 com o Gemini, usando o [prompt 
 - Levantar sistemas e integrações documentados, sem presumir APIs.
 - Definir necessidade de revisão/aceite e responsáveis.
 - Confirmar papéis acadêmicos e realizar revisão cruzada.
-- Testar a abertura dos BPMNs AS-IS e TO-BE em ferramenta BPMN; a auditoria independente foi feita em 30/11 (ver [auditoria externa](auditoria-externa.md)).
+- A abertura dos BPMNs AS-IS e TO-BE foi testada no bpmn-js em 30/11, sem avisos, e os rótulos foram corrigidos ([livro diário, D20](livro-diario.md#d20)); a auditoria independente foi feita no mesmo dia (ver [auditoria externa](auditoria-externa.md)).
 - Separar exemplos de campos de análise relatados (E07/E16) dos campos candidatos de RAT/OS da síntese do DOCX; estes últimos não comprovam formulário em uso.
 - Conferir nas fontes primárias as afirmações públicas sobre PGI, DCIM/COR, Salesforce e números de escala antes da entrega final.
 - Confirmar com os integrantes as datas e participações que o [livro diário](livro-diario.md#pendencias) ainda lista como pendentes.

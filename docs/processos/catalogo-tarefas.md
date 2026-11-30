@@ -55,7 +55,7 @@ A síntese/proposta da documentação preliminar do grupo sugere campos para um 
 
 | ID | Tarefa | Pred. | Descrição | Papel | Nat. | Entrada → saída | Justificativa | Base |
 |---|---|---|---|---|---|---|---|---|
-| T01 | Criar/atribuir atendimento | — | Associar visita e técnico. | Coordenação | I | Solicitação → atendimento atribuído | Decisão/alocação | Proposta; OS atual não presumida |
+| T01 | Importar atendimento já programado | — | Receber a visita e o técnico já definidos fora da aplicação; criação, agendamento e atribuição ficam fora do recorte da primeira versão. | Coordenação | I | Atendimento programado → atendimento importado | Mudança de sistema/fronteira de importação | Proposta (DEC-12); OS atual não presumida |
 | T02 | Preparar pacote offline | T01 | Baixar templates e dados autorizados. | FSM | A | Atendimento → pacote local | Software/local e pré-condição | P02 |
 | T03 | Confirmar pacote | T02 | Técnico verifica dados antes de entrar em área sem rede. | Técnico | I | Pacote → pronto/exceção | Decisão/local | P02 |
 | T04 | Resolver pacote ausente | T03 não | Obter pacote ou reagendar/seguir alternativa autorizada. | Coordenação+técnico | I | Ausência → pronto ou reagendado | Exceção/espera | Proposta, política a validar |
@@ -72,5 +72,5 @@ A síntese/proposta da documentação preliminar do grupo sugere campos para um 
 | T15 | Gerar relatório final | T13 confirmado | Gerar PDF versionado dos dados sincronizados. | FSM | A | Dados → PDF final | Formato/estado | P03 |
 | T16 | Revisar relatório | T15 | Aprovar ou devolver. | Revisor* | I | PDF → aprovado/devolvido | Decisão/separação proposta | H03/P03 |
 | T17 | Corrigir informação | T16 devolvido | Corrigir com trilha e sincronizar nova versão. | Técnico+FSM | I/A | Pendências → versão corrigida | Ciclo de correção | Proposta |
-| T18 | Disponibilizar ao cliente | T16 aprovado | Enviar canal autorizado e registrar estado/recibo. | Coordenação/FSM* | I/A | PDF aprovado → entregue | Ator/canal | Proposta; canal a validar |
-| T19 | Registrar encerramento | T18 | Preservar histórico conforme política. | Coordenação/FSM* | I/A | Recibo → encerrado | Mudança de estado | Proposta |
+| T18 | Baixar PDF aprovado e enviar por canal externo | T16 aprovado | Baixar o PDF aprovado e enviá-lo por canal externo autorizado; a aplicação não envia automaticamente nem comprova o recebimento. | Coordenação* | I | PDF aprovado → PDF enviado | Ator/canal | Proposta (DEC-12); canal a validar |
+| T19 | Registrar encerramento | T18 | Marcar o atendimento como encerrado e preservar o histórico conforme política. | Coordenação/FSM* | I/A | PDF enviado → atendimento encerrado | Mudança de estado | Proposta (RF06); não aparece como tarefa no BPMN TO-BE |

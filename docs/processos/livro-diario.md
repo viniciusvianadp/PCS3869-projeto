@@ -2,7 +2,7 @@
 
 Projeto final de PCS3869, Sistemas de Informação para Engenharia (2026), do grupo formado por Gustavo Hess, Igor Pontes Tresolavy, Mariana Dutra e Vinicius Viana. O tema é a documentação técnica das manutenções da green4T em data centers, tratada como uma proposta de consultoria em SIG. Os documentos são entregues em 01/12/2026, dia das apresentações do projeto final, e a disciplina termina com a apresentação final em 08/12/2026. O projeto vale 30% da média, com 0,2 para o texto e 0,1 para a apresentação.
 
-Versão v7, de 30/11/2026.
+Versão v8, de 30/11/2026.
 
 O diário registra o que o grupo fez, quando fez e o que decidiu. As primeiras entradas foram escritas depois dos fatos, a partir das apresentações, dos documentos e do histórico de commits, e por isso algumas datas aparecem como intervalo; a partir de D12 o registro acompanha o trabalho mais de perto.
 
@@ -53,7 +53,8 @@ timeline
 | [D16](#d16) | 29 e 30/11/2026 | 30/11 (`46cf114`, `b83d854`, branch) | Seção 6 e proposta organizada por gestão, organização e tecnologia |
 | [D17](#d17) | 30/11/2026 | 30/11 (`8318362`, `6ab1a4b`, branch) | Documento de processo, atores e papéis e BPMN do grupo redesenhado |
 | [D18](#d18) | 30/11/2026 | 30/11 (`e8be147`, branch) | Revisão do livro diário para a entrega |
-| [D19](#d19) | 30/11/2026 | 30/11 (branch) | Auditoria externa com o Gemini e correções |
+| [D19](#d19) | 30/11/2026 | 30/11 (`b229012`, branch) | Auditoria externa com o Gemini e correções |
+| [D20](#d20) | 30/11/2026 | 30/11 (branch) | Revisão geral para a impressão |
 
 ## Entradas
 
@@ -279,7 +280,7 @@ O prompt de auditoria externa passou a incluir o diário e o diagrama de Laudon 
 <a id="d19"></a>
 ### D19: 30/11/2026, auditoria externa com o Gemini e correções
 
-Data do fato: 30/11/2026. Commit: no branch `documento-processo`, depois de `e8be147`. Participantes: Gustavo.
+Data do fato: 30/11/2026. Commit: `b229012`, no branch `documento-processo`. Participantes: Gustavo.
 
 Gustavo rodou a auditoria no Gemini com o prompt de [`PROMPT_AUDITORIA_EXTERNA.md`](../../PROMPT_AUDITORIA_EXTERNA.md) e os sete anexos, que eram os dois PDFs, o diário, a tabela de evidências, a rastreabilidade de Laudon, o diagrama de Laudon e a planilha de custo. O relatório voltou com 12 achados, quatro de gravidade alta, seis média e dois baixa, e com os vereditos "apto com ressalvas" para a proposta e o diário e "requer revisão" para o documento de processo. Ele está versionado sem alterações em [`auditoria/relatorio-gemini-2026-11-30.md`](auditoria/relatorio-gemini-2026-11-30.md).
 
@@ -288,6 +289,17 @@ Cada achado foi conferido na fonte antes de ser classificado, comparando o PDF c
 As correções aceitas mudaram a proposta, o documento de processo, o BPMN do grupo e este diário. Na proposta, a aplicação própria passou a ser uma direção preliminar, que a avaliação de alternativas confirma ou revê (DEC-26), a seção 2 passou a citar a coordenação que a seção 6 cobra, a 4.2 foi reescrita, a tabela de requisitos ganhou espaço entre as linhas e a 6.1 diz que os tributos são calculados por dentro, enquanto a seção 7 ficou como estava. No documento de processo, a seção 1.2 diz o limite da validação do AS-IS, a 1.3 traz o resultado da auditoria e a 2.2 diz que os papéis foram ajustados ao longo do trabalho. O BPMN do grupo ganhou junções exclusivas antes de "Validar o AS-IS com informantes" e de "Redigir proposta, diário e documentos" (DEC-28), e DEC-06 e D07 passaram a dizer o limite da validação. Os dois PDFs foram recompilados, com 7 e 3 páginas.
 
 O Gemini (Google) foi a LLM auditora, e na triagem e nas correções Gustavo usou o Claude (Anthropic), via Claude Code. Ficam pendentes as três frases do diagrama de Laudon e a identificação da ferramenta usada na seção 7, que dependem de Mariana, e a revisão do grupo sobre a classificação.
+
+<a id="d20"></a>
+### D20: 30/11/2026, revisão geral para a impressão
+
+Data do fato: 30/11/2026. Commit: no branch `documento-processo`, depois de `b229012`. Participantes: Gustavo.
+
+Antes da impressão, Gustavo revisou a proposta inteira e o repositório em busca de inconsistências. Na proposta, as seções 2 a 5, que ainda tinham a redação do rascunho de 16/11, foram reescritas sem mudar o conteúdo: saiu o erro "requerir" da tabela de alternativas, a aplicação passou a se chamar sempre "aplicação específica", como na seção 7, a sigla FSM passou a ser definida onde aparece pela primeira vez (seção 1.2) e a entrega do diagnóstico passou a nomear o mapeamento do processo atual (AS-IS). A figura de arquitetura foi regerada a partir do mesmo `.dot`, com os rótulos das setas em fonte maior e "HTTPS quando houver rede" reescrito como "HTTPS, com rede" e reposicionado para não cruzar a seta, e entrou na proposta como PDF vetorial. A seção 7 não mudou, a proposta continua com 7 páginas e as somas da tabela de preço foram conferidas de novo por script.
+
+No repositório, o catálogo de tarefas, a RACI, a análise TO-BE e o Mermaid TO-BE passaram a dizer, como o BPMN TO-BE e a proposta, que a coordenação importa o atendimento já programado e que o PDF aprovado é baixado e enviado por canal externo, sem envio automático nem comprovação de recebimento pela aplicação. Os BPMNs AS-IS e TO-BE foram renderizados com o bpmn-js e conferidos visualmente pela primeira vez. Os dois abrem sem avisos, mas no TO-BE os rótulos "sim" e "não" do gateway "Sem conflito?" estavam desenhados trocados de lugar, embora o XML estivesse certo, e no AS-IS dois rótulos estavam longe das linhas. As posições foram corrigidas, e um script confirmou que, nos três BPMNs, cada rótulo de saída de gateway fica mais perto do próprio fluxo. Os arquivos do LINFO2382, que não estão no repositório, deixaram de aparecer como links no índice de referências.
+
+Na revisão e nas correções, Gustavo usou o Claude (Anthropic), via Claude Code.
 
 <a id="papeis"></a>
 ## Evolução dos papéis do grupo
@@ -348,7 +360,7 @@ A tabela mostra a divisão planejada em cada momento. O autor de cada commit est
 | 15/11 e 21/11/2026 | Claude (Anthropic), via Claude Code | Reestruturação e atualização deste diário | D11, D14 |
 | até 29/11/2026 | Não identificada no arquivo | Redação da seção 7 a partir de um prompt estruturado | D15; [`PROMPT_BENEFICIOS_RISCOS_DECISAO.md`](../../PROMPT_BENEFICIOS_RISCOS_DECISAO.md) |
 | 29 e 30/11/2026 | Claude (Anthropic), via Claude Code | Pesquisa dos salários de referência, planilha de custo, seção 6, reorganização da proposta, compilação, rastreabilidade de Laudon e v4 deste diário | D16 |
-| 30/11/2026 | Claude (Anthropic), via Claude Code | BPMN do grupo, documento de processo, atores e papéis, prompt de auditoria externa, v5 a v7 deste diário, triagem dos achados da auditoria e correções | D17, D18, D19; [`PROMPT_AUDITORIA_EXTERNA.md`](../../PROMPT_AUDITORIA_EXTERNA.md) |
+| 30/11/2026 | Claude (Anthropic), via Claude Code | BPMN do grupo, documento de processo, atores e papéis, prompt de auditoria externa, v5 a v8 deste diário, triagem dos achados da auditoria, correções e revisão geral para a impressão | D17 a D20; [`PROMPT_AUDITORIA_EXTERNA.md`](../../PROMPT_AUDITORIA_EXTERNA.md) |
 | 30/11/2026 | Gemini (Google) | Auditoria externa dos três entregáveis, com a persona de auditor cético e independente | D19; [relatório](auditoria/relatorio-gemini-2026-11-30.md) e [classificação dos achados](auditoria-externa.md) |
 
 <details>
@@ -393,12 +405,6 @@ O prompt mestre completo, com o prompt de auditoria por uma segunda LLM na seç�
 - Revisar em grupo o [documento de processo, atores e papéis](../../process_docs/processo.pdf), este diário e a [classificação dos achados da auditoria](auditoria-externa.md), no branch `documento-processo`, e fazer o merge na `main`.
 - Dar ao professor acesso ao repositório, que é privado.
 
-### Repositório
-
-- Os arquivos LINFO2382 citados em `references/README.md` não estão no repositório, e os links estão quebrados.
-- O catálogo de tarefas, a RACI, a análise TO-BE e o Mermaid TO-BE, de 08/11, ainda dizem que a coordenação cria e atribui o atendimento, enquanto a proposta e o BPMN TO-BE, desde 16/11, tratam o atendimento como importado já programado.
-- Abrir os BPMNs AS-IS e TO-BE no Camunda Modeler ou no bpmn.io e conferir o layout. O XML deles foi validado em D14 e o BPMN do grupo foi renderizado e conferido em D17, mas ninguém conferiu visualmente os outros dois.
-
 ### Diário
 
 - Confirmar a data de D03, o dia de D05, quem participou de D07 e quem produziu o conteúdo de D08 a D10 e D12.
@@ -417,8 +423,8 @@ Cada atividade ou decisão relevante ganha uma entrada, em ordem cronológica e 
 <summary>Modelo de entrada</summary>
 
 ```markdown
-<a id="d20"></a>
-### D20: DD/MM/AAAA, título curto
+<a id="d21"></a>
+### D21: DD/MM/AAAA, título curto
 
 Data do fato: DD/MM/AAAA. Commit: `xxxxxxx` (DD/MM/AAAA). Participantes: nomes. Evidências: códigos, se houver.
 
@@ -437,4 +443,5 @@ O que foi feito e com quais artefatos, as decisões (com o código DEC, se houve
 | v4 | 30/11/2026 | Gustavo Hess (`78d64ee`) | Entradas D15 e D16 (seção 7, diagrama de Laudon, seção 6 e proposta por dimensões), decisões DEC-17 a DEC-22, orientações do quadro da aula, fontes de salário e pendências atualizadas |
 | v5 | 30/11/2026 | Gustavo Hess (`6ab1a4b`) | Entrada D17 (documento de processo, atores e papéis e BPMN do grupo), decisões DEC-23 a DEC-25, coluna do documento de processo na evolução dos papéis e pendências atualizadas |
 | v6 | 30/11/2026 | Gustavo Hess (`e8be147`) | Redação revista no diário inteiro, com as entradas em texto corrido e sem mudança de fatos, datas, commits, decisões ou atribuições; entrada D18, desfecho dos pontos abertos em D12 e D13, nota dos papéis atualizada e pendências reorganizadas |
-| v7 | 30/11/2026 | Gustavo Hess | Entrada D19 (auditoria externa com o Gemini e correções), decisões DEC-26 a DEC-28, limite da validação do AS-IS em D07 e DEC-06, Gemini na tabela de uso de IA e pendências atualizadas |
+| v7 | 30/11/2026 | Gustavo Hess (`b229012`) | Entrada D19 (auditoria externa com o Gemini e correções), decisões DEC-26 a DEC-28, limite da validação do AS-IS em D07 e DEC-06, Gemini na tabela de uso de IA e pendências atualizadas |
+| v8 | 30/11/2026 | Gustavo Hess | Entrada D20 (revisão geral para a impressão) e pendências do repositório resolvidas |

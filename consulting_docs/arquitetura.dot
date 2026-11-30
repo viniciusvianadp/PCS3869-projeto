@@ -1,7 +1,7 @@
 digraph arquitetura {
  graph [rankdir=LR, bgcolor="transparent", fontname="Helvetica", nodesep=0.3, ranksep=0.5];
  node [shape=box, style="rounded,filled", fillcolor="#f0f4f8", fontname="Helvetica", fontsize=11];
- edge [fontname="Helvetica", fontsize=9];
+ edge [fontname="Helvetica", fontsize=11];
  subgraph cluster_campo {
  label="Tablet Android do técnico\n(referência proposta)"; fontname="Helvetica";
  app [label="Aplicativo móvel de campo"];
@@ -19,7 +19,7 @@ digraph arquitetura {
  }
  gestor [label="Computador da coordenação\ninterface web"];
  externo [label="Sistema legado\ninterface a confirmar",style="rounded,dashed"];
- app -> api [dir=both,xlabel="HTTPS quando\nhouver rede"];
+ app -> api [dir=both,taillabel="HTTPS, com rede",labeldistance=7.1,labelangle=-21];
  gestor -> api [dir=both,label="HTTPS"];
  externo -> api [dir=both,label="importação/exportação\npor usuário autorizado",style=dashed];
 }

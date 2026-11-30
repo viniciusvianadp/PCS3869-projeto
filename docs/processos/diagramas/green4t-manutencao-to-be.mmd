@@ -1,5 +1,5 @@
 flowchart LR
-  S((Início)) --> A[Criar/atribuir atendimento] --> B[Preparar pacote offline]
+  S((Início)) --> A[Importar atendimento já programado] --> B[Preparar pacote offline]
   B --> C[Confirmar pacote local] --> D{Pacote pronto?}
   D -->|Não| X[Obter pacote ou reagendar] --> B
   D -->|Sim| E[Executar manutenção] --> F[Registrar local por item] --> G[Persistir/validar localmente] --> MORE{Há mais itens da visita?}
@@ -12,4 +12,4 @@ flowchart LR
   L -->|Não| FIX[Repetir/resolver conflito] --> K
   L -->|Sim| N[Gerar PDF final] --> O[Revisar relatório] --> P{Aprovado?}
   P -->|Não| Q[Corrigir e sincronizar versão] --> K
-  P -->|Sim| R[Enviar relatório aprovado] --> Z((Fim))
+  P -->|Sim| R[Baixar PDF aprovado e enviar por canal externo] --> Z((Fim))
