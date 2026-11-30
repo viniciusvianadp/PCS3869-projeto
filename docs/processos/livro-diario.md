@@ -1,8 +1,8 @@
 # Livro diário do projeto
 
-Projeto final de PCS3869, Sistemas de Informação para Engenharia (2026), do grupo formado por Gustavo Hess, Igor Pontes Tresolavy, Mariana Dutra e Vinicius Viana. O tema é a documentação técnica das manutenções da green4T em data centers, tratada como uma proposta de consultoria em SIG. Os documentos são entregues em 01/12/2026, e o projeto vale 30% da média, com 0,2 para o texto e 0,1 para a apresentação.
+Projeto final de PCS3869, Sistemas de Informação para Engenharia (2026), do grupo formado por Gustavo Hess, Igor Pontes Tresolavy, Mariana Dutra e Vinicius Viana. O tema é a documentação técnica das manutenções da green4T em data centers, tratada como uma proposta de consultoria em SIG. O grupo apresentou o projeto em aula em 17/11/2026 e entrega os documentos impressos em 01/12/2026. O projeto vale 30% da média, com 0,2 para o texto e 0,1 para a apresentação.
 
-Versão v11, de 30/11/2026.
+Versão v12, de 30/11/2026.
 
 O diário registra o que o grupo fez, quando fez e o que decidiu. As primeiras entradas foram escritas depois dos fatos, a partir das apresentações, dos documentos e do histórico de commits, e por isso algumas datas aparecem como intervalo; a partir de D12 o registro acompanha o trabalho mais de perto.
 
@@ -38,7 +38,8 @@ As datas das aulas vêm do cronograma oficial da disciplina (`Cronograma.pdf`, q
 | [D20](livro-diario-entradas.md#d20) | 30/11/2026 | 30/11 (`5b16cb7`, `44308d4`, branch) | Revisão geral para a impressão |
 | [D21](livro-diario-entradas.md#d21) | 30/11/2026 | 30/11 (`4afc6bc`, `2ebbef9`, branch) | Ajuste do diagrama de Laudon e identificação do modelo usado na seção 7 |
 | [D22](livro-diario-entradas.md#d22) | 30/11/2026 | 30/11 (`205d800`, branch) | Cronograma da consultoria em sete semanas |
-| [D23](livro-diario-entradas.md#d23) | 30/11/2026 | 30/11 (branch) | Revisão de Vinicius, conferência dos custos e diário em dois arquivos |
+| [D23](livro-diario-entradas.md#d23) | 30/11/2026 | 30/11 (`9f8707c`, branch) | Revisão de Vinicius, conferência dos custos e diário em dois arquivos |
+| [D24](livro-diario-entradas.md#d24) | 17/11/2026 | 30/11 (branch) | Apresentação do projeto em aula, registrada em 30/11 |
 
 <a id="papeis"></a>
 ## Evolução dos papéis do grupo
@@ -105,7 +106,7 @@ A tabela mostra a divisão planejada em cada momento. O autor de cada commit est
 | 30/11/2026 | Gemini (Google) | Auditoria externa dos três entregáveis, com a persona de auditor cético e independente | D19; [relatório](auditoria/relatorio-gemini-2026-11-30.md) e [classificação dos achados](auditoria-externa.md) |
 | 30/11/2026 | Claude (Anthropic), via Claude Code | Ajuste do diagrama de Laudon, atualização da rastreabilidade e da classificação dos achados e v10 deste diário | D21 |
 | 30/11/2026 | Codex | Atualização dos valores da proposta e da planilha de custo depois da mudança de cronograma | D22 |
-| 30/11/2026 | Claude (Anthropic), via Claude Code | Conferência dos custos recalculados, separação do diário em dois arquivos e v11 deste diário | D23 |
+| 30/11/2026 | Claude (Anthropic), via Claude Code | Conferência dos custos recalculados, separação do diário em dois arquivos, correção das datas de apresentação e entrega e v11 e v12 deste diário | D23, D24 |
 
 <details>
 <summary>Prompt #1, como aparece no slide 7 das apresentações</summary>
@@ -168,4 +169,5 @@ O prompt mestre completo, com o prompt de auditoria por uma segunda LLM na seç�
 | v8 | 30/11/2026 | Gustavo Hess (`5b16cb7`) | Entrada D20 (revisão geral para a impressão) e pendências do repositório resolvidas |
 | v9 | 30/11/2026 | Gustavo Hess (`44308d4`) | Resultado da leitura independente final em D20 e ajuste da descrição dos papéis no documento de processo |
 | v10 | 30/11/2026 | Mariana Dutra (`2ebbef9`) | Entrada D21 (ajuste do diagrama de Laudon e modelo usado na seção 7), tabela de uso de IA atualizada e duas pendências resolvidas |
-| v11 | 30/11/2026 | Gustavo Hess | Entradas D22 (cronograma em sete semanas) e D23 (revisão de Vinicius, conferência dos custos e diário em dois arquivos), decisões DEC-29 e DEC-30, relato das entradas movido para `livro-diario-entradas.md`, linha do tempo em Mermaid retirada, datas de apresentação retiradas da abertura e pendências atualizadas |
+| v11 | 30/11/2026 | Gustavo Hess (`9f8707c`) | Entradas D22 (cronograma em sete semanas) e D23 (revisão de Vinicius, conferência dos custos e diário em dois arquivos), decisões DEC-29 e DEC-30, relato das entradas movido para `livro-diario-entradas.md`, linha do tempo em Mermaid retirada, datas de apresentação retiradas da abertura e pendências atualizadas |
+| v12 | 30/11/2026 | Gustavo Hess | Abertura com a apresentação em 17/11 e a entrega dos documentos impressos em 01/12, entrada D24 e ajustes correspondentes no documento de processo |

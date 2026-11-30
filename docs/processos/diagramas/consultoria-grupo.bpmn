@@ -136,7 +136,7 @@
       <bpmn:outgoing>f24</bpmn:outgoing>
       <bpmn:outgoing>f25</bpmn:outgoing>
     </bpmn:exclusiveGateway>
-    <bpmn:task id="T12" name="Entregar e apresentar">
+    <bpmn:task id="T12" name="Entregar os documentos impressos">
       <bpmn:incoming>f25</bpmn:incoming>
       <bpmn:outgoing>f26</bpmn:outgoing>
       <bpmn:dataOutputAssociation id="a3">

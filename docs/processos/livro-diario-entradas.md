@@ -279,9 +279,18 @@ Entre 11:14 e 11:39, Vinicius revisou no grupo o que Gustavo tinha feito no bran
 
 Gustavo refez as contas da tabela de preço linha a linha. Cada linha bate com as horas multiplicadas pelas taxas de venda, que não mudaram, e a contingência de 10%, os tributos calculados por dentro e o preço total de R$ 63.872,47 estão certos, assim como a planilha CSV e as semanas do cronograma. A proposta e o documento de processo foram compilados de novo a partir de uma cópia limpa do branch, com 7 e 3 páginas, e são iguais aos PDFs versionados.
 
-O diário foi separado em dois arquivos (DEC-30). Este ficou com o relato de cada entrada, sem mudança de texto, e o [livro diário](livro-diario.md) ficou com a tabela das entradas, a evolução dos papéis, as decisões, o uso de IA, as fontes, as pendências e o histórico. A linha do tempo em Mermaid saiu, porque a tabela já tem as mesmas datas, e a abertura deixou de dar datas de apresentação, mantendo só a entrega em 01/12/2026; Mariana já tinha tirado do documento de processo a menção à apresentação final em 08/12 (`2969302`). A pendência que mandava revisar a seção 6 no branch `proposta-secao6-dimensoes` foi atualizada, porque todo o trabalho está no `documento-processo`.
+O diário foi separado em dois arquivos (DEC-30). Este ficou com o relato de cada entrada, sem mudança de texto, e o [livro diário](livro-diario.md) ficou com a tabela das entradas, a evolução dos papéis, as decisões, o uso de IA, as fontes, as pendências e o histórico. A linha do tempo em Mermaid saiu, porque a tabela já tem as mesmas datas, e a abertura deixou de dar datas de apresentação até a data certa ser confirmada em D24; Mariana já tinha tirado do documento de processo a menção à apresentação final em 08/12 (`2969302`). A pendência que mandava revisar a seção 6 no branch `proposta-secao6-dimensoes` foi atualizada, porque todo o trabalho está no `documento-processo`.
 
 Na conferência e na separação do diário, Gustavo usou o Claude (Anthropic), via Claude Code.
+
+<a id="d24"></a>
+### D24: 17/11/2026, apresentação do projeto em aula
+
+Data do fato: 17/11/2026, informada por Gustavo em 30/11. Commit: no branch `documento-processo`, depois de `9f8707c`. Participantes: o grupo.
+
+O grupo apresentou o projeto em aula em 17/11/2026. A entrada foi registrada em 30/11, fora da ordem cronológica, quando o diário corrigiu as datas da abertura, que davam a apresentação final como 08/12 e, depois de D23, não davam data nenhuma. A abertura agora diz que a apresentação foi em 17/11 e que os documentos impressos são entregues em 01/12/2026. O material usado na apresentação não está identificado no repositório.
+
+No documento de processo, a tabela de etapas passou a citar a apresentação de 17/11 dentro da etapa da proposta e a entrega dos documentos impressos em 01/12, e a última tarefa do BPMN do grupo deixou de ser "Entregar e apresentar" e passou a "Entregar os documentos impressos", porque a apresentação aconteceu antes da revisão final. A seção 1.3 do mesmo documento passou a dar a classificação atual da auditoria, com três achados aceitos, seis aceitos em parte e três rejeitados, depois que D21 resolveu AUD-10. Nessas correções, Gustavo usou o Claude (Anthropic), via Claude Code.
 
 ## Como registrar novas entradas
 
@@ -291,8 +300,8 @@ Cada atividade ou decisão relevante ganha uma entrada, em ordem cronológica e 
 <summary>Modelo de entrada</summary>
 
 ```markdown
-<a id="d24"></a>
-### D24: DD/MM/AAAA, título curto
+<a id="d25"></a>
+### D25: DD/MM/AAAA, título curto
 
 Data do fato: DD/MM/AAAA. Commit: `xxxxxxx` (DD/MM/AAAA). Participantes: nomes. Evidências: códigos, se houver.
 
