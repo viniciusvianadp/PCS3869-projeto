@@ -4,38 +4,48 @@
 \usepackage[utf8]{inputenc}
 \usepackage[portuguese]{babel}
 \usepackage[margin=0.5in]{geometry}
-\usepackage{titlesec,microtype,xurl,hyperref,graphicx,tabularx,array,booktabs}
+\usepackage{titlesec,microtype,xurl,xcolor,hyperref,graphicx,tabularx,array,booktabs}
 \hypersetup{colorlinks=true,urlcolor=blue,linkcolor=black,pdftitle={green4T — Proposta de consultoria em sistemas de informação}}
 \titlespacing*{\section}{0pt}{1.5ex plus 1ex minus .2ex}{1ex plus .2ex}
 \titlespacing*{\subsection}{0pt}{1.2ex plus 1ex minus .2ex}{0.8ex plus .2ex}
 \setlength{\parskip}{0.45em}
 \setlength{\parindent}{0pt}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{G}{>{\centering\arraybackslash}p{7mm}}
 \newcommand{\pagina}[1]{\newpage\section{#1}}
+\newcommand{\barra}{\textcolor{black!45}{\rule[-0.3ex]{7mm}{1.6ex}}}
 \title{\vspace{-1.5cm}PCS3869 — Sistemas de Informação\\green4T: proposta de consultoria}
 \author{Gustavo Hess \and Igor Pontes Tresolavy \and Mariana Dutra \and Vinicius Viana}
 \date{Novembro de 2026}
 \begin{document}
 \maketitle
 \vspace{-3em}
-\begin{center}\small \textit{Aviso:} esta proposta é um exercício didático, baseada em informações públicas e relatos superficiais. Não contém dados internos ou confidenciais da green4t, não possui finalidade econômica e não representa uma oferta comercial efetiva. \\As hipóteses são dos autores e podem não corresponder à realidade da green4t.\end{center}
+\begin{center}\small \textit{Aviso:} esta proposta é um exercício didático, baseada em informações públicas e relatos superficiais. Não contém dados internos ou confidenciais da green4T, não possui finalidade econômica e não representa uma oferta comercial efetiva. \\As hipóteses são dos autores e podem não corresponder à realidade da green4T.\end{center}
 
 \section{Contexto, desafio e objetivo}
-A proposta oferece serviços de consultoria para melhorar o ciclo de documentação de visitas de manutenção da green4T, desde a preparação dos dados, o registro técnico em campo, até as etapas de consolidação, revisão e disponibilização do relatório (para envio ao cliente). Nesse sentido, a proposta definida neste documento apresenta foco nas manutenções preventivas e corretivas que são efetuadas pela empresa nos \textit{data centers}.
+A proposta oferece serviços de consultoria para melhorar o ciclo de documentação das visitas de manutenção da green4T, da preparação dos dados e do registro técnico em campo até a consolidação, a revisão e a disponibilização do relatório ao cliente, com foco nas manutenções preventivas e corretivas que a empresa realiza em \textit{data centers}.
 
-Com relação ao desafio encontrado com base no contexto apresentado, os relatos descrevem uso de planilhas Excel durante as visitas, episódios de lentidão e travamento e conversão posterior das planilhas em PDF. A lentidão e travamento, segundo os relatos, devem-se à existência de várias abas com campos de análise relativos a especialidades: elétrica, climatização, automação e edificação. Não foram levantados o inventário completo dos campos, a frequência dos problemas ou seus impactos quantitativos. Mas, considerando os relatos, tal contexto é um desafio já conhecido internamente, visto que já se considerou uma migração para outra alternativa, sem sucesso.
-
-Finalmente, ainda com base nos relatos, também são conhecidas dificuldades de conectividade (em uma tentativa anterior de aplicativo online). Essa informação orienta a exigência de funcionamento desconectado, que será um requisito no projeto proposto. Responsáveis por consolidação, revisão, envio e encerramento permanecem parcialmente desconhecidos, de modo que não compõem o núcleo do projeto piloto proposto. Neste documento, o processo futuro e sua governança são propostas, sem nenhuma descrição de procedimentos oficiais, principalmente por desconhecimento da estrutura interna da empresa, além do que foi apresentado nos relatos.
+Os relatos descrevem o uso de planilhas Excel durante as visitas, episódios de lentidão e travamento, sem causa apontada, e a conversão posterior das planilhas em PDF. A planilha reúne, em várias abas, campos de análise de especialidades como elétrica e climatização, mas não foram levantados o inventário completo dos campos, a frequência dos problemas nem seus impactos. Segundo os mesmos relatos, uma tentativa anterior de aplicativo online falhou em locais sem conexão, como subsolos, e na época a empresa ainda avaliava alternativas, o que torna o funcionamento desconectado um requisito do projeto. Como parte dos responsáveis por consolidação, revisão, envio e encerramento é desconhecida, o processo futuro e sua governança aparecem aqui como propostas, e não como procedimentos oficiais da empresa.
 
 \subsection{Objetivo e resultado da consultoria}
-O objetivo, neste documento, é entregar uma especificação para orientar a futura implantação de uma aplicação específica de registro técnico, com funcionamento offline, sincronização posterior e geração de PDF automatizada. A especificação integra os requisitos especificados, o processo futuro, além de responsabilidades propostas, uma arquitetura física preliminar, critérios de aceitação, e, finalmente, planos de implantação, visando especialmente reduzir esforço documental.
+O objetivo é entregar uma especificação que oriente a futura implantação de uma aplicação específica de registro técnico, com funcionamento offline, sincronização posterior e geração automatizada de PDF, reunindo requisitos, processo futuro, responsabilidades, arquitetura física preliminar, critérios de aceitação e plano de implantação. Os benefícios indicados na seção 7 são expectativas a verificar depois da implantação, e não resultados.
 
-Os resultados práticos dependerão da implantação e verificação de acordo com métricas selecionadas; nesse sentido, este documento inclui benefícios estimados ao invés de resultados: os benefícios indicados ao final do documento são expectativas a verificar, estimados com base na delimitação do projeto.
+\subsection{Gestão, organização e tecnologia}
+A proposta segue o modelo de Laudon e Laudon\footnote{LAUDON, K. C.; LAUDON, J. P. \textit{Sistemas de informação gerenciais}. 17. ed. São Paulo: Pearson, 2022.}, em que um sistema de informação responde a desafios de negócio com decisões de gestão, mudanças na organização do trabalho e recursos de tecnologia. A tabela resume o que a proposta muda em cada dimensão e a seção que trata do assunto, e os benefícios e riscos esperados ficam na seção 7.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}p{2.35cm}Yr@{}}
+\toprule
+Dimensão & O que a proposta muda & Seção\\\midrule
+Gestão & Escolha entre melhorar as planilhas, adotar um FSM de mercado ou especificar uma aplicação própria; escopo limitado ao registro técnico das manutenções preventivas e corretivas; adoção gradual em uma área, com indicadores e critérios de expansão. & 3\\
+Organização & Fluxo em que a coordenação prepara os dados, o técnico registra offline e o revisor aprova o PDF; papéis de coordenação, técnico, revisor e responsável pelo envio; nova aprovação quando o conteúdo muda; treinamento e validação com amostras reais. & 4\\
+Tecnologia & Tablet Android com banco local que funciona sem rede; ambiente central em nuvem para sincronização, PDF e armazenamento de fotos e relatórios; interface web para a coordenação; sincronização por HTTPS com recibo e sem duplicação. & 5\\\bottomrule
+\end{tabularx}\end{center}
 
 \pagina{Serviços oferecidos e escopo}
 
 Esta seção apresenta os quatro serviços propostos: diagnóstico operacional e requisitos, avaliação de alternativas, desenho da solução e finalmente o planejamento de uma implantação piloto.
-Os quatro serviços apresentados nesta seção compõem hipóteses de diagnóstico e especificação, assim, os resultados deverão ser revisados, como citado acima, posteriormente, em uma execução real. 
+Os quatro serviços apresentados nesta seção compõem hipóteses de diagnóstico e especificação, assim, os resultados deverão ser revisados, como citado acima, posteriormente, em uma execução real.
 
 \subsection{Diagnóstico operacional e requisitos}
 Com base nos relatos, foi possível identificar o desafio, em termos gerais. Entretanto, para um desenvolvimento mais fiel aos processos internos da empresa, uma etapa inicial necessária seria de analisar os artefatos existentes e levantar todos os checklists, regras de aplicabilidade, responsabilidades, dispositivos, conectividade e volumes. Nesse sentido, esta etapa inclui entrevistas e exame de amostras autorizadas.
@@ -57,11 +67,11 @@ Planejar adoção gradual em uma área de manutenção, com um checklist parcial
 
 \textbf{Entrega:} plano de piloto e roteiro de avaliação.
 
-\pagina{Alternativas e recomendação}
-O funcionamento offline é o requisito principal considerado nesta proposta: a visita deverá poder prosseguir após preparação prévia, sem chamada obrigatória ao servidor para registrar e concluir localmente o checklist. Integração, usabilidade e desempenho também são critérios prioritários. A integração inclui continuidade do processo e troca controlada de dados, sem exigir uma integração imediata com algum sistema interno (dessa forma, inicialmente, considera-se um modelo simplificado de importação/exportação).
+\pagina{Gestão: escolha da solução e escopo}
+A principal decisão de gestão nesta etapa é qual alternativa aprofundar. O funcionamento offline é o requisito principal considerado nesta proposta: a visita deverá poder prosseguir após preparação prévia, sem chamada obrigatória ao servidor para registrar e concluir localmente o checklist. Integração, usabilidade e desempenho também são critérios prioritários. A integração inclui continuidade do processo e troca controlada de dados, sem exigir uma integração imediata com algum sistema interno (dessa forma, inicialmente, considera-se um modelo simplificado de importação/exportação).
 
 \begin{center}\small
-\begin{tabularx}{\linewidth}{@{}p{2.35cm}YYY@{}}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.35cm}YYY@{}}
 \toprule
 Critério & Melhorar planilhas & Adotar/configurar FSM & Aplicação específica\\\midrule
 Offline & Edição local possível; controle de versões e consolidação precisam ser resolvidos. & Confirmar quais funções e anexos operam sem rede e como sincronizam. & Projetar persistência e fila locais como requisitos desde o início.\\
@@ -77,7 +87,10 @@ Recomenda-se, neste documento, especificar uma aplicação própria de escopo li
 \subsection{Condições de aceitação da direção}
 A solução deve preservar registros confirmados localmente após encerramento inesperado, tratar reenvios sem duplicação e gerar relatórios consistentes com a versão aprovada. Usabilidade e desempenho deverão ser avaliados no dispositivo de referência. Limites numéricos de tempo, volume e armazenamento estão fora deste escopo preliminar.
 
-\pagina{Especificação funcional e processo futuro}
+\subsection{Escopo e adoção gradual}
+A primeira versão fica limitada ao registro técnico e à documentação das manutenções preventivas e corretivas, e a adoção começa por uma área de manutenção, com um checklist representativo, antes de qualquer expansão. Os indicadores que acompanharão essa adoção, apresentados na seção 7, serão definidos no diagnóstico, e as metas só serão fixadas depois de medido o processo atual. A decisão de avançar, ajustar ou interromper segue os critérios da mesma seção.
+
+\pagina{Organização do trabalho e requisitos da aplicação}
 \subsection{Primeira versão}
 A aplicação receberá dados de atendimento já programado; criação, agendamento e atribuição ficam fora do recorte. O pacote offline a ser utilizado como modelo inicial nas visitas reunirá identificação do atendimento, modelo de checklist e dados autorizados necessários à visita. Antes do deslocamento para área sem rede, o técnico deverá confirmar a disponibilidade local deste modelo inicial.
 
@@ -94,14 +107,17 @@ RF06 & Exibir atendimentos, responsável, estado documental e histórico de rela
 \end{tabularx}\end{center}
 
 \subsection{Fluxo e responsabilidades propostas}
-O papel "coordenação" importa os dados e disponibiliza os modelos. Por sua vez, o "técnico" confirma o pacote, executa a visita e registra os itens. E então o sistema salva e valida os campos localmente. Após conclusão local, os dados permanecem pendentes até haver conexão, e a sincronização somente é considerada concluída após confirmação central.
+O papel ``coordenação'' importa os dados e disponibiliza os modelos. Por sua vez, o ``técnico'' confirma o pacote, executa a visita e registra os itens. E então o sistema salva e valida os campos localmente. Após conclusão local, os dados permanecem pendentes até haver conexão, e a sincronização somente é considerada concluída após confirmação central.
 
-A partir deste momento, após a visita, o sistema produz o PDF para revisão, então um "revisor" aprova ou devolve o conteúdo para correção. Finalmente, a versão aprovada fica disponível para download e envio por canal externo autorizado. O "responsável pelo envio" deve ser definido.
+A partir deste momento, após a visita, o sistema produz o PDF para revisão, então um ``revisor'' aprova ou devolve o conteúdo para correção. Finalmente, a versão aprovada fica disponível para download e envio por canal externo autorizado. O ``responsável pelo envio'' deve ser definido.
 
 \subsection{Exceções e fronteiras}
 Caso o pacote esteja ausente, será necessária a preparação por um outro canal disponível. Além disso, conflitos preservarão versões para resolução explícita, mudanças no conteúdo após aprovação invalidarão a aprovação daquela nova versão, e a fila local não será removida antes da confirmação de recebimento. Eventuais assinaturas indicativas da visita, o envio automático e o agendamento não integram esta primeira versão proposta.
 
-\pagina{Arquitetura física proposta}
+\subsection{Preparação das pessoas}
+A mudança recai principalmente sobre os técnicos, que passariam a registrar cada item no tablet, e sobre quem assumir a revisão dos relatórios. Por isso, os requisitos serão validados com amostras reais de visitas antes do piloto, e o piloto incluirá o treinamento dos técnicos e do revisor e o acompanhamento das primeiras visitas.
+
+\pagina{Tecnologia: arquitetura física proposta}
 Para a configuração proposta como referência, propõe-se utilizar tablets Android com aplicativo móvel no campo, computadores com interface web na coordenação e ambiente central em nuvem, sem um fornecedor definido. A partir dessas hipóteses, a definição real deverá avaliar compatibilidade com políticas e recursos existentes.
 
 \begin{center}
@@ -118,13 +134,48 @@ Para a configuração proposta como referência, propõe-se utilizar tablets And
 \subsection{Comunicação, acesso e recuperação}
 A comunicação com o ambiente central utilizará HTTPS quando houver rede, mas o registro local não dependerá de acesso contínuo. Cada alteração tem um identificador e uma versão, e o servidor confirmará o recebimento e tratará reenvios sem duplicação. Anexos terão transmissão controlada, com verificação de integridade e possibilidade de retomada a especificar.
 
-O técnico deverá autenticar-se e preparar os atendimentos com conexão antes da visita. Durante a desconexão, poderá acessar os dados previamente preparados. Em caso de falha ou perda do tablet, os dados já sincronizados poderão ser recuperados do ambiente central, mas registros ainda apenas locais poderão ser perdidos.
-
-O dispositivo manterá apenas os recursos de atendimentos necessários ao trabalho.
+O técnico deverá autenticar-se e preparar os atendimentos com conexão antes da visita. Durante a desconexão, poderá acessar os dados previamente preparados. Em caso de falha ou perda do tablet, os dados já sincronizados poderão ser recuperados do ambiente central, mas registros ainda apenas locais poderão ser perdidos. O dispositivo manterá apenas os recursos de atendimentos necessários ao trabalho.
 
 Se o ambiente central estiver indisponível, o técnico continuará registrando atendimentos já preparados, conforme a validade de acesso offline. Sincronização, revisão e geração final de PDF aguardarão o retorno do serviço. Monitoramento deverá acompanhar erros de sincronização, espaço, processamento de PDF e disponibilidade. Replicação, escalabilidade e isolamento do processamento de relatórios poderão ser avaliados na expansão.
 
 \pagina{Cronograma, atividades e preço da consultoria}
+A consultoria está planejada para oito semanas, contadas a partir da definição do interlocutor da green4T e da liberação dos acessos, e suas atividades seguem os quatro serviços da seção 2. O cronograma indica as semanas de cada serviço e a entrega que o encerra.
+
+\begin{center}\small
+\setlength{\tabcolsep}{0pt}
+\begin{tabularx}{\linewidth}{@{}Y@{\hspace{3mm}}GGGGGGGG@{\hspace{3mm}}>{\raggedright\arraybackslash}p{5.6cm}@{}}
+\toprule
+Atividade & S1 & S2 & S3 & S4 & S5 & S6 & S7 & S8 & Entrega\\\midrule
+Abertura: interlocutor e acessos & \barra &&&&&&&& Agenda de entrevistas e visitas\\
+Diagnóstico operacional e requisitos & \barra & \barra & \barra &&&&&& Diagnóstico e requisitos priorizados\\
+Avaliação de alternativas &&&& \barra & \barra &&&& Recomendação justificada\\
+Desenho da solução e do processo futuro &&&&& \barra & \barra & \barra && Especificação integrada\\
+Planejamento do piloto e avaliação &&&&&&& \barra & \barra & Plano de piloto e roteiro de avaliação\\
+Acompanhamento e revisão das entregas & \barra & \barra & \barra & \barra & \barra & \barra & \barra & \barra & Situação semanal ao interlocutor\\\bottomrule
+\end{tabularx}\end{center}
+
+No diagnóstico, as entrevistas com técnicos e coordenação levantam quem programa, atribui e encerra as visitas, como os relatórios são revisados e como a ordem de serviço se liga a outros sistemas, enquanto o exame de amostras autorizadas da planilha mapeia abas, campos e regras de preenchimento e o acompanhamento de visitas mede o processo atual antes da definição de metas. A avaliação de alternativas estima custo e prazo de cada alternativa e define o nível de risco do projeto, que a seção 7 deixa para essa etapa. O desenho começa ainda durante a avaliação, pelas partes do processo futuro que valem para qualquer alternativa, como papéis e revisão, e cada entrega passa por revisão interna antes de seguir para o cliente.
+
+\subsection{Planilha de custo}
+O preço resulta das horas de cada papel multiplicadas por uma taxa de venda. A taxa parte do salário médio nacional de uma ocupação de referência, publicado pelo Portal Salário com dados do Novo CAGED atualizados em novembro de 2026\footnote{Portal Salário, \url{https://www.salario.com.br}, páginas das ocupações CBO 1425-20, 2124-05 e 2521-05, consultadas em 29 nov. 2026.}: gerente de projetos de TI para a coordenação e revisão (R\$ 14.141,78), analista de sistemas para a análise de SI (R\$ 8.464,59) e analista de processos e consultor de organização, que dividem a mesma ocupação na Classificação Brasileira de Ocupações, para a análise de processos e a análise organizacional (R\$ 5.085,21). O salário recebe 70\% de encargos, a mesma proporção que a fonte usa para estimar o custo da contratação, é dividido por 182 horas mensais (jornada de 42 horas semanais) e o custo-hora resultante recebe 30\% de overhead, para estrutura e horas não faturáveis, e 20\% de margem.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}
+\toprule
+Atividade & Coord. & Proc. & SI & Org. & Horas & Valor (R\$)\\\midrule
+Taxa de venda (R\$ por hora) & 206 & 74 & 123 & 74 & & \\\midrule
+Abertura, acompanhamento e revisão das entregas & 24 & 4 & 4 & 4 & 36 & 6.028,00\\
+Diagnóstico operacional e requisitos & 16 & 60 & 36 & 40 & 152 & 15.124,00\\
+Avaliação de alternativas & 12 & 8 & 40 & 20 & 80 & 9.464,00\\
+Desenho da solução e do processo futuro & 16 & 48 & 56 & 24 & 144 & 15.512,00\\
+Planejamento do piloto e avaliação & 12 & 20 & 16 & 24 & 72 & 7.696,00\\\midrule
+Total de serviços & 80 & 140 & 152 & 112 & 484 & 53.824,00\\
+Contingência de 10\% sobre os serviços & & & & & & 5.382,40\\
+Tributos sobre o faturamento (15\% do preço) & & & & & & 10.448,19\\\midrule
+Preço total & & & & & & 69.654,59\\\bottomrule
+\end{tabularx}\end{center}
+
+As colunas trazem as horas de coordenação e revisão (Coord.), análise de processos (Proc.), análise de SI (SI) e análise organizacional (Org.). A contingência cobre o risco de o diagnóstico exigir mais entrevistas por falta de amostras ou de tempo dos técnicos, a alíquota de tributos é uma premissa e as despesas de deslocamento serão reembolsadas conforme comprovação. Desenvolvimento, licenças, infraestrutura e execução do piloto ficam fora do preço porque pertencem à decisão posterior da seção 7, e serão estimados na avaliação de alternativas e no plano de piloto a partir do planejamento preliminar, que prevê cerca de doze semanas para desenvolver a primeira versão, testá-la e conduzir e avaliar o piloto. Todos os valores são de exercício e não constituem cotação.
 
 \pagina{Análise de benefícios e riscos do projeto}
 Esta seção distingue a contratação da consultoria, decisão atual, da implantação da aplicação, decisão posterior.

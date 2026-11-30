@@ -1,0 +1,30 @@
+﻿Planilha de custo da consultoria (valores de exercício; separador ";" e vírgula decimal)
+
+Premissas
+Fator de encargos sobre o salário;1,70;igual à razão entre custo para a empresa e salário publicada pelo Portal Salário
+Horas por mês;182;jornada de 42 h semanais x 52 semanas / 12 meses
+Overhead;30,00%;estrutura, ferramentas e horas não faturáveis
+Margem;20,00%;
+Contingência;10,00%;sobre o total de serviços, para o risco de acesso a amostras e técnicos
+Tributos sobre o faturamento;15,00%;sobre o preço final
+Fórmula da taxa;taxa = salário x fator de encargos / horas por mês x (1 + overhead) x (1 + margem);arredondada para reais inteiros
+
+Papel;Ocupação de referência;Salário médio (R$);Custo-hora (R$);Taxa de venda (R$/h);Fonte (consulta em 29/11/2026; Novo CAGED, atualizado em nov/2026)
+"Coordenação e revisão";"Gerente de projetos de TI (CBO 1425-20)";"14.141,78";"132,09";"206";"https://www.salario.com.br/profissao/gerente-de-projetos-de-tecnologia-da-informacao-cbo-142520/"
+"Análise de processos";"Analista de processos (CBO 2521-05)";"5.085,21";"47,50";"74";"https://www.salario.com.br/profissao/analista-de-processos-cbo-252105/"
+"Análise de SI";"Analista de sistemas (CBO 2124-05)";"8.464,59";"79,06";"123";"https://www.salario.com.br/profissao/analista-de-sistemas-informatica-cbo-212405"
+"Análise organizacional";"Consultor de organização (CBO 2521-05)";"5.085,21";"47,50";"74";"https://www.salario.com.br/profissao/consultor-de-organizacao-cbo-252105"
+
+"Atividade";"Semanas";"Horas Coordenação e revisão";"Horas Análise de processos";"Horas Análise de SI";"Horas Análise organizacional";"Total de horas";"Valor (R$)"
+"Abertura, acompanhamento e revisão das entregas";"S1-S8";"24";"4";"4";"4";"36";"6.028,00"
+"Diagnóstico operacional e requisitos";"S1-S3";"16";"60";"36";"40";"152";"15.124,00"
+"Avaliação de alternativas";"S4-S5";"12";"8";"40";"20";"80";"9.464,00"
+"Desenho da solução e do processo futuro";"S5-S7";"16";"48";"56";"24";"144";"15.512,00"
+"Planejamento do piloto e avaliação";"S7-S8";"12";"20";"16";"24";"72";"7.696,00"
+"Total";"";"80";"140";"152";"112";"484";"53.824,00"
+
+Total de serviços;53.824,00
+Contingência (10%);5.382,40
+Tributos (15% do preço);10.448,19
+Preço total;69.654,59
+Despesas de deslocamento;fora do preço;reembolsadas conforme comprovação
