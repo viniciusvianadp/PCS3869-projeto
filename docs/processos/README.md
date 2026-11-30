@@ -17,7 +17,7 @@ Aplica-se a metodologia de identificação/classificação de tarefas, predecess
 - [Benefícios, risco do projeto e decisão de investimento](riscos-e-decisao.md)
 - [Validação e auditoria](validacao-e-auditoria.md)
 - [Auditoria externa com o Gemini](auditoria-externa.md)
-- [Livro diário](livro-diario.md)
+- [Livro diário](livro-diario.md) e [entradas detalhadas](livro-diario-entradas.md)
 - [Índice de referências versionadas](../../references/README.md)
 
 ## Diagramas

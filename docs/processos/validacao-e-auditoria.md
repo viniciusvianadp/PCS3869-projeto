@@ -39,7 +39,7 @@ A auditoria independente foi feita em 30/11/2026 com o Gemini, usando o [prompt 
 - Levantar sistemas e integrações documentados, sem presumir APIs.
 - Definir necessidade de revisão/aceite e responsáveis.
 - Confirmar papéis acadêmicos e realizar revisão cruzada.
-- A abertura dos BPMNs AS-IS e TO-BE foi testada no bpmn-js em 30/11, sem avisos, e os rótulos foram corrigidos ([livro diário, D20](livro-diario.md#d20)); a auditoria independente foi feita no mesmo dia (ver [auditoria externa](auditoria-externa.md)).
+- A abertura dos BPMNs AS-IS e TO-BE foi testada no bpmn-js em 30/11, sem avisos, e os rótulos foram corrigidos ([livro diário, D20](livro-diario-entradas.md#d20)); a auditoria independente foi feita no mesmo dia (ver [auditoria externa](auditoria-externa.md)).
 - Separar exemplos de campos de análise relatados (E07/E16) dos campos candidatos de RAT/OS da síntese do DOCX; estes últimos não comprovam formulário em uso.
 - Conferir nas fontes primárias as afirmações públicas sobre PGI, DCIM/COR, Salesforce e números de escala antes da entrega final.
 - Confirmar com os integrantes as datas e participações que o [livro diário](livro-diario.md#pendencias) ainda lista como pendentes.
