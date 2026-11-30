@@ -4,7 +4,7 @@
 **Disciplina:** PCS3869, Sistemas de Informação para Engenharia (2026)
 **Grupo:** Gustavo Hess, Igor Pontes Tresolavy, Mariana Dutra e Vinicius Viana
 **Prazos:** apresentações do projeto final em 01/12/2026; encerramento com apresentação final em 08/12/2026. O projeto vale 30% da média (texto 0,2; apresentação 0,1).
-**Versão:** v4, de 30/11/2026
+**Versão:** v5, de 30/11/2026
 
 Este diário registra o que o grupo fez, quando fez e o que decidiu. As primeiras entradas foram escritas depois dos fatos, a partir das apresentações, dos documentos e do histórico de commits; por isso algumas datas aparecem como intervalo. A partir de D12 o registro acompanha o trabalho mais de perto.
 
@@ -30,7 +30,7 @@ timeline
     17/11/2026 : Cronograma de desenvolvimento
     21/11/2026 : Livro diário v3
     29/11/2026 : Aviso, seção 7 e diagrama de Laudon
-    30/11/2026 : Seção 6 e proposta por gestão, organização e tecnologia : Livro diário v4
+    30/11/2026 : Seção 6 e proposta por gestão, organização e tecnologia : Documento de processo e BPMN do grupo : Livro diário v5
     01/12/2026 : Apresentações do projeto final
     08/12/2026 : Apresentação final
 ```
@@ -53,6 +53,7 @@ timeline
 | [D14](#d14) | 21/11/2026 | 21/11 (`9a9f407`) | Conferência do repositório e livro diário v3 |
 | [D15](#d15) | 29/11/2026 | 29/11 (`a281851` a `7c6ea9d`) | Aviso, arquitetura, seção 7 e diagrama de Laudon |
 | [D16](#d16) | 29 e 30/11/2026 | 30/11 (`46cf114`, `b83d854`, branch) | Seção 6 e proposta organizada por gestão, organização e tecnologia |
+| [D17](#d17) | 30/11/2026 | 30/11 (`8318362`, branch) | Documento de processo, atores e papéis e BPMN do grupo redesenhado |
 
 ## Entradas
 
@@ -266,16 +267,32 @@ timeline
 - **Uso de IA:** Claude (Anthropic), via Claude Code, na pesquisa dos salários, no cálculo da planilha, na redação da seção 6 e dos trechos novos, na compilação, na rastreabilidade de Laudon e nesta entrada.
 - **Próximo passo:** revisão do grupo e merge do branch na `main`; documento de processo de 3 páginas.
 
+<a id="d17"></a>
+### D17: 30/11/2026, documento de processo, atores e papéis e BPMN do grupo
+
+- **Data do fato:** 30/11/2026.
+- **Commit:** `8318362`, de Gustavo, no branch `documento-processo`, criado a partir de `proposta-secao6-dimensoes`. O prompt de auditoria e esta v5 do diário entram no commit seguinte do mesmo branch.
+- **Participantes:** Gustavo.
+- **O que foi feito:**
+  - [documento de processo, atores e papéis](../../process_docs/processo.pdf), em 3 páginas e no mesmo estilo da proposta, com as etapas do trabalho e suas datas, a organização pelo repositório e pelo diário, o uso de LLMs e a auditoria, o BPMN numa página deitada, a tabela de papéis e a matriz ator × papel;
+  - [BPMN do grupo](diagramas/consultoria-grupo.bpmn) redesenhado como o processo realizado, com seis raias de papel (coordenação e revisão interna, análise organizacional, análise de processos, análise de SI, revisão cruzada, e redação e apresentação), duas decisões (AS-IS validado e aprovação do grupo), atividades em paralelo e o repositório como armazenamento de dados. A versão de 16/11, com uma raia por integrante, continua no histórico (`0b561b4`);
+  - o BPMN foi renderizado com o bpmn-js 18.33.1 no Edge, sem janela, importou sem avisos e gerou o [SVG](diagramas/consultoria-grupo.svg) e o PDF vetorial usado no documento;
+  - [prompt de auditoria externa](../../PROMPT_AUDITORIA_EXTERNA.md) para o Gemini, na estrutura recomendada em aula;
+  - os READMEs passaram a apontar para os dois PDFs, o link quebrado do Mermaid do grupo saiu e o fluxograma de 27/10 ficou marcado como o plano original.
+- **Decisões:** DEC-23 a DEC-25.
+- **Uso de IA:** Claude (Anthropic), via Claude Code, no BPMN, no documento, no prompt de auditoria e nesta entrada.
+- **Próximo passo:** rodar a auditoria no Gemini e registrar os achados; revisão do grupo e merge dos dois branches na `main`, primeiro `proposta-secao6-dimensoes` e depois `documento-processo`.
+
 <a id="papeis"></a>
 ## Evolução dos papéis do grupo
 
-| Integrante | Aula 9, slide 4 (D03) | README, 27/10 (D04) | Proposta SIG, slide 5 (D05) | BPMN do grupo, 16/11 (D12) |
-|---|---|---|---|---|
-| Gustavo Hess | Discussão do problema e validação das fontes | Coordenação e validação | Coordenação e auditoria interna | Coordenação e revisão interna: escopo, consolidação das evidências, decisão sobre o diagnóstico, auditoria e aprovação |
-| Igor Pontes Tresolavy | Pesquisa e coleta de informações sobre o problema | Requisitos e soluções | Consultoria de SI: alternativas, requisitos e avaliação | Análise de SI: requisitos |
-| Mariana Dutra | Contexto da empresa | Contexto organizacional | Análise organizacional | Análise organizacional: contexto |
-| Vinicius Viana | Entendimento detalhado do problema | Análise de processos | Análise de processos | Análise de processos: relatos e BPMNs |
-| Todos | Modelagem e escrita preliminar | Integração e entrega | — | Laudon, solução, cronograma e orçamento, correções e entrega |
+| Integrante | Aula 9, slide 4 (D03) | README, 27/10 (D04) | Proposta SIG, slide 5 (D05) | BPMN do grupo, 16/11 (D12) | Documento de processo, 30/11 (D17) |
+|---|---|---|---|---|---|
+| Gustavo Hess | Discussão do problema e validação das fontes | Coordenação e validação | Coordenação e auditoria interna | Coordenação e revisão interna: escopo, consolidação das evidências, decisão sobre o diagnóstico, auditoria e aprovação | Coordenação e revisão interna (principal), revisão cruzada, redação e apresentação |
+| Igor Pontes Tresolavy | Pesquisa e coleta de informações sobre o problema | Requisitos e soluções | Consultoria de SI: alternativas, requisitos e avaliação | Análise de SI: requisitos | Análise de SI (principal), revisão cruzada, redação e apresentação |
+| Mariana Dutra | Contexto da empresa | Contexto organizacional | Análise organizacional | Análise organizacional: contexto | Análise organizacional (principal), revisão cruzada, redação e apresentação |
+| Vinicius Viana | Entendimento detalhado do problema | Análise de processos | Análise de processos | Análise de processos: relatos e BPMNs | Análise de processos (principal), revisão cruzada, redação e apresentação |
+| Todos | Modelagem e escrita preliminar | Integração e entrega | — | Laudon, solução, cronograma e orçamento, correções e entrega | Revisão cruzada, redação e apresentação |
 
 Essa é a divisão planejada em cada momento. Pelo histórico, os commits até 08/11 e os de 16 e 17/11 são de Vinicius, e os de 15/11 são de Gustavo; o autor do commit não indica, sozinho, quem produziu o conteúdo.
 
@@ -306,6 +323,9 @@ Essa é a divisão planejada em cada momento. Pelo histórico, os commits até 0
 | DEC-20 | 30/11/2026 | Calcular o preço por horas × taxa de venda, com salários do Portal Salário, fator de encargos de 1,70, overhead de 30%, margem de 20%, contingência de 10% e tributos de 15%, e deslocamento reembolsável | Método explícito e fonte pública, sem inventar valores de mercado | D16 |
 | DEC-21 | 30/11/2026 | Usar na proposta uma tabela das três dimensões em vez da figura de Laudon, que fica no repositório | Na largura da página, o texto do diagrama ficaria com cerca de 5 pt | D16 |
 | DEC-22 | 30/11/2026 | Não incluir o Gantt de 12 semanas como figura e citá-lo na seção 6 como referência para a decisão posterior | Ele cobre o desenvolvimento, não a consultoria, e não cabia na página | D16 |
+| DEC-23 | 30/11/2026 | Redesenhar o BPMN do grupo como o processo realizado, com raias por papel e o repositório como armazenamento de dados | Mostrar papel com mais de um ator e ator com mais de um papel, como pede o enunciado | D17 |
+| DEC-24 | 30/11/2026 | Apresentar no documento de processo a divisão de papéis declarada pelo grupo, com um papel principal por integrante e revisão cruzada e redação compartilhadas por todos | Divisão equilibrada do trabalho, coerente com os papéis definidos desde 27/10 | D17 |
+| DEC-25 | 30/11/2026 | Fazer a auditoria externa com o Gemini, usando o prompt versionado em `PROMPT_AUDITORIA_EXTERNA.md` | Usar mais de uma LLM na auditoria, como recomendado em aula | D17 |
 
 <a id="uso-ia"></a>
 ## Uso de IA
@@ -319,6 +339,7 @@ Essa é a divisão planejada em cada momento. Pelo histórico, os commits até 0
 | 15/11 e 21/11/2026 | Claude (Anthropic), via Claude Code | Reestruturação e atualização deste diário | D11, D14 |
 | até 29/11/2026 | Não identificada no arquivo | Redação da seção 7 a partir de um prompt estruturado | D15; [`PROMPT_BENEFICIOS_RISCOS_DECISAO.md`](../../PROMPT_BENEFICIOS_RISCOS_DECISAO.md) |
 | 29 e 30/11/2026 | Claude (Anthropic), via Claude Code | Pesquisa dos salários de referência, planilha de custo, seção 6, reorganização da proposta, compilação, rastreabilidade de Laudon e v4 deste diário | D16 |
+| 30/11/2026 | Claude (Anthropic), via Claude Code | BPMN do grupo, documento de processo, atores e papéis, prompt de auditoria externa e v5 deste diário | D17; [`PROMPT_AUDITORIA_EXTERNA.md`](../../PROMPT_AUDITORIA_EXTERNA.md) |
 
 <details>
 <summary>Prompt #1, como aparece no slide 7 das apresentações</summary>
@@ -356,14 +377,14 @@ O prompt mestre completo, incluindo o prompt de auditoria por uma segunda LLM (s
 - Ajustar no diagrama de Laudon as três frases apontadas na [rastreabilidade](laudon-rastreabilidade.md#pontos-do-diagrama-que-vão-além-das-evidências) e exportar o PNG em escala maior.
 
 **Outros entregáveis:**
-- Documento "Processo utilizado / Atores / Papéis" (3 páginas impressas), que ainda não foi começado. O BPMN do grupo (D12) e a tabela de [papéis](#papeis) servem de base, e o quadro da aula (D16) pede para mostrar que um papel pode ter mais de um ator e um ator, mais de um papel.
+- Revisar em grupo o [documento de processo, atores e papéis](../../process_docs/processo.pdf), no branch `documento-processo`, e fazer o merge depois do branch da proposta.
+- Rodar a auditoria externa no Gemini com o [prompt de auditoria](../../PROMPT_AUDITORIA_EXTERNA.md) e registrar cada achado como aceito, rejeitado ou pendente.
 - Dar ao professor acesso ao repositório, que é privado.
 
 **Repositório:**
-- Links quebrados: `diagramas/consultoria-grupo.mmd` (citado no índice de diagramas) e os arquivos LINFO2382 (citados em `references/README.md`). O `README.md` ainda menciona SVG, que foi removido em D10.
+- Link quebrado: os arquivos LINFO2382, citados em `references/README.md`.
 - O catálogo de tarefas, a RACI, a análise TO-BE e o Mermaid TO-BE, de 08/11, ainda dizem que a coordenação cria e atribui o atendimento, enquanto a proposta e o BPMN TO-BE, desde 16/11, tratam o atendimento como importado já programado.
-- Abrir os três BPMNs no Camunda Modeler ou no bpmn.io e conferir o layout. O XML já foi validado (D14), mas ninguém conferiu visualmente.
-- Fazer a auditoria independente com o prompt da seção 11 do prompt mestre e registrar o que for aceito ou rejeitado.
+- Abrir os BPMNs AS-IS e TO-BE no Camunda Modeler ou no bpmn.io e conferir o layout. O XML já foi validado (D14), e o BPMN do grupo foi renderizado e conferido em D17, mas os outros dois ninguém conferiu visualmente.
 
 **Diário:**
 - Confirmar a data de D03, o dia de D05, quem participou de D07 e quem produziu o conteúdo de D08 a D10 e D12.
@@ -381,8 +402,8 @@ Uma entrada por atividade ou decisão relevante, em ordem cronológica, escrita 
 <summary>Modelo de entrada</summary>
 
 ```markdown
-<a id="d17"></a>
-### D17: DD/MM/AAAA, título curto
+<a id="d18"></a>
+### D18: DD/MM/AAAA, título curto
 
 - **Data do fato:** DD/MM/AAAA
 - **Commit:** `xxxxxxx` (DD/MM/AAAA)
@@ -404,4 +425,5 @@ Uma entrada por atividade ou decisão relevante, em ordem cronológica, escrita 
 | v1 | 08/11/2026 | Vinicius Viana (`ef9dbc2`) | Primeira versão, em tabela, com 7 registros; removida do repositório em `0b561b4`, disponível no histórico |
 | v2 | 15/11/2026 | Gustavo Hess (`700b91e`) | Separação entre data do fato e data do commit, 11 entradas detalhadas, papéis, decisões, uso de IA, fontes e pendências |
 | v3 | 21/11/2026 | Gustavo Hess (`9a9f407`) | Entradas D12 a D14 (proposta, BPMNs refeitos, risco, cronograma), decisões DEC-11 a DEC-16, pendências atualizadas e texto revisado |
-| v4 | 30/11/2026 | Gustavo Hess | Entradas D15 e D16 (seção 7, diagrama de Laudon, seção 6 e proposta por dimensões), decisões DEC-17 a DEC-22, orientações do quadro da aula, fontes de salário e pendências atualizadas |
+| v4 | 30/11/2026 | Gustavo Hess (`78d64ee`) | Entradas D15 e D16 (seção 7, diagrama de Laudon, seção 6 e proposta por dimensões), decisões DEC-17 a DEC-22, orientações do quadro da aula, fontes de salário e pendências atualizadas |
+| v5 | 30/11/2026 | Gustavo Hess | Entrada D17 (documento de processo, atores e papéis e BPMN do grupo), decisões DEC-23 a DEC-25, coluna do documento de processo na evolução dos papéis e pendências atualizadas |
