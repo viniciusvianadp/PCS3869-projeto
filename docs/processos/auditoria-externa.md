@@ -4,7 +4,7 @@ O enunciado pede que a auditoria use mais de uma LLM, com a persona de auditor, 
 
 ## Como os achados foram conferidos
 
-O auditor leu os PDFs, e a leitura de PDF por uma LLM erra, então nenhum achado foi aceito só porque o relatório o afirmava (DEC-27). Cada um foi conferido na fonte, comparando o trecho citado com o `.tex`, extraindo o texto do PDF com pdftotext, renderizando as páginas como imagem e lendo o XML do BPMN. Dos 12 achados, dois foram aceitos, seis aceitos em parte, três rejeitados e um ficou pendente, e seis se apoiavam, no todo ou em parte, em leitura errada do PDF.
+O auditor leu os PDFs, e a leitura de PDF por uma LLM erra, então nenhum achado foi aceito só porque o relatório o afirmava (DEC-27). Cada um foi conferido na fonte, comparando o trecho citado com o `.tex`, extraindo o texto do PDF com pdftotext, renderizando as páginas como imagem e lendo o XML do BPMN. Dos 12 achados, três foram aceitos, seis aceitos em parte e três rejeitados, e seis se apoiavam, no todo ou em parte, em leitura errada do PDF. Na primeira triagem, AUD-10 e uma parte de AUD-09 ficaram pendentes, e os dois foram resolvidos ainda em 30/11 (entrada [D21](livro-diario.md#d21) do diário).
 
 ## Classificação
 
@@ -18,8 +18,8 @@ O auditor leu os PDFs, e a leitura de PDF por uma LLM erra, então nenhum achado
 | AUD-06 | Média | A seção 6 cobra 36 horas de abertura, acompanhamento e revisão, que não aparecem como serviço na seção 2 | Aceito | A abertura da seção 2 agora diz que a coordenação da consultoria, com a abertura com o interlocutor, o acompanhamento semanal e a revisão interna das entregas, atravessa os quatro serviços e aparece no cronograma e no preço da seção 6. |
 | AUD-07 | Média | A tabela de requisitos está desalinhada e o RF03 perdeu a palavra "tratamento" | Rejeitado | O RF03 diz "tratamento explícito de conflitos" no `.tex` e no PDF, e a tabela está alinhada na página renderizada, de modo que o achado vem da extração de texto. A tabela ganhou um pequeno espaço entre as linhas, para leitura. |
 | AUD-08 | Média | Há uma data trocada na seção 1.1 do documento de processo ("a 01/12 / 30/11") e a seção 2.2 diz que os papéis ficaram fixos desde 27/10 | Aceito em parte | A tabela diz "30/11 a 01/12", e a data trocada não existe no documento. A frase sobre os papéis procedia em parte, porque eles mudaram de escopo e não só de nome, e a seção 2.2 agora diz que os papéis partem das definições de 27/10 e foram ajustados ao longo do trabalho, remetendo à evolução registrada no diário. |
-| AUD-09 | Média | O diário cita D19 antes de ela existir e não identifica a ferramenta usada na seção 7 | Aceito em parte | D18 citava D19 como próximo passo, e a entrada agora existe. O caráter reconstruído das primeiras entradas está declarado desde a v2, na abertura do diário e em "Como ler". A ferramenta da seção 7 continua não identificada no arquivo do prompt, e como só Mariana pode confirmá-la, essa parte fica pendente. |
-| AUD-10 | Média | Três frases do diagrama de Laudon vão além das evidências | Pendente | As mesmas três frases estão apontadas na [rastreabilidade de Laudon](laudon-rastreabilidade.md) desde D16. O diagrama é de Mariana, que vai ajustá-lo e reexportá-lo em escala maior. |
+| AUD-09 | Média | O diário cita D19 antes de ela existir e não identifica a ferramenta usada na seção 7 | Aceito em parte | D18 citava D19 como próximo passo, e a entrada agora existe. O caráter reconstruído das primeiras entradas está declarado desde a v2, na abertura do diário e em "Como ler". A ferramenta da seção 7, que faltava no arquivo do prompt, foi identificada por Mariana, e o [prompt](../../PROMPT_BENEFICIOS_RISCOS_DECISAO.md) agora informa o modelo Claude Opus 5.5 (D21). Resolvido. |
+| AUD-10 | Média | Três frases do diagrama de Laudon vão além das evidências | Aceito | Procede, e as mesmas três frases já estavam apontadas na [rastreabilidade de Laudon](laudon-rastreabilidade.md#pontos-do-diagrama-que-vão-além-das-evidências) desde D16. O SVG foi ajustado, o PNG foi reexportado em escala 3× e a rastreabilidade registra cada mudança (D21). Resolvido. |
 | AUD-11 | Baixa | Falta pontuação depois da nota de rodapé de Laudon e a seção 4.2 encadeia conectivos | Aceito em parte | A vírgula depois da nota existe ("Laudon e Laudon¹, em que"). A seção 4.2 procedia, com "Por sua vez", "E então", "A partir deste momento" e "Finalmente" em sequência, e foi reescrita. |
 | AUD-12 | Baixa | O título "BPMN" da seção 1.4 usa letras gregas | Rejeitado | O `.tex` tem "BPMN" em ASCII, e o texto extraído do PDF com pdftotext também, então o problema está na leitura do PDF pelo auditor. |
 
@@ -29,6 +29,4 @@ O auditor considerou a proposta e o diário aptos com ressalvas e o documento de
 
 ## Pendências
 
-- AUD-10: ajustar as três frases do diagrama de Laudon e reexportar o PNG (Mariana).
-- AUD-09: confirmar a ferramenta usada na redação da seção 7 (Mariana).
 - Revisão do grupo sobre esta classificação antes do merge.

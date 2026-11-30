@@ -2,7 +2,7 @@
 
 Projeto final de PCS3869, Sistemas de Informação para Engenharia (2026), do grupo formado por Gustavo Hess, Igor Pontes Tresolavy, Mariana Dutra e Vinicius Viana. O tema é a documentação técnica das manutenções da green4T em data centers, tratada como uma proposta de consultoria em SIG. Os documentos são entregues em 01/12/2026, dia das apresentações do projeto final, e a disciplina termina com a apresentação final em 08/12/2026. O projeto vale 30% da média, com 0,2 para o texto e 0,1 para a apresentação.
 
-Versão v9, de 30/11/2026.
+Versão v10, de 30/11/2026.
 
 O diário registra o que o grupo fez, quando fez e o que decidiu. As primeiras entradas foram escritas depois dos fatos, a partir das apresentações, dos documentos e do histórico de commits, e por isso algumas datas aparecem como intervalo; a partir de D12 o registro acompanha o trabalho mais de perto.
 
@@ -55,6 +55,7 @@ timeline
 | [D18](#d18) | 30/11/2026 | 30/11 (`e8be147`, branch) | Revisão do livro diário para a entrega |
 | [D19](#d19) | 30/11/2026 | 30/11 (`b229012`, branch) | Auditoria externa com o Gemini e correções |
 | [D20](#d20) | 30/11/2026 | 30/11 (branch) | Revisão geral para a impressão |
+| [D21](#d21) | 30/11/2026 | 30/11 (`4afc6bc`, branch) | Ajuste do diagrama de Laudon e identificação do modelo usado na seção 7 |
 
 ## Entradas
 
@@ -303,6 +304,17 @@ Uma última leitura independente, feita por outra instância do Claude sem acess
 
 Na revisão e nas correções, Gustavo usou o Claude (Anthropic), via Claude Code.
 
+<a id="d21"></a>
+### D21: 30/11/2026, ajuste do diagrama de Laudon e modelo usado na seção 7
+
+Data do fato: 30/11/2026. Commits: `4afc6bc`, de Mariana, no branch `documento-processo`, com a identificação do modelo no prompt; o ajuste do diagrama entra no mesmo branch, em commit posterior. Participantes: Mariana.
+
+As três frases do diagrama de Laudon apontadas na [rastreabilidade](laudon-rastreabilidade.md#pontos-do-diagrama-que-vão-além-das-evidências) e no achado AUD-10 da auditoria foram ajustadas no SVG. O desafio das planilhas passou a falar em várias abas e campos de especialidades como elétrica e climatização, com lentidão e travamentos relatados sem causa apontada; "tentativas anteriores de migração e de app online sem sucesso" virou "tentativa anterior de app online falhou sem conexão"; e o benefício "fim dos travamentos das planilhas" virou "menos interrupções no preenchimento". Mariana exportou o PNG de novo em escala 3×, e a rastreabilidade passou a registrar a frase anterior, a atual e o motivo de cada ajuste.
+
+O [prompt da seção 7](../../PROMPT_BENEFICIOS_RISCOS_DECISAO.md) agora informa que foi enviado ao modelo Claude Opus 5.5 (Anthropic), o que resolve a identificação que faltava em D15 e no achado AUD-09. A [classificação dos achados](auditoria-externa.md) passou a registrar AUD-09 e AUD-10 como resolvidos.
+
+No ajuste do SVG, na rastreabilidade, na classificação dos achados e nesta entrada, Mariana usou o Claude (Anthropic), via Claude Code.
+
 <a id="papeis"></a>
 ## Evolução dos papéis do grupo
 
@@ -360,10 +372,11 @@ A tabela mostra a divisão planejada em cada momento. O autor de cada commit est
 | até 08/11/2026 | Codex, guiado pelo prompt mestre | Catálogo de tarefas, padrões de workflow e critérios de aceitação | D08, D09; notas "Obs." nos documentos |
 | até 16/11/2026 | Codex, guiado pelo prompt mestre | Rascunho da proposta, BPMNs refeitos, BPMN do grupo e análise de risco | D12; [`PROMPT_CODEX_GREEN4T_BPMN.md`](../../PROMPT_CODEX_GREEN4T_BPMN.md) |
 | 15/11 e 21/11/2026 | Claude (Anthropic), via Claude Code | Reestruturação e atualização deste diário | D11, D14 |
-| até 29/11/2026 | Não identificada no arquivo | Redação da seção 7 a partir de um prompt estruturado | D15; [`PROMPT_BENEFICIOS_RISCOS_DECISAO.md`](../../PROMPT_BENEFICIOS_RISCOS_DECISAO.md) |
+| até 29/11/2026 | Claude Opus 5.5 (Anthropic) | Redação da seção 7 a partir de um prompt estruturado | D15; [`PROMPT_BENEFICIOS_RISCOS_DECISAO.md`](../../PROMPT_BENEFICIOS_RISCOS_DECISAO.md) |
 | 29 e 30/11/2026 | Claude (Anthropic), via Claude Code | Pesquisa dos salários de referência, planilha de custo, seção 6, reorganização da proposta, compilação, rastreabilidade de Laudon e v4 deste diário | D16 |
 | 30/11/2026 | Claude (Anthropic), via Claude Code | BPMN do grupo, documento de processo, atores e papéis, prompt de auditoria externa, v5 a v8 deste diário, triagem dos achados da auditoria, correções e revisão geral para a impressão | D17 a D20; [`PROMPT_AUDITORIA_EXTERNA.md`](../../PROMPT_AUDITORIA_EXTERNA.md) |
 | 30/11/2026 | Gemini (Google) | Auditoria externa dos três entregáveis, com a persona de auditor cético e independente | D19; [relatório](auditoria/relatorio-gemini-2026-11-30.md) e [classificação dos achados](auditoria-externa.md) |
+| 30/11/2026 | Claude (Anthropic), via Claude Code | Ajuste do diagrama de Laudon, atualização da rastreabilidade e da classificação dos achados e v10 deste diário | D21 |
 
 <details>
 <summary>Prompt #1, como aparece no slide 7 das apresentações</summary>
@@ -399,8 +412,6 @@ O prompt mestre completo, com o prompt de auditoria por uma segunda LLM na seç�
 ### Proposta, para 01/12
 
 - Revisar em grupo a seção 6 (horas por atividade, taxas e premissas de encargos, overhead, margem, contingência e tributos) e a organização por gestão, organização e tecnologia, no branch `proposta-secao6-dimensoes`, e fazer o merge na `main`.
-- Ajustar no diagrama de Laudon as três frases apontadas na [rastreabilidade](laudon-rastreabilidade.md#pontos-do-diagrama-que-vão-além-das-evidências) e exportar o PNG em escala maior (Mariana; também é o achado AUD-10 da auditoria).
-- Confirmar a ferramenta usada na redação da seção 7, que o prompt versionado não identifica (Mariana; AUD-09).
 
 ### Outros entregáveis
 
@@ -425,8 +436,8 @@ Cada atividade ou decisão relevante ganha uma entrada, em ordem cronológica e 
 <summary>Modelo de entrada</summary>
 
 ```markdown
-<a id="d21"></a>
-### D21: DD/MM/AAAA, título curto
+<a id="d22"></a>
+### D22: DD/MM/AAAA, título curto
 
 Data do fato: DD/MM/AAAA. Commit: `xxxxxxx` (DD/MM/AAAA). Participantes: nomes. Evidências: códigos, se houver.
 
@@ -448,3 +459,4 @@ O que foi feito e com quais artefatos, as decisões (com o código DEC, se houve
 | v7 | 30/11/2026 | Gustavo Hess (`b229012`) | Entrada D19 (auditoria externa com o Gemini e correções), decisões DEC-26 a DEC-28, limite da validação do AS-IS em D07 e DEC-06, Gemini na tabela de uso de IA e pendências atualizadas |
 | v8 | 30/11/2026 | Gustavo Hess (`5b16cb7`) | Entrada D20 (revisão geral para a impressão) e pendências do repositório resolvidas |
 | v9 | 30/11/2026 | Gustavo Hess | Resultado da leitura independente final em D20 e ajuste da descrição dos papéis no documento de processo |
+| v10 | 30/11/2026 | Mariana Dutra | Entrada D21 (ajuste do diagrama de Laudon e modelo usado na seção 7), tabela de uso de IA atualizada e duas pendências resolvidas |
