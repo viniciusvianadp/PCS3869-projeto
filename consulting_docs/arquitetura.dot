@@ -18,7 +18,7 @@ digraph arquitetura {
  db -> backup; files -> backup;
  }
  gestor [label="Computador da coordenação\ninterface web"];
- externo [label="Sistema de origem\ninterface a confirmar",style="rounded,dashed"];
+ externo [label="Sistema legado\ninterface a confirmar",style="rounded,dashed"];
  app -> api [dir=both,xlabel="HTTPS quando\nhouver rede"];
  gestor -> api [dir=both,label="HTTPS"];
  externo -> api [dir=both,label="importação/exportação\npor usuário autorizado",style=dashed];
