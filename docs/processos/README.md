@@ -21,17 +21,17 @@ Aplica-se a metodologia de identificação/classificação de tarefas, predecess
 
 ## Diagramas
 
-| Processo | BPMN 2.0 editável | Mermaid auxiliar |
-|---|---|---|---|
-| Manutenção AS-IS relatado | [BPMN](diagramas/green4t-manutencao-as-is.bpmn) | [MMD](diagramas/green4t-manutencao-as-is.mmd) |
-| Manutenção TO-BE proposto | [BPMN](diagramas/green4t-manutencao-to-be.bpmn) | [MMD](diagramas/green4t-manutencao-to-be.mmd) |
-| Consultoria do grupo | [BPMN](diagramas/consultoria-grupo.bpmn) | [MMD](diagramas/consultoria-grupo.mmd) |
+| Processo | BPMN 2.0 editável | Prévia |
+|---|---|---|
+| Manutenção AS-IS relatado | [BPMN](diagramas/green4t-manutencao-as-is.bpmn) | [Mermaid](diagramas/green4t-manutencao-as-is.mmd) |
+| Manutenção TO-BE proposto | [BPMN](diagramas/green4t-manutencao-to-be.bpmn) | [Mermaid](diagramas/green4t-manutencao-to-be.mmd) |
+| Processo do grupo | [BPMN](diagramas/consultoria-grupo.bpmn) | [SVG](diagramas/consultoria-grupo.svg) |
 
 Os BPMNs incluem BPMN DI e são as fontes formais.
 
 ### Atores e apresentação visual
 
-Os três arquivos BPMN representam os responsáveis por raias nomeadas, com formas gráficas BPMN DI para raias e pools. No processo acadêmico, cada raia identifica integrante e papel; a raia da equipe identifica atividades compartilhadas. No AS-IS, atribuições hipotéticas ou não confirmadas aparecem explicitamente nos nomes das raias. O cliente é um participante externo em pool próprio nos processos operacionais, sem raia vazia dentro da empresa.
+Os três arquivos BPMN representam os responsáveis por raias nomeadas, com formas gráficas BPMN DI para raias e pools. No processo do grupo, cada raia é um papel, e os integrantes que exercem cada papel estão no [documento de processo, atores e papéis](../../process_docs/processo.pdf). No AS-IS, atribuições hipotéticas ou não confirmadas aparecem explicitamente nos nomes das raias. O cliente é um participante externo em pool próprio nos processos operacionais, sem raia vazia dentro da empresa.
 
 Cores suaves reforçam a distinção das raias e de seus elementos, mas são apenas uma convenção visual auxiliar: o nome e a posição na raia identificam o responsável, inclusive em impressão monocromática. Os arquivos registram cores nos namespaces OMG color e bpmn.io; a exibição depende do suporte do editor. O ícone de pessoa mantém o significado de tarefa de usuário; a execução física de manutenção usa tarefa manual. A integração ao editor e a legibilidade final devem ser conferidas na ferramenta de apresentação.
 
