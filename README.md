@@ -16,6 +16,7 @@ Os artefatos abaixo apresentam o processo operacional de documentação de manut
 - [Padrões de workflow](docs/processos/padroes-workflow.md)
 - [Rastreabilidade a Laudon & Laudon](docs/processos/laudon-rastreabilidade.md)
 - [Validação, auditoria e pendências](docs/processos/validacao-e-auditoria.md)
+- [Auditoria externa com o Gemini e classificação dos achados](docs/processos/auditoria-externa.md)
 - [Livro diário do projeto](docs/processos/livro-diario.md)
 - [Índice dos materiais de referência](references/README.md)
 - [Diagramas BPMN 2.0 editáveis e SVG](docs/processos/diagramas/)

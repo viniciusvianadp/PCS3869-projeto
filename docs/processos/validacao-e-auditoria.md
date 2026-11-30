@@ -26,6 +26,8 @@ Os BPMNs incluem BPMN DI; o AS-IS foi atualizado para mencionar o checklist em E
 
 Usar o prompt de auditor externo na seção 11 do prompt mestre com os artefatos desta pasta. A equipe deve classificar achados como aceito/rejeitado/pendente e justificar. Outra LLM não valida fatos empresariais.
 
+A auditoria independente foi feita em 30/11/2026 com o Gemini, usando o [prompt de auditoria externa](../../PROMPT_AUDITORIA_EXTERNA.md), que atualiza a seção 11 para os entregáveis finais. A classificação de cada achado, com a justificativa e a correção, está em [auditoria externa](auditoria-externa.md).
+
 ## Pendências
 
 - A etapa de validação da análise AS-IS foi dada como concluída pelo grupo; manter separadas as questões que ainda não têm resposta documentada.
@@ -37,7 +39,7 @@ Usar o prompt de auditor externo na seção 11 do prompt mestre com os artefatos
 - Levantar sistemas e integrações documentados, sem presumir APIs.
 - Definir necessidade de revisão/aceite e responsáveis.
 - Confirmar papéis acadêmicos e realizar revisão cruzada.
-- Fazer auditoria independente e testar abertura dos BPMNs em ferramenta BPMN.
+- Testar a abertura dos BPMNs AS-IS e TO-BE em ferramenta BPMN; a auditoria independente foi feita em 30/11 (ver [auditoria externa](auditoria-externa.md)).
 - Separar exemplos de campos de análise relatados (E07/E16) dos campos candidatos de RAT/OS da síntese do DOCX; estes últimos não comprovam formulário em uso.
 - Conferir nas fontes primárias as afirmações públicas sobre PGI, DCIM/COR, Salesforce e números de escala antes da entrega final.
-- Confirmar o rascunho do [livro diário](livro-diario.md) com integrantes; não tratá-lo como registro contemporâneo.
+- Confirmar com os integrantes as datas e participações que o [livro diário](livro-diario.md#pendencias) ainda lista como pendentes.

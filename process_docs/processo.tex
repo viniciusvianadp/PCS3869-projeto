@@ -20,13 +20,11 @@
 \vspace{-2em}
 
 \section{Processo utilizado}
-Este documento descreve o processo que o grupo seguiu para desenvolver a proposta de consultoria para a green4T, entre 20 de outubro e 1º de dezembro de 2026, e o papel de cada integrante nele. O processo está modelado em BPMN na página 2, com uma raia para cada papel, e a seção 2 mostra quais integrantes exercem cada papel.
+Este documento descreve o processo que o grupo seguiu para desenvolver a proposta de consultoria para a green4T, entre 20 de outubro e 1º de dezembro de 2026, modelado em BPMN na página 2 com uma raia para cada papel, e a seção 2 mostra quais integrantes exercem cada papel.
 
 \subsection{Etapas do trabalho}
-O trabalho passou por quatro etapas, e cada uma terminou com um resultado que serviu de base para a seguinte.
-
 \begin{center}\small
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.9cm}p{2.3cm}Y>{\raggedright\arraybackslash}p{3.3cm}@{}}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.8cm}>{\raggedright\arraybackslash}p{2.2cm}Y>{\raggedright\arraybackslash}p{3.3cm}@{}}
 \toprule
 Etapa & Período & O que foi feito & Resultado\\\midrule
 Problema e escopo & até 20/10 & Definição do problema, relatos de ex-colaboradores sobre o registro das manutenções e pesquisa da empresa e de seus sistemas em fontes públicas. & Pré-projeto\\
@@ -39,21 +37,21 @@ Revisão e entrega & 30/11 a 01/12 & Revisão cruzada, auditoria com outra LLM, 
 \end{tabularx}\end{center}
 
 \subsection{Organização e controle}
-O repositório no GitHub foi a base do trabalho desde 27 de outubro. Todos os artefatos ficaram versionados ali, e o livro diário registra cada atividade com a data em que aconteceu, a data em que entrou no repositório, os documentos associados, as decisões tomadas e o uso de IA. Como as primeiras entradas foram escritas depois dos fatos, o diário separa a data do fato da data do registro, e no BPMN o repositório aparece como o armazenamento que recebe o resultado das apresentações, da redação e da entrega.
+O repositório no GitHub foi a base do trabalho desde 27 de outubro, com todos os artefatos versionados, e no BPMN aparece como o armazenamento que recebe o resultado das apresentações, da redação e da entrega. O livro diário registra cada atividade com a data do fato e a do commit, que se separam porque as primeiras entradas foram escritas depois dos fatos, além dos documentos associados, das decisões e do uso de IA.
 
-O processo tem dois pontos de decisão, que aparecem como gateways no BPMN. O primeiro é a validação do AS-IS, encerrada depois da conversa de 4 de novembro com um funcionário da empresa, e o segundo é a aprovação do grupo antes da entrega. Quando a revisão encontra um problema, o artefato volta para a redação, como aconteceu com a frase da proposta que atribuía a lentidão das planilhas às várias abas, sem apoio nos relatos, e que foi corrigida antes da entrega.
+O processo tem dois pontos de decisão, que aparecem como gateways exclusivos no BPMN. O primeiro é a validação do AS-IS relatado, que o grupo encerrou depois da conversa de 4 de novembro com um funcionário da empresa, no limite do que os informantes podiam confirmar, deixando para o diagnóstico, primeiro serviço da proposta, quem programa, revisa e encerra as visitas e os campos da planilha. O segundo é a aprovação do grupo antes da entrega, e quando a revisão encontra um problema o artefato volta para a redação, como aconteceu com a frase da proposta que atribuía a lentidão das planilhas às várias abas sem apoio nos relatos.
 
 \subsection{Uso de LLMs e auditoria}
 As LLMs entraram no processo como ferramentas, e não como atores. Foram usadas para pesquisar a empresa e formatar as apresentações, para produzir as análises de processo e os BPMNs a partir de um prompt mestre e para apoiar a redação do diário e de seções da proposta. Os prompts seguem a estrutura recomendada em aula, com objetivo, domínio, contexto, persona, atividades, definições, formato de saída e descrição da entrada, e o prompt mestre inclui ainda prompts zero-shot, few-shot e de análise em etapas.
 
-A auditoria segue a estratégia de usar mais de uma LLM. O material produzido com o Codex foi revisado com o Claude, e a auditoria externa usa o Gemini com a persona de um auditor cético e independente da equipe. O grupo classifica cada achado como aceito, rejeitado ou pendente e o registra no livro diário, porque uma LLM não valida sozinha fatos sobre a empresa.
+A auditoria segue a estratégia de usar mais de uma LLM. O material produzido com o Codex foi revisado com o Claude, e em 30 de novembro o Gemini auditou os três entregáveis com a persona de um auditor cético e independente da equipe. Cada um dos 12 achados foi conferido na fonte antes de ser classificado: dois foram aceitos, seis aceitos em parte, três rejeitados e um ficou pendente, e seis se apoiavam, no todo ou em parte, em leitura errada do PDF. Por isso o grupo trata a auditoria como uma lista de pontos a conferir, e não como veredito, e registra a classificação e as correções no livro diário.
 
 \begin{landscape}
 \subsection{Processo em BPMN}
 \begin{center}
 \includegraphics[width=\linewidth]{bpmn_processo.pdf}
 \end{center}
-\small As raias são papéis, e não pessoas: os integrantes que exercem cada papel estão na seção 2. Losangos com + abrem e fecham atividades feitas em paralelo, losangos com X são decisões e o cilindro é o repositório no GitHub. O arquivo editável está em \texttt{docs/processos/diagramas/consultoria-grupo.bpmn}.
+\small As raias são papéis, e não pessoas: os integrantes que exercem cada papel estão na seção 2. Losangos com + abrem e fecham atividades feitas em paralelo, losangos com X são decisões ou junções dos caminhos de retorno, e o cilindro é o repositório no GitHub, que recebe por associação de dados o resultado de três tarefas. O arquivo editável está em \texttt{docs/processos/diagramas/consultoria-grupo.bpmn}.
 \end{landscape}
 
 \section{Atores e papéis}
@@ -92,6 +90,6 @@ P indica o papel principal do integrante e X um papel que ele também exerce. As
 
 A matriz mostra as duas situações. Revisão cruzada e redação e apresentação são papéis com os quatro atores, e a redação da proposta foi dividida pelos papéis principais: a análise de SI responde pelas alternativas e pelos requisitos, a análise de processos pelo processo futuro, a análise organizacional pelo modelo de Laudon e pelos benefícios e riscos, e a coordenação pelo cronograma e pelo preço. No sentido inverso, cada ator exerce três papéis, o principal e os dois compartilhados, de modo que quem executa uma análise também revisa a de outro integrante e ninguém é o único aprovador do próprio trabalho.
 
-Os papéis principais foram definidos na apresentação preliminar de 27 de outubro e se mantiveram até a entrega, com ajustes de nome. A coordenação começou como discussão do problema e validação das fontes, e a análise de SI, como pesquisa e coleta de informações sobre o problema, passando depois a cuidar dos requisitos e das soluções.
+Os papéis principais partem das definições de 27 de outubro, na apresentação preliminar e no README do repositório, e foram ajustados ao longo do trabalho, como mostra a evolução dos papéis no livro diário. A coordenação começou como discussão do problema e validação das fontes, e a análise de SI, como pesquisa e coleta de informações sobre o problema, passando depois a cuidar dos requisitos e das soluções.
 
 \end{document}

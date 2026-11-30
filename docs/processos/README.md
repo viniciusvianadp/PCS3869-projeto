@@ -16,6 +16,7 @@ Aplica-se a metodologia de identificação/classificação de tarefas, predecess
 - [Laudon & Laudon](laudon-rastreabilidade.md)
 - [Benefícios, risco do projeto e decisão de investimento](riscos-e-decisao.md)
 - [Validação e auditoria](validacao-e-auditoria.md)
+- [Auditoria externa com o Gemini](auditoria-externa.md)
 - [Livro diário](livro-diario.md)
 - [Índice de referências versionadas](../../references/README.md)
 

@@ -28,7 +28,7 @@ A proposta oferece serviços de consultoria para melhorar o ciclo de documentaç
 Os relatos descrevem o uso de planilhas Excel durante as visitas, episódios de lentidão e travamento, sem causa apontada, e a conversão posterior das planilhas em PDF. A planilha reúne, em várias abas, campos de análise de especialidades como elétrica e climatização, mas não foram levantados o inventário completo dos campos, a frequência dos problemas nem seus impactos. Segundo os mesmos relatos, uma tentativa anterior de aplicativo online falhou em locais sem conexão, como subsolos, e na época a empresa ainda avaliava alternativas, o que torna o funcionamento desconectado um requisito do projeto. Como parte dos responsáveis por consolidação, revisão, envio e encerramento é desconhecida, o processo futuro e sua governança aparecem aqui como propostas, e não como procedimentos oficiais da empresa.
 
 \subsection{Objetivo e resultado da consultoria}
-O objetivo é entregar uma especificação que oriente a futura implantação de uma aplicação específica de registro técnico, com funcionamento offline, sincronização posterior e geração automatizada de PDF, reunindo requisitos, processo futuro, responsabilidades, arquitetura física preliminar, critérios de aceitação e plano de implantação. Os benefícios indicados na seção 7 são expectativas a verificar depois da implantação, e não resultados.
+O objetivo é entregar uma especificação que oriente a futura implantação de uma solução de registro técnico com funcionamento offline, sincronização posterior e geração automatizada de PDF, reunindo requisitos, processo futuro, responsabilidades, arquitetura física preliminar, critérios de aceitação e plano de implantação. A direção preliminar é uma aplicação específica (seção 3), que a avaliação de alternativas pode confirmar ou rever, e os benefícios indicados na seção 7 são expectativas a verificar depois da implantação, e não resultados.
 
 \subsection{Gestão, organização e tecnologia}
 A proposta segue o modelo de Laudon e Laudon\footnote{LAUDON, K. C.; LAUDON, J. P. \textit{Sistemas de informação gerenciais}. 17. ed. São Paulo: Pearson, 2022.}, em que um sistema de informação responde a desafios de negócio com decisões de gestão, mudanças na organização do trabalho e recursos de tecnologia. A tabela resume o que a proposta muda em cada dimensão e a seção que trata do assunto, e os benefícios e riscos esperados ficam na seção 7.
@@ -44,8 +44,7 @@ Tecnologia & Tablet Android com banco local que funciona sem rede; ambiente cent
 
 \pagina{Serviços oferecidos e escopo}
 
-Esta seção apresenta os quatro serviços propostos: diagnóstico operacional e requisitos, avaliação de alternativas, desenho da solução e finalmente o planejamento de uma implantação piloto.
-Os quatro serviços apresentados nesta seção compõem hipóteses de diagnóstico e especificação, assim, os resultados deverão ser revisados, como citado acima, posteriormente, em uma execução real.
+Esta seção apresenta os quatro serviços propostos: diagnóstico operacional e requisitos, avaliação de alternativas, desenho da solução e do processo futuro e planejamento do piloto. A coordenação da consultoria, que inclui a abertura com o interlocutor da green4T, o acompanhamento semanal e a revisão interna das entregas, atravessa os quatro serviços e aparece no cronograma e no preço da seção 6. Como os serviços partem de hipóteses de diagnóstico e especificação, seus resultados precisarão ser revistos numa execução real.
 
 \subsection{Diagnóstico operacional e requisitos}
 Com base nos relatos, foi possível identificar o desafio, em termos gerais. Entretanto, para um desenvolvimento mais fiel aos processos internos da empresa, uma etapa inicial necessária seria de analisar os artefatos existentes e levantar todos os checklists, regras de aplicabilidade, responsabilidades, dispositivos, conectividade e volumes. Nesse sentido, esta etapa inclui entrevistas e exame de amostras autorizadas.
@@ -53,7 +52,7 @@ Com base nos relatos, foi possível identificar o desafio, em termos gerais. Ent
 \textbf{Entrega:} diagnóstico consolidado, possíveis melhorias na especificação do sistema atual (AS-IS), catálogo de requisitos priorizados e lista de pendências. A validação pode servir para conferência se os requisitos refletem situações representativas do trabalho técnico.
 
 \subsection{Avaliação de alternativas}
-Comparar melhoria das planilhas, adoção/configuração de algum sistema terceiro de gestão de serviço em campo (FSM) e a aplicação específica. A avaliação considera funcionamento offline, integração ao fluxo, facilidade de uso, desempenho, prazo, manutenção e custo total. A comparação preliminar desta proposta serve para orientar o estudo detalhado e a justificativa da escolha da adoção de uma aplicação específica nesta proposta.
+Comparar melhoria das planilhas, adoção/configuração de algum sistema terceiro de gestão de serviço em campo (FSM) e a aplicação específica. A avaliação considera funcionamento offline, integração ao fluxo, facilidade de uso, desempenho, prazo, manutenção e custo total. A comparação preliminar da seção 3 orienta esse estudo, que pode confirmar ou rever a direção recomendada nesta proposta.
 
 \textbf{Entrega:} avaliação e recomendação justificada, com limitações, premissas e verificações necessárias.
 
@@ -82,7 +81,7 @@ Custos e prazo & Pode requerir menor mudança inicial; esforço recorrente deve 
 \end{tabularx}\end{center}
 
 \subsection{Direção recomendada}
-Recomenda-se, neste documento, especificar uma aplicação própria de escopo limitado ao registro técnico e à documentação. Essa adequação justifica aprofundar a alternativa, mas não demonstra superioridade comercial ou técnica sobre produtos existentes.
+Como direção preliminar, recomenda-se aprofundar a especificação de uma aplicação própria de escopo limitado ao registro técnico e à documentação, porque nela o funcionamento offline e a importação e exportação entram como requisitos desde o início, enquanto nas outras duas alternativas dependem de confirmação ou de ajustes, como mostra a tabela. A comparação se apoia em relatos, e não em testes ou cotações, e por isso não demonstra superioridade técnica ou comercial sobre produtos existentes. A avaliação de alternativas (seção 2.2) confirma ou revê essa direção com os dados do diagnóstico, e o desenho e o plano de piloto se ajustam à alternativa escolhida.
 
 \subsection{Condições de aceitação da direção}
 A solução deve preservar registros confirmados localmente após encerramento inesperado, tratar reenvios sem duplicação e gerar relatórios consistentes com a versão aprovada. Usabilidade e desempenho deverão ser avaliados no dispositivo de referência. Limites numéricos de tempo, volume e armazenamento estão fora deste escopo preliminar.
@@ -99,17 +98,22 @@ A aplicação receberá dados de atendimento já programado; criação, agendame
 \toprule
 ID & Requisito proposto & Verificação prevista\\\midrule
 RF01 & Importar atendimento e preparar pacote offline. & Abrir o atendimento preparado sem conexão e conferir dados e versão.\\
+\addlinespace[0.35em]
 RF02 & Registrar medições, observações, não aplicável e fotos opcionais por item, salvando localmente. & Preencher sem conexão e reabrir os registros após reinício.\\
+\addlinespace[0.35em]
 RF03 & Sincronizar com recibo, reenvio idempotente e tratamento explícito de conflitos. & Interromper a transmissão e reenviar sem perder ou duplicar registros.\\
+\addlinespace[0.35em]
 RF04 & Gerar PDF dos dados sincronizados e permitir revisão, devolução e aprovação humanas. & Corrigir uma versão e conferir que PDF e aprovação referem-se aos dados correspondentes.\\
+\addlinespace[0.35em]
 RF05 & Permitir download do PDF aprovado e exportação controlada dos dados. & Verificar permissão e correspondência entre arquivo, atendimento e versão.\\
+\addlinespace[0.35em]
 RF06 & Exibir atendimentos, responsável, estado documental e histórico de relatórios. & Conferir visibilidade por perfil e transições do documento.\\\bottomrule
 \end{tabularx}\end{center}
 
 \subsection{Fluxo e responsabilidades propostas}
-O papel ``coordenação'' importa os dados e disponibiliza os modelos. Por sua vez, o ``técnico'' confirma o pacote, executa a visita e registra os itens. E então o sistema salva e valida os campos localmente. Após conclusão local, os dados permanecem pendentes até haver conexão, e a sincronização somente é considerada concluída após confirmação central.
+A ``coordenação'' importa os dados e disponibiliza os modelos, e o ``técnico'' confirma o pacote, executa a visita e registra os itens, que o sistema salva e valida localmente. Concluída a visita, os dados ficam pendentes até haver conexão, e a sincronização só é considerada concluída depois da confirmação do ambiente central.
 
-A partir deste momento, após a visita, o sistema produz o PDF para revisão, então um ``revisor'' aprova ou devolve o conteúdo para correção. Finalmente, a versão aprovada fica disponível para download e envio por canal externo autorizado. O ``responsável pelo envio'' deve ser definido.
+Com os dados sincronizados, o sistema gera o PDF para revisão, e o ``revisor'' aprova o conteúdo ou o devolve para correção. A versão aprovada fica disponível para download e envio por canal externo autorizado, e o ``responsável pelo envio'' ainda precisa ser definido.
 
 \subsection{Exceções e fronteiras}
 Caso o pacote esteja ausente, será necessária a preparação por um outro canal disponível. Além disso, conflitos preservarão versões para resolução explícita, mudanças no conteúdo após aprovação invalidarão a aprovação daquela nova versão, e a fila local não será removida antes da confirmação de recebimento. Eventuais assinaturas indicativas da visita, o envio automático e o agendamento não integram esta primeira versão proposta.
@@ -175,7 +179,7 @@ Tributos sobre o faturamento (15\% do preço) & & & & & & 10.448,19\\\midrule
 Preço total & & & & & & 69.654,59\\\bottomrule
 \end{tabularx}\end{center}
 
-As colunas trazem as horas de coordenação e revisão (Coord.), análise de processos (Proc.), análise de SI (SI) e análise organizacional (Org.). A contingência cobre o risco de o diagnóstico exigir mais entrevistas por falta de amostras ou de tempo dos técnicos, a alíquota de tributos é uma premissa e as despesas de deslocamento serão reembolsadas conforme comprovação. Desenvolvimento, licenças, infraestrutura e execução do piloto ficam fora do preço porque pertencem à decisão posterior da seção 7, e serão estimados na avaliação de alternativas e no plano de piloto a partir do planejamento preliminar, que prevê cerca de doze semanas para desenvolver a primeira versão, testá-la e conduzir e avaliar o piloto. Todos os valores são de exercício e não constituem cotação.
+As colunas trazem as horas de coordenação e revisão (Coord.), análise de processos (Proc.), análise de SI (SI) e análise organizacional (Org.). A contingência cobre o risco de o diagnóstico exigir mais entrevistas por falta de amostras ou de tempo dos técnicos, os tributos são calculados por dentro, como 15\% do preço final, alíquota adotada como premissa, e as despesas de deslocamento serão reembolsadas conforme comprovação. Desenvolvimento, licenças, infraestrutura e execução do piloto ficam fora do preço porque pertencem à decisão posterior da seção 7, e serão estimados na avaliação de alternativas e no plano de piloto a partir do planejamento preliminar, que prevê cerca de doze semanas para desenvolver a primeira versão, testá-la e conduzir e avaliar o piloto. Todos os valores são de exercício e não constituem cotação.
 
 \pagina{Análise de benefícios e riscos do projeto}
 Esta seção distingue a contratação da consultoria, decisão atual, da implantação da aplicação, decisão posterior.

@@ -37,4 +37,4 @@ Este prompt é para uma LLM diferente das que produziram o material (Codex e Cla
 
 ---
 
-Depois da auditoria, o grupo classifica cada achado como aceito, rejeitado ou pendente, com justificativa, e registra o resultado no [livro diário](docs/processos/livro-diario.md). A LLM auditora não valida fatos sobre a empresa.
+Depois da auditoria, o grupo classifica cada achado como aceito, rejeitado ou pendente, com justificativa, e registra o resultado no [livro diário](docs/processos/livro-diario.md). A LLM auditora não valida fatos sobre a empresa. A auditoria de 30/11/2026 e a classificação dos achados estão em [auditoria externa](docs/processos/auditoria-externa.md).
