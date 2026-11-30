@@ -23,7 +23,7 @@
 \section{Contexto, desafio e objetivo}
 A proposta oferece serviços de consultoria para melhorar o ciclo de documentação de visitas de manutenção da green4T, desde a preparação dos dados, o registro técnico em campo, até as etapas de consolidação, revisão e disponibilização do relatório (para envio ao cliente). Nesse sentido, a proposta definida neste documento apresenta foco nas manutenções preventivas e corretivas que são efetuadas pela empresa nos \textit{data centers}.
 
-Com relação ao desafio encontrado com base no contexto apresentado, os relatos, descrevem uso de planilhas Excel durante as visitas, episódios de lentidão e travamento e conversão posterior das planilhas em PDF. A lentidão e travamento, segundo os relatos, devem-se à existência de várias abas com campos de análise relativos a especialidades: elétrica, climatização, automação e edificação. Não foram levantados o inventário completo dos campos, a frequência dos problemas ou seus impactos quantitativos. Mas, considerando os relatos, tal contexto é um desafio já conhecido internamente, visto que já se considerou uma migração para outra alternativa, sem sucesso.
+Com relação ao desafio encontrado com base no contexto apresentado, os relatos descrevem uso de planilhas Excel durante as visitas, episódios de lentidão e travamento e conversão posterior das planilhas em PDF. A lentidão e travamento, segundo os relatos, devem-se à existência de várias abas com campos de análise relativos a especialidades: elétrica, climatização, automação e edificação. Não foram levantados o inventário completo dos campos, a frequência dos problemas ou seus impactos quantitativos. Mas, considerando os relatos, tal contexto é um desafio já conhecido internamente, visto que já se considerou uma migração para outra alternativa, sem sucesso.
 
 Finalmente, ainda com base nos relatos, também são conhecidas dificuldades de conectividade (em uma tentativa anterior de aplicativo online). Essa informação orienta a exigência de funcionamento desconectado, que será um requisito no projeto proposto. Responsáveis por consolidação, revisão, envio e encerramento permanecem parcialmente desconhecidos, de modo que não compõem o núcleo do projeto piloto proposto. Neste documento, o processo futuro e sua governança são propostas, sem nenhuma descrição de procedimentos oficiais, principalmente por desconhecimento da estrutura interna da empresa, além do que foi apresentado nos relatos.
 
@@ -102,11 +102,10 @@ A partir deste momento, após a visita, o sistema produz o PDF para revisão, en
 Caso o pacote esteja ausente, será necessária a preparação por um outro canal disponível. Além disso, conflitos preservarão versões para resolução explícita, mudanças no conteúdo após aprovação invalidarão a aprovação daquela nova versão, e a fila local não será removida antes da confirmação de recebimento. Eventuais assinaturas indicativas da visita, o envio automático e o agendamento não integram esta primeira versão proposta.
 
 \pagina{Arquitetura física proposta}
-\begingroup\small
 Para a configuração proposta como referência, propõe-se utilizar tablets Android com aplicativo móvel no campo, computadores com interface web na coordenação e ambiente central em nuvem, sem um fornecedor definido. A partir dessas hipóteses, a definição real deverá avaliar compatibilidade com políticas e recursos existentes.
 
 \begin{center}
-\includegraphics[width=\linewidth,height=6cm,keepaspectratio]{arquitetura.png}
+\includegraphics[width=\linewidth,height=7cm,keepaspectratio]{arquitetura.png}
 \end{center}
 
 \subsection{Nós de execução e armazenamento}
@@ -125,10 +124,49 @@ O dispositivo manterá apenas os recursos de atendimentos necessários ao trabal
 
 Se o ambiente central estiver indisponível, o técnico continuará registrando atendimentos já preparados, conforme a validade de acesso offline. Sincronização, revisão e geração final de PDF aguardarão o retorno do serviço. Monitoramento deverá acompanhar erros de sincronização, espaço, processamento de PDF e disponibilidade. Replicação, escalabilidade e isolamento do processamento de relatórios poderão ser avaliados na expansão.
 
-\endgroup
-
 \pagina{Cronograma, atividades e preço da consultoria}
 
-\pagina{Benefícios, risco do projeto e decisão}
+\pagina{Análise de benefícios e riscos do projeto}
+Esta seção distingue a contratação da consultoria, decisão atual, da implantação da aplicação, decisão posterior.
+
+\subsection{Benefícios esperados}
+Os benefícios imediatos da consultoria correspondem às suas entregas. Mesmo que o estudo detalhado não confirme a recomendação pela aplicação específica, o diagnóstico e a avaliação de alternativas poderão orientar a melhoria das planilhas ou a adoção de um sistema pronto. O desenho da solução e o plano de piloto precisariam ser adaptados à alternativa escolhida.
+
+Por sua vez, os benefícios da futura solução são expectativas que somente o piloto poderá verificar. Para isso, a consultoria deverá definir indicadores, que precisarão ser medidos no processo atual antes da fixação de metas.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}YYYY@{}}
+\toprule
+Dor relatada & Mudança proposta & Benefício esperado & Como medir\\
+\midrule
+Lentidão e travamento no uso das planilhas, sem causa determinada. & Registro de cada item na aplicação, com salvamento local (RF02). & Menos interrupções durante o preenchimento. & Número de travamentos por sessão e tempo para salvar um registro.\\
+\addlinespace[0.7em]
+Necessidade de converter posteriormente as planilhas em PDF. & Geração do PDF a partir dos registros, com revisão e download (RF04 e RF05). & Menor esforço de preparação, embora a revisão proposta possa acrescentar tempo. & Tempo entre a conclusão da visita e a aprovação do PDF.\\
+\addlinespace[0.7em]
+Falha por falta de conexão em uma tentativa anterior de aplicativo online. & Preparação do pacote offline e sincronização posterior (RF01 a RF03). & Registro possível em locais sem rede, sem repetir a falha relatada. & Proporção de visitas sem rede concluídas sem perda de registros.\\
+\bottomrule
+\end{tabularx}\end{center}
+
+\subsection{Riscos do projeto}
+O risco do projeto depende principalmente de seu tamanho, da clareza dos requisitos e da experiência com a tecnologia. A restrição do piloto a uma área de manutenção e a um checklist parcial tende a reduzir o risco. Por outro lado, o desconhecimento dos campos, das regras e das interfaces tende a elevá-lo. A experiência de quem desenvolveria e sustentaria a solução ainda não foi levantada. Por isso, o nível de risco deverá ser definido na avaliação de alternativas. Os riscos prioritários são apresentados a seguir.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}YYY@{}}
+\toprule
+Risco e consequência & Controle proposto & Condição para avançar\\
+\midrule
+Falta de amostras ou de tempo dos técnicos, que deixaria o diagnóstico incompleto. & Definir interlocutor, acessos e participantes no início da consultoria. & Técnicos confirmam que os requisitos atendem a exemplos reais de visitas preventivas e corretivas.\\
+\addlinespace[0.7em]
+Requisitos ou integração inadequados, que causariam retrabalho e duplicação de dados. & Validar o checklist, os identificadores e os arquivos de importação e exportação. & Importação e exportação testadas, inclusive com registros duplicados.\\
+\addlinespace[0.7em]
+Perda ou duplicação de registros por falha do tablet ou do envio. & Manter a fila local até a confirmação de recebimento. Dados apenas locais ainda poderão ser perdidos. & Testes de reinício, interrupção do envio e conflito aprovados.\\
+\addlinespace[0.7em]
+Acesso indevido a dados de clientes durante o uso offline. & Proteger os dados locais e limitar a validade do acesso. Sem rede, a revogação pode não ser imediata. & Testes de permissão, expiração e revogação de acesso aprovados.\\
+\addlinespace[0.7em]
+Baixa adesão dos técnicos por dificuldade de uso ou desempenho insuficiente. & Testar um formulário representativo no tablet de referência e treinar os usuários. & Cenários de teste concluídos pelos técnicos dentro das metas definidas.\\
+\bottomrule
+\end{tabularx}\end{center}
+
+O avanço ao piloto dependerá da definição de requisitos, responsáveis, recursos e metas, enquanto a expansão exigirá benefícios observados, custos revistos e controles satisfatórios. Problemas corrigíveis deverão levar a ajustes e a uma nova avaliação. Caso o benefício seja insuficiente ou o custo desproporcional, a alternativa deverá ser revista ou interrompida. A solução não deverá ser expandida enquanto houver perda ou corrupção de dados sem recuperação.
 
 \end{document}
