@@ -1,5 +1,6 @@
 \documentclass[a4paper,11pt]{article}
 \usepackage[T1]{fontenc}
+\usepackage{lmodern}
 \usepackage[utf8]{inputenc}
 \usepackage[portuguese]{babel}
 \usepackage[margin=0.5in]{geometry}
@@ -16,17 +17,18 @@
 \date{Novembro de 2026}
 \begin{document}
 \maketitle
-\begin{center}\small Versão para revisão do grupo — simulação acadêmica, sem oferta comercial efetiva.\end{center}
+\vspace{-3em}
+\begin{center}\small \textit{Aviso:} esta proposta é um exercício didático, baseada em informações públicas e relatos superficiais. Não contém dados internos ou confidenciais da green4t, não possui finalidade econômica e não representa uma oferta comercial efetiva. \\As hipóteses são dos autores e podem não corresponder à realidade da green4t.\end{center}
 
 \section{Contexto, desafio e objetivo}
-A proposta oferece serviços de consultoria para melhorar o ciclo de documentação de visitas de manutenção da green4T, desde a preparação dos dados, o registro técnico em campo, até as etapas de consolidação, revisão e disponibilização do relatório (para envio ao cliente). Nesse setnido, a proposta definida neste documento apresenta foco nas manutenções preventivas e corretivas que são efetuadas pela empresa nos \textit{data centers}.
+A proposta oferece serviços de consultoria para melhorar o ciclo de documentação de visitas de manutenção da green4T, desde a preparação dos dados, o registro técnico em campo, até as etapas de consolidação, revisão e disponibilização do relatório (para envio ao cliente). Nesse sentido, a proposta definida neste documento apresenta foco nas manutenções preventivas e corretivas que são efetuadas pela empresa nos \textit{data centers}.
 
 Com relação ao desafio encontrado com base no contexto apresentado, os relatos, descrevem uso de planilhas Excel durante as visitas, episódios de lentidão e travamento e conversão posterior das planilhas em PDF. A lentidão e travamento, segundo os relatos, devem-se à existência de várias abas com campos de análise relativos a especialidades: elétrica, climatização, automação e edificação. Não foram levantados o inventário completo dos campos, a frequência dos problemas ou seus impactos quantitativos. Mas, considerando os relatos, tal contexto é um desafio já conhecido internamente, visto que já se considerou uma migração para outra alternativa, sem sucesso.
 
 Finalmente, ainda com base nos relatos, também são conhecidas dificuldades de conectividade (em uma tentativa anterior de aplicativo online). Essa informação orienta a exigência de funcionamento desconectado, que será um requisito no projeto proposto. Responsáveis por consolidação, revisão, envio e encerramento permanecem parcialmente desconhecidos, de modo que não compõem o núcleo do projeto piloto proposto. Neste documento, o processo futuro e sua governança são propostas, sem nenhuma descrição de procedimentos oficiais, principalmente por desconhecimento da estrutura interna da empresa, além do que foi apresentado nos relatos.
 
 \subsection{Objetivo e resultado da consultoria}
-O objetivo, neste documento, é entregar uma especificação para orientar a futura implantação de uma aplicação específica de registro técnico, com funcionamento offline, sincronização posterior e geração de PDF automatizada. A especificação integra os requisitos especcificados, o processo futuro, além de responsabilidades propostas, uma arquitetura física preliminar, critérios de aceitação, e, finalmente, planos de implantação, visando especialmente reduzir esforço documental.
+O objetivo, neste documento, é entregar uma especificação para orientar a futura implantação de uma aplicação específica de registro técnico, com funcionamento offline, sincronização posterior e geração de PDF automatizada. A especificação integra os requisitos especificados, o processo futuro, além de responsabilidades propostas, uma arquitetura física preliminar, critérios de aceitação, e, finalmente, planos de implantação, visando especialmente reduzir esforço documental.
 
 Os resultados práticos dependerão da implantação e verificação de acordo com métricas selecionadas; nesse sentido, este documento inclui benefícios estimados ao invés de resultados: os benefícios indicados ao final do documento são expectativas a verificar, estimados com base na delimitação do projeto.
 
@@ -36,12 +38,12 @@ Esta seção apresenta os quatro serviços propostos: diagnóstico operacional e
 Os quatro serviços apresentados nesta seção compõem hipóteses de diagnóstico e especificação, assim, os resultados deverão ser revisados, como citado acima, posteriormente, em uma execução real. 
 
 \subsection{Diagnóstico operacional e requisitos}
-Com base nos relatos, foi possível identificar o desafio, em termos gerais. Entretanto, para um desenvolvimento mais fiel aos processos internos da impresa, uma etapa inicial necessária seria de analisar os artefatos existentes e levantar todos os checklists, regras de aplicabilidade, responsabilidades, dispositivos, conectividade e volumes. Nesse sentido, esta etapa inclui entrevistas e exame de amostras autorizadas.
+Com base nos relatos, foi possível identificar o desafio, em termos gerais. Entretanto, para um desenvolvimento mais fiel aos processos internos da empresa, uma etapa inicial necessária seria de analisar os artefatos existentes e levantar todos os checklists, regras de aplicabilidade, responsabilidades, dispositivos, conectividade e volumes. Nesse sentido, esta etapa inclui entrevistas e exame de amostras autorizadas.
 
 \textbf{Entrega:} diagnóstico consolidado, possíveis melhorias na especificação do sistema atual (AS-IS), catálogo de requisitos priorizados e lista de pendências. A validação pode servir para conferência se os requisitos refletem situações representativas do trabalho técnico.
 
 \subsection{Avaliação de alternativas}
-Comparar melhoria das planilhas, adoção/configuração de algum sistema tercceiro de gestão de serviço em campo (FSM) e a aplicação específica. A avaliação considera funcionamento offline, integração ao fluxo, facilidade de uso, desempenho, prazo, manutenção e custo total. A comparação preliminar desta proposta serve para orientar o estudo detalhado e a justificativa da escolha da adoção de uma aplicação específica nesta proposta.
+Comparar melhoria das planilhas, adoção/configuração de algum sistema terceiro de gestão de serviço em campo (FSM) e a aplicação específica. A avaliação considera funcionamento offline, integração ao fluxo, facilidade de uso, desempenho, prazo, manutenção e custo total. A comparação preliminar desta proposta serve para orientar o estudo detalhado e a justificativa da escolha da adoção de uma aplicação específica nesta proposta.
 
 \textbf{Entrega:} avaliação e recomendação justificada, com limitações, premissas e verificações necessárias.
 
