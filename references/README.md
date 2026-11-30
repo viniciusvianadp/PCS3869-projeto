@@ -8,4 +8,4 @@
 | [LINFO2382-Slides-2025.pptx](LINFO2382-Slides-2025.pptx) | Metodologia de workflow, tarefas, organização, recursos e padrões. | Referencial didático; não é evidência sobre a empresa. |
 | [LINFO2382-Report2025.docx](LINFO2382-Report2025.docx) | Exemplo de organização de estudo de caso e análise de padrões. | Estudo sobre VAR/FIFA; nenhum processo ou ator daquele domínio foi usado como fato da green4T. |
 
-As apresentações e documentos foram usados para atualizar os artefatos analíticos. O [livro diário](../docs/processos/livro-diario.md) é reconstrução inicial e precisa ser validado pelos integrantes. Materiais não devem ser tratados como autorização para divulgar informação operacional ou pessoal.
+As apresentações e documentos foram usados para atualizar os artefatos analíticos. As primeiras entradas do [livro diário](../docs/processos/livro-diario.md) foram reconstruídas a partir desses materiais, e as datas que ainda dependem de confirmação dos integrantes estão nas pendências do próprio diário. Materiais não devem ser tratados como autorização para divulgar informação operacional ou pessoal.
