@@ -4,6 +4,8 @@
 
 Os artefatos abaixo apresentam o processo operacional de documentação de manutenções como **AS-IS relatado** e um **TO-BE proposto**, além do processo acadêmico de desenvolvimento da consultoria pelo grupo. A etapa de validação da análise AS-IS foi concluída pelo grupo e incorporou o relato de 04/11 sobre a planilha com várias abas; isso não equivale à confirmação de um procedimento empresarial oficial vigente. Evidências, hipóteses e propostas permanecem diferenciadas.
 
+- [Proposta de consultoria (PDF)](consulting_docs/proposta.pdf)
+- [Processo utilizado, atores e papéis (PDF)](process_docs/processo.pdf)
 - [Índice da documentação de processos](docs/processos/README.md)
 - [Evidências, hipóteses e limites](docs/processos/evidencia-e-hipoteses.md)
 - [Catálogo de tarefas](docs/processos/catalogo-tarefas.md)
@@ -14,12 +16,16 @@ Os artefatos abaixo apresentam o processo operacional de documentação de manut
 - [Padrões de workflow](docs/processos/padroes-workflow.md)
 - [Rastreabilidade a Laudon & Laudon](docs/processos/laudon-rastreabilidade.md)
 - [Validação, auditoria e pendências](docs/processos/validacao-e-auditoria.md)
-- [Livro diário do projeto — rascunho reconstruído](docs/processos/livro-diario.md)
+- [Auditoria externa com o Gemini e classificação dos achados](docs/processos/auditoria-externa.md)
+- [Livro diário do projeto](docs/processos/livro-diario.md) e [entradas detalhadas](docs/processos/livro-diario-entradas.md)
 - [Índice dos materiais de referência](references/README.md)
 - [Diagramas BPMN 2.0 editáveis e SVG](docs/processos/diagramas/)
 
 
 # Processo preliminar
+
+Plano de trabalho de 27/10/2026, mantido como registro. O processo realizado, com raias por papel, está no [BPMN do grupo](docs/processos/diagramas/consultoria-grupo.bpmn) e no [documento de processo, atores e papéis](process_docs/processo.pdf).
+
 ```mermaid
 flowchart TB
     inicio(("Início do projeto"))

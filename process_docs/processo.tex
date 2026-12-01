@@ -1,0 +1,95 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
+\usepackage[portuguese]{babel}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{titlesec,microtype,xurl,hyperref,graphicx,tabularx,array,booktabs,pdflscape}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=black,pdftitle={green4T — Processo utilizado, atores e papéis}}
+\titlespacing*{\section}{0pt}{1.5ex plus 1ex minus .2ex}{1ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.2ex plus 1ex minus .2ex}{0.8ex plus .2ex}
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{C}{>{\centering\arraybackslash}p{1.45cm}}
+\title{\vspace{-1.5cm}PCS3869 — Sistemas de Informação\\green4T: processo utilizado, atores e papéis}
+\author{Gustavo Hess \and Igor Pontes Tresolavy \and Mariana Dutra \and Vinicius Viana}
+\date{Novembro de 2026}
+\begin{document}
+\maketitle
+\vspace{-2em}
+
+\section{Processo utilizado}
+Este documento descreve o processo que o grupo seguiu para desenvolver a proposta de consultoria para a green4T, entre 20 de outubro e 1º de dezembro de 2026, modelado em BPMN na página 2 com uma raia para cada papel, e a seção 2 mostra quais integrantes exercem cada papel.
+
+\subsection{Etapas do trabalho}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.8cm}>{\raggedright\arraybackslash}p{2.2cm}Y>{\raggedright\arraybackslash}p{3.3cm}@{}}
+\toprule
+Etapa & Período & O que foi feito & Resultado\\\midrule
+Problema e escopo & até 20/10 & Definição do problema, relatos de ex-colaboradores sobre o registro das manutenções e pesquisa da empresa e de seus sistemas em fontes públicas. & Pré-projeto\\
+\addlinespace[0.5em]
+Diagnóstico & 27/10 a 08/11 & Apresentação preliminar em aula, criação do repositório, apresentação de atualização, conversa com um funcionário sobre a planilha usada nas visitas, validação do AS-IS e modelagem dos processos AS-IS e TO-BE. & Análises e BPMNs do processo de manutenção\\
+\addlinespace[0.5em]
+Proposta & 08/11 a 30/11 & Comparação de alternativas, requisitos e arquitetura, apresentação do projeto em aula em 17/11, aplicação do modelo de Laudon, cronograma e preço e redação das sete seções da proposta. & Proposta de consultoria\\
+\addlinespace[0.5em]
+Revisão e entrega & 30/11 a 01/12 & Revisão cruzada, auditoria com outra LLM, correções e entrega dos documentos impressos em 01/12. & Entrega final\\\bottomrule
+\end{tabularx}\end{center}
+
+\subsection{Organização e controle}
+O repositório no GitHub foi a base do trabalho desde 27 de outubro, com todos os artefatos versionados, e no BPMN aparece como o armazenamento que recebe o resultado das apresentações, da redação e da entrega. O livro diário registra cada atividade com a data do fato e a do commit, que se separam porque as primeiras entradas foram escritas depois dos fatos, além dos documentos associados, das decisões e do uso de IA.
+
+O processo tem dois pontos de decisão, que aparecem como gateways exclusivos no BPMN. O primeiro é a validação do AS-IS relatado, que o grupo encerrou depois da conversa de 4 de novembro com um funcionário da empresa, no limite do que os informantes podiam confirmar, deixando para o diagnóstico, primeiro serviço da proposta, quem programa, revisa e encerra as visitas e os campos da planilha. O segundo é a aprovação do grupo antes da entrega, e quando a revisão encontra um problema o artefato volta para a redação, como aconteceu com a frase da proposta que atribuía a lentidão das planilhas às várias abas sem apoio nos relatos.
+
+\subsection{Uso de LLMs e auditoria}
+As LLMs entraram no processo como ferramentas, e não como atores. Foram usadas para pesquisar a empresa e formatar as apresentações, para produzir as análises de processo e os BPMNs a partir de um prompt mestre e para apoiar a redação do diário e de seções da proposta. Os prompts seguem a estrutura recomendada em aula, com objetivo, domínio, contexto, persona, atividades, definições, formato de saída e descrição da entrada, e o prompt mestre inclui ainda prompts zero-shot, few-shot e de análise em etapas.
+
+A auditoria segue a estratégia de usar mais de uma LLM. O material produzido com o Codex foi revisado com o Claude, e em 30 de novembro o Gemini auditou os três entregáveis com a persona de um auditor cético e independente da equipe. Cada um dos 12 achados foi conferido na fonte antes de ser classificado: três foram aceitos, seis aceitos em parte e três rejeitados, e seis se apoiavam, no todo ou em parte, em leitura errada do PDF. Por isso o grupo trata a auditoria como uma lista de pontos a conferir, e não como veredito, e registra a classificação e as correções no livro diário.
+
+\begin{landscape}
+\subsection{Processo em BPMN}
+\begin{center}
+\includegraphics[width=\linewidth]{bpmn_processo.pdf}
+\end{center}
+\small As raias são papéis, e não pessoas: os integrantes que exercem cada papel estão na seção 2. Losangos com + abrem e fecham atividades feitas em paralelo, losangos com X são decisões ou junções dos caminhos de retorno, e o cilindro é o repositório no GitHub, que recebe por associação de dados o resultado de três tarefas. O arquivo editável está em \texttt{docs/processos/diagramas/consultoria-grupo.bpmn}.
+\end{landscape}
+
+\section{Atores e papéis}
+Os atores são os quatro integrantes do grupo, e os papéis são as funções exercidas no processo, que correspondem às raias do BPMN. A relação entre os dois não é de um para um, porque um papel pode ter mais de um ator e um ator pode exercer mais de um papel.
+
+\subsection{Papéis}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.6cm}Y>{\raggedright\arraybackslash}p{3.4cm}@{}}
+\toprule
+Papel & Responsabilidades no processo & Atores\\\midrule
+Coordenação e revisão interna & Definir o problema, o escopo e as etapas; conduzir as decisões sobre a validação do AS-IS e a aprovação do grupo; estimar o cronograma e o preço da consultoria; conferir o repositório. & Gustavo Hess\\
+\addlinespace[0.5em]
+Análise organizacional & Pesquisar a empresa, seus serviços e seus sistemas em fontes públicas; aplicar o modelo de Laudon às dimensões de gestão, organização e tecnologia; avaliar os benefícios e os riscos do projeto. & Mariana Dutra\\
+\addlinespace[0.5em]
+Análise de processos & Validar o AS-IS com informantes; modelar os processos AS-IS e TO-BE em BPMN, com o catálogo de tarefas e os papéis do processo de manutenção. & Vinicius Viana\\
+\addlinespace[0.5em]
+Análise de SI & Ouvir os relatos de ex-colaboradores sobre o registro das manutenções; comparar as alternativas de solução; especificar requisitos e arquitetura. & Igor Pontes Tresolavy\\
+\addlinespace[0.5em]
+Revisão cruzada & Revisar artefatos produzidos por outro integrante e os achados da auditoria com outra LLM antes da aprovação do grupo. & Todos os integrantes\\
+\addlinespace[0.5em]
+Redação e apresentação & Redigir a proposta, o livro diário e este documento; apresentar o trabalho em aula. & Todos os integrantes\\\bottomrule
+\end{tabularx}\end{center}
+
+\subsection{Matriz de atores e papéis}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}YCCCCCC@{}}
+\toprule
+Ator & Coord. & Org. & Proc. & SI & Revisão & Redação\\\midrule
+Gustavo Hess & P & & & & X & X\\
+Igor Pontes Tresolavy & & & & P & X & X\\
+Mariana Dutra & & P & & & X & X\\
+Vinicius Viana & & & P & & X & X\\\bottomrule
+\end{tabularx}\end{center}
+
+P indica o papel principal do integrante e X um papel que ele também exerce. As colunas seguem a ordem das raias do BPMN: coordenação e revisão interna, análise organizacional, análise de processos, análise de SI, revisão cruzada, e redação e apresentação.
+
+A matriz mostra as duas situações. Revisão cruzada e redação e apresentação são papéis com os quatro atores, e cada parte da proposta tem um papel principal responsável: a análise de SI responde pelas alternativas e pelos requisitos, a análise de processos pelo processo futuro, a análise organizacional pelo modelo de Laudon e pelos benefícios e riscos, e a coordenação pelo cronograma e pelo preço. No sentido inverso, cada ator exerce três papéis, o principal e os dois compartilhados, de modo que quem responde por uma análise também revisa a de outro integrante, e a aprovação final é do grupo, e não de quem produziu o artefato.
+
+Os papéis principais partem das definições de 27 de outubro, e foram ajustados ao longo do trabalho, como mostra a evolução dos papéis no livro diário. A coordenação começou como discussão do problema e validação das fontes, e a análise de SI, como pesquisa e coleta de informações sobre o problema, passando depois a cuidar dos requisitos e das soluções.
+
+\end{document}

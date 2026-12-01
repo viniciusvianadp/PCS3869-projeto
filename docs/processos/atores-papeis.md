@@ -40,7 +40,7 @@ O vínculo tarefa × papel da matriz RACI abaixo aplica a modelagem de jobs/user
 | A07 Converter PDF | — | C* | A/R* | — | — | — |
 | A08 Entregar | A/R* | — | R* | — | — | I |
 | A09 Arquivar/encerrar | A* | — | R* | — | — | I* |
-| T01 Criar/atribuir | A/R | I | — | C | — | C* |
+| T01 Importar atendimento | A/R | I | — | C | — | — |
 | T02 Preparar offline | A | I | — | R | — | — |
 | T03 Confirmar pacote | I | A/R | — | C | — | — |
 | T04 Resolver ausência | A/R | C | — | C | — | I* |
@@ -57,5 +57,5 @@ O vínculo tarefa × papel da matriz RACI abaixo aplica a modelagem de jobs/user
 | T15 PDF final | I | — | C | A/R | — | — |
 | T16 Revisar | I | C | — | C | A/R* | — |
 | T17 Corrigir | I | A/R | — | C | C | — |
-| T18 Disponibilizar | A/R* | — | C* | R* | I | I |
+| T18 Baixar e enviar PDF | A/R* | — | C* | R* | I | I |
 | T19 Encerrar | A* | I | C* | R* | — | I |

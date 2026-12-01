@@ -4,13 +4,13 @@
 
 Registrar uma vez os dados técnicos em campo, mesmo sem internet; conservar registros e anexos localmente; sincronizar depois com confirmação; e gerar PDF dos dados. A entrega final depende de sincronização, revisão proposta e canal autorizado.
 
-1. Coordenação cria/atribui atendimento; sistema prepara previamente templates e dados autorizados para uso offline. A proposta de campos inclui identificação do chamado/OS, cliente/local, técnico, horários, tipo de serviço e ativo.
+1. Coordenação importa o atendimento já programado, porque criação, agendamento e atribuição ficam fora do recorte da primeira versão; sistema prepara previamente templates e dados autorizados para uso offline. A proposta de campos inclui identificação do chamado/OS, cliente/local, técnico, horários, tipo de serviço e ativo.
 2. Antes de entrar em área sem rede, técnico confirma pacote local. Se faltar, obtém pacote por canal disponível ou segue alternativa autorizada/reagenda.
 3. Em campo, execução e registro ocorrem iterativamente por item, equipamento e especialidade: após cada registro persistido, o fluxo verifica se há outro item a tratar ou se pode fechar o checklist.
 4. Depois do fechamento local, sistema verifica conexão. Sem internet, preserva fila e aguarda rede restaurada, sem bloquear o técnico.
 5. Com rede, transmite dados/mídia, confirma recebimento e só então marca fila sincronizada. Retentativas devem ser idempotentes. Falha temporária retorna à espera; conflito exige resolução explícita, sem sobrescrita silenciosa.
 6. Após confirmação, gera PDF final.
-7. Revisão, correção e envio são governança proposta.
+7. Revisão, correção e envio são governança proposta. O PDF aprovado é baixado e enviado por canal externo autorizado, sem envio automático nem comprovação de recebimento pela aplicação.
 
 ## Exceções e controles
 
